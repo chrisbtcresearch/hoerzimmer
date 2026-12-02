@@ -1,0 +1,110 @@
+@import "tailwindcss";
+@import "@fontsource-variable/outfit/wght.css";
+@import "@fontsource-variable/fraunces/wght.css";
+@import "@fontsource-variable/source-serif-4/wght.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Outfit Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4 Variable", Georgia, "Times New Roman", serif;
+  --font-display: "Fraunces Variable", Georgia, serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+:root {
+  color-scheme: light;
+  --background: #f4efe6;
+  --foreground: #1c1915;
+  --card: #fbf7f1;
+  --card-foreground: #1c1915;
+  --primary: #6e4424;
+  --primary-foreground: #fbf7f1;
+  --secondary: #ebe3d6;
+  --secondary-foreground: #1c1915;
+  --muted: #ebe3d6;
+  --muted-foreground: #6d645b;
+  --accent: #e7dccb;
+  --accent-foreground: #1c1915;
+  --border: #e0d5c6;
+  --input: #e0d5c6;
+  --ring: #8a5a32;
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #12110f;
+  --foreground: #f3eadf;
+  --card: #1c1a17;
+  --card-foreground: #f3eadf;
+  --primary: #e0b07a;
+  --primary-foreground: #1c140c;
+  --secondary: #2a2622;
+  --secondary-foreground: #f3eadf;
+  --muted: #2a2622;
+  --muted-foreground: #b3a79a;
+  --accent: #322c26;
+  --accent-foreground: #f3eadf;
+  --border: #3a342c;
+  --input: #3a342c;
+  --ring: #e0b07a;
+}
+
+html {
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background:
+    radial-gradient(1100px 480px at 8% -12%, rgba(224, 176, 122, 0.2), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  text-rendering: optimizeLegibility;
+}
+
+.dark body {
+  background:
+    radial-gradient(900px 420px at 90% -15%, rgba(224, 176, 122, 0.09), transparent 50%),
+    var(--background);
+}
+
+::selection {
+  background: #e0b07a;
+  color: #1c140c;
+}
+
+.reading {
+  font-family: var(--font-serif);
+  font-size: 1.125rem;
+  line-height: 1.72;
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
