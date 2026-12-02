@@ -6,6 +6,8 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig, type Plugin } from 'vite'
 
 const root = fileURLToPath(new URL('.', import.meta.url))
+/** GitHub Pages project site: https://chrisbtcresearch.github.io/hoerzimmer/ */
+const base = '/hoerzimmer/'
 
 async function walk(dir: string): Promise<string[]> {
   const entries = await readdir(dir, { withFileTypes: true })
@@ -28,17 +30,15 @@ function precacheServiceWorker(): Plugin {
     apply: 'build',
     async closeBundle() {
       const dist = path.join(root, 'dist')
+      const indexHtml = await readFile(path.join(dist, 'index.html'))
+      await writeFile(path.join(dist, '404.html'), indexHtml)
+      const prefix = base.endsWith('/') ? base.slice(0, -1) : base
       const files = await walk(dist)
-      const urls = new Set<string>(['/'])
+      const urls = new Set<string>([`${prefix}/`, `${prefix}/index.html`])
       for (const file of files) {
         const relative = path.relative(dist, file).split(path.sep).join('/')
         if (relative === 'sw.js' || relative.endsWith('.map')) continue
-        if (relative === 'index.html') {
-          urls.add('/')
-          urls.add('/index.html')
-          continue
-        }
-        urls.add(`/${relative}`)
+        urls.add(`${prefix}/${relative}`)
       }
       const swPath = path.join(dist, 'sw.js')
       const source = await readFile(swPath, 'utf8')
@@ -53,6 +53,7 @@ function precacheServiceWorker(): Plugin {
 }
 
 export default defineConfig({
+  base,
   appType: 'spa',
   plugins: [react(), tailwindcss(), precacheServiceWorker()],
   resolve: {

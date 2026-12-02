@@ -4,7 +4,7 @@ import { PlayerScreen } from '@/screens/PlayerScreen'
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '')}>
       <Routes>
         <Route path="/" element={<LibraryScreen />} />
         <Route path="/buch/:bookId" element={<PlayerScreen />} />

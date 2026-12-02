@@ -4,28 +4,28 @@
   "description": "Zusammenfassungen zum Hören, auch ohne Netz.",
   "lang": "de",
   "dir": "ltr",
-  "id": "/",
-  "start_url": "/",
-  "scope": "/",
+  "id": "/hoerzimmer/",
+  "start_url": "/hoerzimmer/",
+  "scope": "/hoerzimmer/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#f4efe6",
   "theme_color": "#f4efe6",
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/hoerzimmer/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-512.png",
+      "src": "/hoerzimmer/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/icons/icon-maskable-512.png",
+      "src": "/hoerzimmer/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

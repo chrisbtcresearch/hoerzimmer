@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { audioUrl } from '@/lib/offline'
+import { audioUrl, withBase } from '@/lib/offline'
 import { readProgress, readSpeed, writeProgress, writeSpeed } from '@/lib/progress'
 import type { Book } from '@/lib/types'
 
@@ -255,8 +255,8 @@ export function usePlayback(book: Book) {
       artist: book.author,
       album: book.title,
       artwork: [
-        { src: `${origin}/icons/icon-192.png`, sizes: '192x192', type: 'image/png' },
-        { src: `${origin}/icons/icon-512.png`, sizes: '512x512', type: 'image/png' },
+        { src: new URL(withBase('/icons/icon-192.png'), origin).href, sizes: '192x192', type: 'image/png' },
+        { src: new URL(withBase('/icons/icon-512.png'), origin).href, sizes: '512x512', type: 'image/png' },
       ],
     })
     const bind = (action: MediaSessionAction, handler: MediaSessionActionHandler) => {

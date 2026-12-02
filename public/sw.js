@@ -3,8 +3,9 @@
    in the cache named "book-audio". Safari sends Range requests for MP3s; those are
    sliced from the stored file so lock-screen seeking still works offline.
    The build replaces the empty PRECACHE list with the real dist files. */
-const SHELL = 'hoerzimmer-shell-v1'
+const SHELL = 'hoerzimmer-shell-v2'
 const AUDIO = 'book-audio'
+const BASE = '/hoerzimmer'
 const PRECACHE = []
 
 self.addEventListener('install', (event) => {
@@ -54,14 +55,15 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return
   const url = new URL(request.url)
   if (url.origin !== self.location.origin) return
-  if (url.pathname === '/sw.js') return
+  if (!url.pathname.startsWith(`${BASE}/`) && url.pathname !== BASE) return
+  if (url.pathname === `${BASE}/sw.js`) return
 
   if (request.headers.get('X-Hoerzimmer-Download') === '1') {
     event.respondWith(fetch(request))
     return
   }
 
-  if (url.pathname.startsWith('/audio/')) {
+  if (url.pathname.startsWith(`${BASE}/audio/`)) {
     event.respondWith(audioResponse(request))
     return
   }
@@ -121,13 +123,16 @@ async function networkFirst(request, navigation) {
     const fresh = await fetch(request)
     if (fresh.ok) {
       await cache.put(request, fresh.clone())
-      if (navigation) await cache.put('/', fresh.clone())
+      if (navigation) {
+        await cache.put(`${BASE}/`, fresh.clone())
+        await cache.put(`${BASE}/index.html`, fresh.clone())
+      }
     }
     return fresh
   } catch {
     const cached =
       (await cache.match(request)) ||
-      (navigation ? (await cache.match('/')) || (await cache.match('/index.html')) : undefined)
+      (navigation ? (await cache.match(`${BASE}/`)) || (await cache.match(`${BASE}/index.html`)) : undefined)
     if (cached) return cached
     return new Response('offline', { status: 503, statusText: 'Offline' })
   }

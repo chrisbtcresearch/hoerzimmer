@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Dann im Browser `http://127.0.0.1:47321` öffnen. Die Audiodateien liegen schon unter `public/audio/`. `npm run dev` erzeugt sie nicht neu.
+Dann im Browser `http://127.0.0.1:47321/hoerzimmer/` öffnen. Die Audiodateien liegen schon unter `public/audio/`. `npm run dev` erzeugt sie nicht neu.
 
 Für die installierbare Fassung mit Service Worker:
 
@@ -90,21 +90,19 @@ npm run preview
 
    Voraussetzung ist Python 3, `ffmpeg`/`ffprobe` und ein Netz für die Sprachausgabe. Unter Windows, ohne die Shell-Datei: `py -3 -m venv .venv`, dann `.venv\Scripts\pip install -r scripts/requirements.txt` und `.venv\Scripts\python scripts/build_library.py`.
 
+4. Die neuen MP3s mit committen und nach `main` schieben. GitHub Actions baut die Seite neu und veröffentlicht sie. Die Sprachausgabe läuft dabei nicht noch einmal; es werden die Dateien aus dem Repository genommen.
+
+   Die öffentliche Adresse ist [https://chrisbtcresearch.github.io/hoerzimmer/](https://chrisbtcresearch.github.io/hoerzimmer/).
+
 ## Aufs iPhone bringen
 
-Die Seite muss über eine **https**-Adresse laufen. Sonst erlaubt Safari weder „Zum Home-Bildschirm“ mit Offline-Funktion noch den Service Worker.
+Die Seite liegt unter [https://chrisbtcresearch.github.io/hoerzimmer/](https://chrisbtcresearch.github.io/hoerzimmer/). Sie muss über **https** laufen, sonst erlaubt Safari weder „Zum Home-Bildschirm“ mit Offline-Funktion noch den Service Worker.
 
-Der einfachste Weg ohne Programmieren, am Computer:
+1. Die Adresse auf dem iPhone in **Safari** öffnen.
+2. Unten auf das Teilen-Symbol tippen, dann **Zum Home-Bildschirm**.
+3. Hörzimmer wie eine App öffnen.
 
-1. Im Projektordner einmal `npm install` und danach `npm run build` ausführen. Es entsteht der Ordner `dist`. Die Hördateien liegen schon im Projekt, dafür ist kein Sprachdienst mehr nötig.
-2. Im Browser [https://app.netlify.com/drop](https://app.netlify.com/drop) öffnen. Ein kostenloses Netlify-Konto genügt (E-Mail).
-3. Den Ordner `dist` auf die Seite ziehen.
-4. Netlify zeigt eine Adresse wie `https://irgendwas.netlify.app`. Diese Adresse auf dem iPhone in **Safari** öffnen.
-5. Unten auf das Teilen-Symbol tippen, dann **Zum Home-Bildschirm**. Hörzimmer wie eine App öffnen.
-
-Direktlinks auf ein Buch funktionieren, weil `dist` die Datei `_redirects` enthält.
-
-Wer lieber die Kommandozeile nutzt: `npx vercel deploy dist --prod` ergibt eine `https://….vercel.app`-Adresse. Dafür ist ein kostenloses Vercel-Konto nötig. Ein automatisches Hochladen von hier aus geht nicht, weil dafür ein solches Konto fehlt.
+Ein Push auf `main` startet GitHub Actions: `npm ci` und `npm run build`, dann Veröffentlichung des Ordners `dist`. Die Hördateien werden dabei nicht neu erzeugt.
 
 ## Bedienung
 

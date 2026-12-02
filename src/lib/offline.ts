@@ -3,8 +3,15 @@ import type { Book } from '@/lib/types'
 
 export const AUDIO_CACHE = 'book-audio'
 
+/** Prefix a root-absolute asset path with the Vite base (`/hoerzimmer/`). */
+export function withBase(path: string): string {
+  if (/^https?:\/\//.test(path)) return path
+  const suffix = path.replace(/^\//, '')
+  return `${import.meta.env.BASE_URL}${suffix}`
+}
+
 export function audioUrl(path: string): string {
-  return new URL(path, window.location.origin).href
+  return new URL(withBase(path), window.location.origin).href
 }
 
 export async function downloadedIds(books: Book[]): Promise<Set<string>> {
@@ -14,7 +21,10 @@ export async function downloadedIds(books: Book[]): Promise<Set<string>> {
   const have = new Set(keys.map((request) => new URL(request.url).pathname))
   const ids = new Set<string>()
   for (const book of books) {
-    if (book.chapters.length > 0 && book.chapters.every((chapter) => have.has(chapter.audio))) {
+    if (
+      book.chapters.length > 0 &&
+      book.chapters.every((chapter) => have.has(new URL(audioUrl(chapter.audio)).pathname))
+    ) {
       ids.add(book.id)
     }
   }
