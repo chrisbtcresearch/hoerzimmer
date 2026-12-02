@@ -1,22 +1,17 @@
+import { Bookmark } from 'lucide-react'
 import { useEffect, useRef } from 'react'
-import type { Chapter, Cue } from '@/lib/types'
-
-function cueIndexAt(cues: Cue[], time: number): number {
-  if (cues.length === 0) return -1
-  let found = 0
-  for (let index = 0; index < cues.length; index += 1) {
-    if (cues[index].start <= time + 0.08) found = index
-  }
-  return found
-}
+import { cueIndexAt } from '@/lib/cues'
+import type { Chapter } from '@/lib/types'
 
 export function Transcript({
   chapter,
   time,
+  marks = [],
   onSeek,
 }: {
   chapter: Chapter
   time: number
+  marks?: number[]
   onSeek: (time: number) => void
 }) {
   const activeRef = useRef<HTMLButtonElement | null>(null)
@@ -40,8 +35,16 @@ export function Transcript({
     activeRef.current?.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' })
   }, [activeId, chapter.index])
 
+  const marked = new Set<number>()
+  for (const mark of marks) {
+    const index = cueIndexAt(cues, mark)
+    if (index >= 0) marked.add(index)
+  }
+
   const titleCue = cues.find((cue) => cue.paragraph < 0)
+  const titleIndex = titleCue ? cues.indexOf(titleCue) : -1
   const titleActive = active?.paragraph === -1
+  const titleMarked = titleIndex >= 0 && marked.has(titleIndex)
 
   return (
     <div className="mt-3">
@@ -56,6 +59,7 @@ export function Transcript({
             aria-current={titleActive ? 'true' : undefined}
             onClick={() => onSeek(titleCue.start)}
           >
+            {titleMarked ? <BookmarkMark /> : null}
             {chapter.title}
           </button>
         ) : (
@@ -74,6 +78,7 @@ export function Transcript({
               {sentences.map((cue) => {
                 const cueKey = `${cue.paragraph}:${cue.start}:${cue.text.slice(0, 24)}`
                 const isActive = active === cue
+                const isMarked = marked.has(cues.indexOf(cue))
                 return (
                   <button
                     key={cueKey}
@@ -85,6 +90,7 @@ export function Transcript({
                     aria-current={isActive ? 'true' : undefined}
                     onClick={() => onSeek(cue.start)}
                   >
+                    {isMarked ? <BookmarkMark /> : null}
                     {cue.text}
                   </button>
                 )
@@ -94,5 +100,14 @@ export function Transcript({
         })}
       </div>
     </div>
+  )
+}
+
+function BookmarkMark() {
+  return (
+    <>
+      <span className="sr-only">Lesezeichen. </span>
+      <Bookmark className="mr-1.5 inline h-3.5 w-3.5 -translate-y-px fill-current text-primary align-middle" aria-hidden="true" />
+    </>
   )
 }

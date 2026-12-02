@@ -1,11 +1,13 @@
 import { ChevronLeft, Download, List, Pause, Play, Trash2 } from 'lucide-react'
 import { useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
+import { Bookmarks } from '@/components/Bookmarks'
 import { ThemeToggle } from '@/components/ThemeToggle'
 import { Transcript } from '@/components/Transcript'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import { Slider } from '@/components/ui/slider'
+import { useBookmarks } from '@/lib/bookmarks'
 import { useLibrary } from '@/lib/library'
 import { useOfflineLibrary } from '@/lib/offline'
 import { usePlayback } from '@/lib/playback'
@@ -52,6 +54,7 @@ export function PlayerScreen() {
 
 function Player({ book }: { book: Book }) {
   const playback = usePlayback(book)
+  const bookmarks = useBookmarks(book.id)
   const offline = useOfflineLibrary([book])
   const [chaptersOpen, setChaptersOpen] = useState(false)
   const [dragValue, setDragValue] = useState<number | null>(null)
@@ -88,7 +91,12 @@ function Player({ book }: { book: Book }) {
           Im Buch {formatClock(place)} von {formatLength(book.duration)}
         </p>
         {chapter ? (
-          <Transcript chapter={chapter} time={shownTime} onSeek={playback.playFrom} />
+          <Transcript
+            chapter={chapter}
+            time={shownTime}
+            marks={bookmarks.bookmarks.filter((item) => item.chapterIndex === chapter.index).map((item) => item.time)}
+            onSeek={playback.playFrom}
+          />
         ) : null}
 
         {book.quellenpruefung.trim() ? (
@@ -154,6 +162,14 @@ function Player({ book }: { book: Book }) {
             </Button>
           </div>
         </div>
+
+        <Bookmarks
+          book={book}
+          chapterIndex={playback.chapterIndex}
+          time={shownTime}
+          store={bookmarks}
+          onPlayAt={playback.playAt}
+        />
 
         <div className="mt-1 flex flex-wrap items-center justify-between gap-2">
           <Dialog open={chaptersOpen} onOpenChange={setChaptersOpen}>

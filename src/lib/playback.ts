@@ -296,6 +296,7 @@ export function usePlayback(book: Book) {
     seek: (time: number) => loadRef.current(chapterRef.current, time, playingRef.current),
     playFrom: (time: number) => loadRef.current(chapterRef.current, time, true),
     goToChapter: (index: number) => loadRef.current(index, 0, true),
+    playAt: (index: number, time: number) => loadRef.current(index, time, true),
     setSpeed: (next: number) => {
       speedRef.current = next
       setSpeedState(next)
