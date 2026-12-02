@@ -1,68 +1,56 @@
 [
   {
-    "text": "Blink fünf: Drei Welten.",
+    "text": "Blink sechs: Der Pfad wird nur angedeutet.",
     "start": 0,
-    "end": 2.88,
+    "end": 3.87,
     "paragraph": -1
   },
   {
-    "text": "Zur Gliederung des Menschen stellt Steiner drei Welten.",
-    "start": 2.88,
-    "end": 6.81,
+    "text": "Am Ende des Buches spricht Steiner vom Pfad der Erkenntnis.",
+    "start": 3.87,
+    "end": 7.98,
     "paragraph": 0
   },
   {
-    "text": "Die physische Welt ist die der Körper und der sinnlichen Tatsachen.",
-    "start": 6.81,
-    "end": 11.29,
+    "text": "Er verspricht keine Technik in wenigen Sätzen.",
+    "start": 7.98,
+    "end": 11.54,
     "paragraph": 0
   },
   {
-    "text": "Die seelische Welt ist die der Sympathien und Antipathien, der Kräfte, die anziehen und abstoßen, ohne selbst Farbe und Gewicht zu haben.",
-    "start": 11.29,
-    "end": 20.62,
+    "text": "Er sagt, dass höhere Erkenntnis dieselbe Nüchternheit braucht wie das gewöhnliche Denken, nur auf ein Gebiet gerichtet, das die Sinne nicht betreten.",
+    "start": 11.54,
+    "end": 21.08,
     "paragraph": 0
   },
   {
-    "text": "Die geistige Welt ist die der Wesen und Gesetze, die das Denken berührt, wenn es nicht nur private Bilder schiebt, sondern Zusammenhänge erkennt.",
-    "start": 20.62,
-    "end": 29.83,
+    "text": "Ehrfurcht vor der Wahrheit, innere Ruhe und ein Denken, das sich nicht von jedem Wunsch fortreißen lässt, sind die Schwelle.",
+    "start": 21.08,
+    "end": 28.75,
     "paragraph": 0
   },
   {
-    "text": "Nach dem Tod, in seiner Schilderung, durchlebt der Mensch eine Läuterung im Seelischen.",
-    "start": 29.83,
-    "end": 35.65,
+    "text": "Die eigentlichen Übungen verweist er in das Buch über die Erkenntnis der höheren Welten.",
+    "start": 28.75,
+    "end": 34.47,
     "paragraph": 1
   },
   {
-    "text": "Wünsche, die nur am sinnlichen Leib erfüllbar waren, müssen abklingen.",
-    "start": 35.65,
-    "end": 40.78,
+    "text": "Theosophie soll vorher klären, wovon man überhaupt redet.",
+    "start": 34.47,
+    "end": 39.0,
     "paragraph": 1
   },
   {
-    "text": "Danach tritt das Ich in ein geistiges Dasein, in dem die Ernte des Lebens zum Keim eines nächsten werden kann.",
-    "start": 40.78,
-    "end": 47.78,
+    "text": "Nicht von einer zweiten Welt neben der unseren, wie ein Hinterzimmer.",
+    "start": 39.0,
+    "end": 43.83,
     "paragraph": 1
   },
   {
-    "text": "Die Namen dieser Stufen sind weniger wichtig als die Richtung.",
-    "start": 47.78,
-    "end": 52.11,
-    "paragraph": 1
-  },
-  {
-    "text": "Nichts seelisch Erlebtes ist für Steiner Abfall.",
-    "start": 52.11,
-    "end": 55.72,
-    "paragraph": 1
-  },
-  {
-    "text": "Es wird umgeschmolzen.",
-    "start": 55.72,
-    "end": 58.03,
+    "text": "Sondern von den Gliedern der einen Welt, die im sinnlichen Alltag nur zum Teil sichtbar werden.",
+    "start": 43.83,
+    "end": 50.23,
     "paragraph": 1
   }
 ]

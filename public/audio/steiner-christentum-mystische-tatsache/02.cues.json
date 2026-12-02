@@ -1,80 +1,68 @@
 [
   {
-    "text": "Blink zwei: Mythus und Einweihung.",
+    "text": "Blink drei: Die Evangelien als Einweihungsschriften.",
     "start": 0,
-    "end": 3.43,
+    "end": 4.4,
     "paragraph": -1
   },
   {
-    "text": "Mythen sind in diesem Buch keine kindlichen Erklärungen für Gewitter.",
-    "start": 3.43,
-    "end": 8.06,
+    "text": "An diesem Punkt liest Steiner die Evangelien.",
+    "start": 4.4,
+    "end": 7.91,
     "paragraph": 0
   },
   {
-    "text": "Sie sind Bilder eines inneren Weges, festgehalten so, dass eine Gemeinschaft sich daran erinnern konnte.",
-    "start": 8.06,
-    "end": 15.05,
+    "text": "Er bestreitet nicht, dass sie von einem Menschen in Palästina sprechen.",
+    "start": 7.91,
+    "end": 12.86,
     "paragraph": 0
   },
   {
-    "text": "Osiris, der zerstückelt und gesucht wird, Dionysos, der leidet und wiederkehrt, Herakles in seinen Arbeiten.",
-    "start": 15.05,
-    "end": 23.51,
+    "text": "Er bestreitet, dass man sie versteht, wenn man sie nur wie einen Polizeibericht oder nur wie eine erfundene Legende liest.",
+    "start": 12.86,
+    "end": 21.0,
     "paragraph": 0
   },
   {
-    "text": "Steiner deutet solche Züge als Spiegel dessen, was der Einzuweihende an sich erfahren sollte.",
-    "start": 23.51,
-    "end": 30.08,
+    "text": "In ihrer Komposition erkennt er den Gang einer Einweihung wieder.",
+    "start": 21.0,
+    "end": 25.5,
     "paragraph": 0
   },
   {
-    "text": "Das niedere Seelenleben wird zerlegt.",
-    "start": 30.08,
-    "end": 33.19,
+    "text": "Taufe, Versuchung, Verklärung, Leiden, Tod und Auferstehung sind für ihn Stufen, die der Myste im Tempel innerlich durchmaß und die nun als das Leben eines Einzelnen erzählt werden.",
+    "start": 25.5,
+    "end": 37.54,
     "paragraph": 0
   },
   {
-    "text": "Ein höheres muss daraus neu gesammelt werden.",
-    "start": 33.19,
-    "end": 36.66,
-    "paragraph": 0
-  },
-  {
-    "text": "Die Philosophie der Griechen steht für ihn nicht außerhalb dieses Zusammenhangs.",
-    "start": 36.66,
-    "end": 41.73,
+    "text": "Das ist der Sinn des Titels.",
+    "start": 37.54,
+    "end": 40.11,
     "paragraph": 1
   },
   {
-    "text": "Platon spricht so, dass man die Mysterien noch im Rücken hört.",
-    "start": 41.73,
-    "end": 46.22,
+    "text": "Eine mystische Tatsache ist kein bloßer Vergleich und kein bloßer Glaube.",
+    "start": 40.11,
+    "end": 45.36,
     "paragraph": 1
   },
   {
-    "text": "Das Denken beginnt, öffentlich zu sagen, was der Kult im Bild verhüllt hatte.",
-    "start": 46.22,
-    "end": 51.66,
+    "text": "Steiner meint, dass der Vorgang der Einweihung in Jesus Christus auf dem Boden der Geschichte wirklich geworden sei.",
+    "start": 45.36,
+    "end": 52.81,
     "paragraph": 1
   },
   {
-    "text": "Damit ist eine Gefahr und eine Möglichkeit da.",
-    "start": 51.66,
-    "end": 55.39,
+    "text": "Was früher im Verborgenen an wenigen geschah, soll hier so geschehen sein, dass es für alle erzählbar wurde.",
+    "start": 52.81,
+    "end": 60.05,
     "paragraph": 1
   },
   {
-    "text": "Die Gefahr, dass das Bild zur bloßen Sage verflacht.",
-    "start": 55.39,
-    "end": 59.34,
-    "paragraph": 1
-  },
-  {
-    "text": "Die Möglichkeit, dass Erkenntnis nicht länger das Vorrecht eines Tempelkreises bleibt.",
-    "start": 59.34,
-    "end": 65.14,
+    "text": "Die Evangelisten schreiben, in seiner Sicht, aus einer Erkenntnis dieses Vorgangs, nicht aus der Absicht, einen Roman zu formen.",
+    "start": 60.05,
+    "end": 68.76,
     "paragraph": 1
   }
 ]

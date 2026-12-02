@@ -1,62 +1,68 @@
 [
   {
-    "text": "Blink drei: Erkennen heißt verbinden.",
+    "text": "Blink vier: Der freie Entschluss.",
     "start": 0,
-    "end": 3.31,
+    "end": 3.17,
     "paragraph": -1
   },
   {
-    "text": "Steiner nennt den Menschen ein Wesen, das die Welt unfertig vorfindet und sie im Erkennen mitvollendet.",
-    "start": 3.31,
-    "end": 9.92,
+    "text": "Im zweiten Teil fragt Steiner, wie ein Handeln frei sein kann.",
+    "start": 3.17,
+    "end": 7.74,
     "paragraph": 0
   },
   {
-    "text": "Die Natur liefert die eine Hälfte der Wirklichkeit, die Wahrnehmung.",
-    "start": 9.92,
-    "end": 14.47,
+    "text": "Unfrei ist, wer nur aus Trieb, aus Gewohnheit oder aus einem Gebot handelt, das er nicht zu seinem eigenen Grund gemacht hat.",
+    "start": 7.74,
+    "end": 16.02,
     "paragraph": 0
   },
   {
-    "text": "Der Mensch bringt die andere Hälfte herbei, den Begriff.",
-    "start": 14.47,
-    "end": 18.52,
+    "text": "Frei wird ein Handeln, wenn sein Motiv aus dem Denken des Handelnden stammt.",
+    "start": 16.02,
+    "end": 21.08,
     "paragraph": 0
   },
   {
-    "text": "Beide gehören zusammen.",
-    "start": 18.52,
-    "end": 20.86,
-    "paragraph": 0
-  },
-  {
-    "text": "Eine Erkenntnislehre, die beim Denken schon an der Tür stehen bleibt, erklärt nicht die Welt.",
-    "start": 20.86,
-    "end": 27.09,
-    "paragraph": 0
-  },
-  {
-    "text": "Sie erklärt nur, warum sie vor der Welt haltmacht.",
-    "start": 27.09,
-    "end": 31.13,
-    "paragraph": 0
-  },
-  {
-    "text": "Deshalb weist Steiner die Ansicht zurück, der Mensch sei zum Scheinwissen verurteilt.",
-    "start": 31.13,
-    "end": 36.73,
+    "text": "Das Denken gibt nicht nur Bilder der Welt.",
+    "start": 21.08,
+    "end": 24.31,
     "paragraph": 1
   },
   {
-    "text": "Eine Grenze der Erkenntnis liegt dort, wo jemand nicht weiterdenkt, nicht dort, wo die Welt aufhört, denkbar zu sein.",
-    "start": 36.73,
-    "end": 44.99,
+    "text": "Es kann auch die Gründe eines Tuns hervorbringen.",
+    "start": 24.31,
+    "end": 27.87,
     "paragraph": 1
   },
   {
-    "text": "Freiheit im Erkennen heißt, diesen Schritt selbst zu tun, statt ihn einer Autorität zu überlassen.",
-    "start": 44.99,
-    "end": 51.74,
+    "text": "Steiner nennt die Vorstellung, die ein Handeln tragen soll, eine Intuition.",
+    "start": 27.87,
+    "end": 33.14,
+    "paragraph": 1
+  },
+  {
+    "text": "Sie ist kein Einfall aus dem Nebel.",
+    "start": 33.14,
+    "end": 36.0,
+    "paragraph": 1
+  },
+  {
+    "text": "Sie ist ein gedachter Grund, den der Mensch klar erfasst und dann zur Tat macht.",
+    "start": 36.0,
+    "end": 41.44,
+    "paragraph": 1
+  },
+  {
+    "text": "Wer so handelt, gehorcht nicht einem fremden Gesetz und auch nicht einer Laune.",
+    "start": 41.44,
+    "end": 46.7,
+    "paragraph": 1
+  },
+  {
+    "text": "Er tut, was er als richtig eingesehen hat.",
+    "start": 46.7,
+    "end": 50.38,
     "paragraph": 1
   }
 ]

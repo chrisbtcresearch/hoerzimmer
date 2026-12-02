@@ -1,62 +1,80 @@
 [
   {
-    "text": "Blink zwei: Die Jahre, von denen die vier Evangelien schweigen.",
+    "text": "Blink drei: Essener, Opfer und eine Stimme.",
     "start": 0,
-    "end": 5.26,
+    "end": 4.01,
     "paragraph": -1
   },
   {
-    "text": "Steiner schildert einen jungen Menschen von ungewöhnlicher Offenheit und von wachsender Einsamkeit.",
-    "start": 5.26,
-    "end": 11.61,
+    "text": "Unter den Gemeinschaften, denen Jesus nach Steiners Schilderung begegnet, sind die Essener.",
+    "start": 4.01,
+    "end": 10.12,
     "paragraph": 0
   },
   {
-    "text": "Jesus von Nazareth durchwandert, in diesem Bericht, Gegenden und Gemeinschaften und nimmt wahr, was aus den alten heiligen Wegen geworden ist.",
-    "start": 11.61,
-    "end": 20.85,
+    "text": "Er sieht eine hohe Reinheit, ein geordnetes Leben, eine wirkliche Bemühung um das Heilige.",
+    "start": 10.12,
+    "end": 16.46,
     "paragraph": 0
   },
   {
-    "text": "Er hört Gebete, die sich fortsetzen, obwohl die Nähe, von der sie sprechen, nicht mehr in ihnen wohnt.",
-    "start": 20.85,
-    "end": 27.89,
+    "text": "Und er sieht die Kehrseite, die Steiner scharf zeichnet.",
+    "start": 16.46,
+    "end": 20.48,
     "paragraph": 0
   },
   {
-    "text": "Er sieht Frömmigkeit, die Form behalten hat und Kraft verloren.",
-    "start": 27.89,
-    "end": 32.69,
+    "text": "Die Reinheit des einen Kreises wird möglich, indem das Ungeordnete umso stärker auf den Menschen lastet, die draußen bleiben.",
+    "start": 20.48,
+    "end": 28.7,
     "paragraph": 0
   },
   {
-    "text": "Das ist keine Anklage aus Hochmut.",
-    "start": 32.69,
-    "end": 35.81,
+    "text": "Heiligkeit, die sich einen geschützten Bezirk baut, schiebt die Finsternis vor die Tür.",
+    "start": 28.7,
+    "end": 34.81,
+    "paragraph": 0
+  },
+  {
+    "text": "Ähnlich ergeht es den alten Opferwegen.",
+    "start": 34.81,
+    "end": 37.94,
     "paragraph": 1
   },
   {
-    "text": "Steiner zeichnet einen Menschen, der mitleidet, was er sieht, bis das Mitleiden selbst zur Erkenntnis wird.",
-    "start": 35.81,
-    "end": 43.19,
+    "text": "Steiner lässt Jesus erfahren, dass die Opfer, die einmal Träger einer göttlichen Gegenwart waren, diese Gegenwart nicht mehr in derselben Art herbeiführen.",
+    "start": 37.94,
+    "end": 47.85,
     "paragraph": 1
   },
   {
-    "text": "Die Jahre der Stille sind Jahre einer Erziehung durch die Gegenwart.",
-    "start": 43.19,
-    "end": 47.65,
+    "text": "Eine Stimme, verwandt mit dem, was die Überlieferung Bath-Kol nennt, die Tochter der Stimme, spricht in diese Erfahrung hinein.",
+    "start": 47.85,
+    "end": 56.34,
     "paragraph": 1
   },
   {
-    "text": "Nicht durch eine Schule, die ihn unterrichtet, sondern durch das Gewicht dessen, was die religiöse Welt noch sagt und nicht mehr tragen kann.",
-    "start": 47.65,
-    "end": 56.6,
+    "text": "Die alten Handlungen erreichen den Himmel nicht mehr so, wie sie ihn einmal erreicht haben.",
+    "start": 56.34,
+    "end": 62.09,
     "paragraph": 1
   },
   {
-    "text": "Das fünfte Evangelium ist vor allem die Geschichte dieser Last.",
-    "start": 56.6,
-    "end": 61.01,
+    "text": "Das ist der schmerzhafte Kern des fünften Evangeliums.",
+    "start": 62.09,
+    "end": 66.28,
+    "paragraph": 1
+  },
+  {
+    "text": "Nicht ein neuer Moralssatz.",
+    "start": 66.28,
+    "end": 68.84,
+    "paragraph": 1
+  },
+  {
+    "text": "Ein Erlöschen, das jemand bis in den Leib hinein mitmacht.",
+    "start": 68.84,
+    "end": 73.1,
     "paragraph": 1
   }
 ]

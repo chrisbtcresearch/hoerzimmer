@@ -1,44 +1,80 @@
 [
   {
-    "text": "Fazit.",
+    "text": "Die wichtigsten Erkenntnisse.",
     "start": 0,
-    "end": 1.67,
+    "end": 2.6,
     "paragraph": -1
   },
   {
-    "text": "Theosophie ist Steiners knappe Karte des Menschen.",
-    "start": 1.67,
-    "end": 5.28,
+    "text": "Erstens.",
+    "start": 2.6,
+    "end": 4.15,
     "paragraph": 0
   },
   {
-    "text": "Leib, Seele und Geist sind nicht drei Meinungen, sondern drei Arten, wie Wirklichkeit sich zeigt.",
-    "start": 5.28,
-    "end": 12.11,
+    "text": "Der Mensch geht für Steiner nicht im physischen Leib auf.",
+    "start": 4.15,
+    "end": 7.89,
     "paragraph": 0
   },
   {
-    "text": "Das Ich steht in der Mitte.",
-    "start": 12.11,
-    "end": 14.46,
+    "text": "Ätherleib, Astralleib und Ich gehören zu seiner vollen Gestalt.",
+    "start": 7.89,
+    "end": 12.51,
     "paragraph": 0
   },
   {
-    "text": "Es erbt eine leibliche und seelische Ausstattung, und es ist fähig, daran zu arbeiten.",
-    "start": 14.46,
-    "end": 20.52,
-    "paragraph": 0
+    "text": "Zweitens.",
+    "start": 12.51,
+    "end": 14.14,
+    "paragraph": 1
   },
   {
-    "text": "Wiederverkörperung und Schicksal sind die große Zeitform dieser Arbeit.",
-    "start": 20.52,
-    "end": 25.4,
-    "paragraph": 0
+    "text": "Seele ist die Art, wie die Welt zur eigenen Freude und zum eigenen Schmerz wird.",
+    "start": 14.14,
+    "end": 19.84,
+    "paragraph": 1
   },
   {
-    "text": "Der Erkenntnispfad beginnt nicht mit Bildern, sondern mit der Frage, ob der Mensch sein Denken so führen kann, dass es mehr trägt als seine Stimmung.",
-    "start": 25.4,
-    "end": 34.75,
-    "paragraph": 0
+    "text": "Geist ist die Art, wie sie als Wahrheit aufgeht.",
+    "start": 19.84,
+    "end": 23.58,
+    "paragraph": 1
+  },
+  {
+    "text": "Drittens.",
+    "start": 23.58,
+    "end": 25.12,
+    "paragraph": 2
+  },
+  {
+    "text": "Was den Tod überdauert, ist nicht das Alltagsgedächtnis, sondern das Ich mit der Frucht seiner Verwandlung.",
+    "start": 25.12,
+    "end": 32.29,
+    "paragraph": 2
+  },
+  {
+    "text": "Viertens.",
+    "start": 32.29,
+    "end": 33.91,
+    "paragraph": 3
+  },
+  {
+    "text": "Schicksal ist der wiederkehrende Zusammenhang von Tat und Lage, kein Freibrief, über das Leid anderer zu richten.",
+    "start": 33.91,
+    "end": 41.58,
+    "paragraph": 3
+  },
+  {
+    "text": "Fünftens.",
+    "start": 41.58,
+    "end": 43.22,
+    "paragraph": 4
+  },
+  {
+    "text": "Höhere Erkenntnis soll dieselbe Klarheit verlangen wie das Denken im Wachen, nicht weniger.",
+    "start": 43.22,
+    "end": 49.32,
+    "paragraph": 4
   }
 ]

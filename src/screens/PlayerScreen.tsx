@@ -85,7 +85,7 @@ function Player({ book }: { book: Book }) {
 
       <article className="flex-1 px-5 pt-6 pb-8" lang={book.language}>
         <p className="text-xs tracking-[0.16em] text-muted-foreground uppercase">
-          {formatClock(place)} von {formatLength(book.duration)}
+          Im Buch {formatClock(place)} von {formatLength(book.duration)}
         </p>
         {chapter ? (
           <Transcript chapter={chapter} time={shownTime} onSeek={playback.playFrom} />
@@ -96,7 +96,7 @@ function Player({ book }: { book: Book }) {
             Quellenprüfung
           </summary>
           <div className="px-4 pb-4 text-sm leading-relaxed whitespace-pre-wrap text-muted-foreground">
-            {book.quellenpruefung}
+            {book.quellenpruefung.replace(/^\s*Quellenprüfung\s*\n/, '').trim()}
           </div>
         </details>
       </article>
@@ -112,6 +112,7 @@ function Player({ book }: { book: Book }) {
         ) : null}
         {offline.message ? <p className="mb-3 text-sm">{offline.message}</p> : null}
 
+        <p className="mb-1 text-center text-xs text-muted-foreground">Im Kapitel</p>
         <div className="flex items-center gap-3">
           <span className="w-11 text-xs tabular-nums text-muted-foreground">{formatClock(shownTime)}</span>
           <Slider

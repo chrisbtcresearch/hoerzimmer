@@ -1,44 +1,74 @@
 [
   {
-    "text": "Fazit.",
+    "text": "Die wichtigsten Erkenntnisse.",
     "start": 0,
-    "end": 1.67,
+    "end": 2.6,
     "paragraph": -1
   },
   {
-    "text": "Die Pariser Kosmogonie von 1906 ist ein mündlicher Umriss dessen, was Steiner später ausführlich aufschreibt.",
-    "start": 1.67,
-    "end": 9.73,
+    "text": "Erstens.",
+    "start": 2.6,
+    "end": 4.15,
     "paragraph": 0
   },
   {
-    "text": "Die Welt wird in Stufen, damit ein Ich erwachen kann.",
-    "start": 9.73,
-    "end": 13.75,
+    "text": "Kosmogonie ist für Steiner die Herkunft des Ich, nicht nur die Herkunft der Stoffe.",
+    "start": 4.15,
+    "end": 9.77,
     "paragraph": 0
   },
   {
-    "text": "Schlaf und Wachen zeigen den Unterschied von Leib und Bewusstsein im Kleinen.",
-    "start": 13.75,
-    "end": 18.96,
-    "paragraph": 0
+    "text": "Zweitens.",
+    "start": 9.77,
+    "end": 11.4,
+    "paragraph": 1
   },
   {
-    "text": "Das Johannes-Evangelium sagt denselben Vorgang als Ankunft des Logos in der Geschichte.",
-    "start": 18.96,
-    "end": 25.09,
-    "paragraph": 0
+    "text": "Saturn, Sonne, Mond und Erde benennen aufeinanderfolgende Anlagen von Leib, Leben, Empfindung und Ich.",
+    "start": 11.4,
+    "end": 19.08,
+    "paragraph": 1
   },
   {
-    "text": "Okkultismus ist der Name für den Blick, der diese Zusammenhänge sucht, und er bleibt an Nüchternheit gebunden.",
-    "start": 25.09,
-    "end": 32.39,
-    "paragraph": 0
+    "text": "Drittens.",
+    "start": 19.08,
+    "end": 20.62,
+    "paragraph": 2
   },
   {
-    "text": "Wer die englische Bearbeitung dieser Stunden gehört hat, hört hier dieselbe Spur auf Deutsch, an der Quelle der Vorträge.",
-    "start": 32.39,
-    "end": 40.18,
-    "paragraph": 0
+    "text": "Die Erde ist der Ort, an dem das Bewusstsein aus dem Traum in die Freiheit übergeht.",
+    "start": 20.62,
+    "end": 26.42,
+    "paragraph": 2
+  },
+  {
+    "text": "Viertens.",
+    "start": 26.42,
+    "end": 28.05,
+    "paragraph": 3
+  },
+  {
+    "text": "Das Johannes-Evangelium liest er als Geistesschrift des Logos, nicht als gleichgültigen Rahmen um eine Moral.",
+    "start": 28.05,
+    "end": 35.51,
+    "paragraph": 3
+  },
+  {
+    "text": "Fünftens.",
+    "start": 35.51,
+    "end": 37.14,
+    "paragraph": 4
+  },
+  {
+    "text": "Okkultismus ohne Klarheit des Denkens ist ein Rückfall.",
+    "start": 37.14,
+    "end": 41.33,
+    "paragraph": 4
+  },
+  {
+    "text": "Klarheit ohne den Geist ist eine Verkürzung.",
+    "start": 41.33,
+    "end": 44.83,
+    "paragraph": 4
   }
 ]

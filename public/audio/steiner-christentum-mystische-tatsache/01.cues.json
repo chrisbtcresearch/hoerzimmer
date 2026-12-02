@@ -1,74 +1,80 @@
 [
   {
-    "text": "Blink eins: Was die Mysterien verbargen.",
+    "text": "Blink zwei: Mythus und Einweihung.",
     "start": 0,
-    "end": 3.63,
+    "end": 3.43,
     "paragraph": -1
   },
   {
-    "text": "Steiner liest das frühe Christentum nicht als bloßen Abbruch der alten Welt und nicht als eine Moral, die man auch ohne seine Geschichten haben könnte.",
-    "start": 3.63,
-    "end": 12.89,
+    "text": "Mythen sind in diesem Buch keine kindlichen Erklärungen für Gewitter.",
+    "start": 3.43,
+    "end": 8.06,
     "paragraph": 0
   },
   {
-    "text": "Er liest es von den Mysterien her.",
-    "start": 12.89,
-    "end": 15.89,
+    "text": "Sie sind Bilder eines inneren Weges, festgehalten so, dass eine Gemeinschaft sich daran erinnern konnte.",
+    "start": 8.06,
+    "end": 15.05,
     "paragraph": 0
   },
   {
-    "text": "In Eleusis, in ägyptischen und anderen Kulten wurde, nach seiner Darstellung, nicht nur geglaubt.",
-    "start": 15.89,
-    "end": 22.85,
+    "text": "Osiris, der zerstückelt und gesucht wird, Dionysos, der leidet und wiederkehrt, Herakles in seinen Arbeiten.",
+    "start": 15.05,
+    "end": 23.51,
     "paragraph": 0
   },
   {
-    "text": "Es wurde ein Weg gegangen.",
-    "start": 22.85,
-    "end": 25.24,
+    "text": "Steiner deutet solche Züge als Spiegel dessen, was der Einzuweihende an sich erfahren sollte.",
+    "start": 23.51,
+    "end": 30.08,
     "paragraph": 0
   },
   {
-    "text": "Der Eintretende starb dem gewöhnlichen Sehen und sollte zu einem anderen Sehen erwachen.",
-    "start": 25.24,
-    "end": 30.94,
+    "text": "Das niedere Seelenleben wird zerlegt.",
+    "start": 30.08,
+    "end": 33.19,
     "paragraph": 0
   },
   {
-    "text": "Was dort geschah, war an den Tempel gebunden, an Schweigen und an eine strenge Vorbereitung.",
-    "start": 30.94,
-    "end": 37.39,
+    "text": "Ein höheres muss daraus neu gesammelt werden.",
+    "start": 33.19,
+    "end": 36.66,
     "paragraph": 0
   },
   {
-    "text": "Diese Kulte starben als Einrichtungen.",
-    "start": 37.39,
-    "end": 40.65,
+    "text": "Die Philosophie der Griechen steht für ihn nicht außerhalb dieses Zusammenhangs.",
+    "start": 36.66,
+    "end": 41.73,
     "paragraph": 1
   },
   {
-    "text": "Steiner behauptet nicht, dass mit ihnen die Erfahrung verschwunden sei, von der sie lebten.",
-    "start": 40.65,
-    "end": 46.76,
+    "text": "Platon spricht so, dass man die Mysterien noch im Rücken hört.",
+    "start": 41.73,
+    "end": 46.22,
     "paragraph": 1
   },
   {
-    "text": "Er behauptet, dass ihr Inhalt eine neue Form suchte, als die alten Hüllen nicht mehr trugen.",
-    "start": 46.76,
-    "end": 53.28,
+    "text": "Das Denken beginnt, öffentlich zu sagen, was der Kult im Bild verhüllt hatte.",
+    "start": 46.22,
+    "end": 51.66,
     "paragraph": 1
   },
   {
-    "text": "Das Christentum ist für ihn diese Form.",
-    "start": 53.28,
-    "end": 56.37,
+    "text": "Damit ist eine Gefahr und eine Möglichkeit da.",
+    "start": 51.66,
+    "end": 55.39,
     "paragraph": 1
   },
   {
-    "text": "Nicht eine Lehre neben den Mysterien, sondern die Mysterien, insofern sie aus dem verschlossenen Raum in die Geschichte treten.",
-    "start": 56.37,
-    "end": 64.63,
+    "text": "Die Gefahr, dass das Bild zur bloßen Sage verflacht.",
+    "start": 55.39,
+    "end": 59.34,
+    "paragraph": 1
+  },
+  {
+    "text": "Die Möglichkeit, dass Erkenntnis nicht länger das Vorrecht eines Tempelkreises bleibt.",
+    "start": 59.34,
+    "end": 65.14,
     "paragraph": 1
   }
 ]

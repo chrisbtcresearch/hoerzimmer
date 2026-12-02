@@ -1,56 +1,62 @@
 [
   {
-    "text": "Blink zwei: Was die Wahrnehmung nicht zeigt.",
+    "text": "Blink drei: Erkennen heißt verbinden.",
     "start": 0,
-    "end": 3.68,
+    "end": 3.31,
     "paragraph": -1
   },
   {
-    "text": "Eine einzelne Wahrnehmung ist arm.",
-    "start": 3.68,
-    "end": 6.6,
+    "text": "Steiner nennt den Menschen ein Wesen, das die Welt unfertig vorfindet und sie im Erkennen mitvollendet.",
+    "start": 3.31,
+    "end": 9.92,
     "paragraph": 0
   },
   {
-    "text": "Sie zeigt, dass etwas da ist, aber noch nicht, was es im Zusammenhang der Welt bedeutet.",
-    "start": 6.6,
-    "end": 13.1,
+    "text": "Die Natur liefert die eine Hälfte der Wirklichkeit, die Wahrnehmung.",
+    "start": 9.92,
+    "end": 14.47,
     "paragraph": 0
   },
   {
-    "text": "Erst der Begriff hebt sie aus der Vereinzelung.",
-    "start": 13.1,
-    "end": 16.52,
+    "text": "Der Mensch bringt die andere Hälfte herbei, den Begriff.",
+    "start": 14.47,
+    "end": 18.52,
     "paragraph": 0
   },
   {
-    "text": "Der Begriff ist für Steiner kein Etikett, das der Mensch nachträglich anklebt.",
-    "start": 16.52,
-    "end": 21.94,
+    "text": "Beide gehören zusammen.",
+    "start": 18.52,
+    "end": 20.86,
     "paragraph": 0
   },
   {
-    "text": "Im Erkennen tritt zutage, was zur Sache gehört und was die Sinne allein nicht hergeben.",
-    "start": 21.94,
-    "end": 27.85,
+    "text": "Eine Erkenntnislehre, die beim Denken schon an der Tür stehen bleibt, erklärt nicht die Welt.",
+    "start": 20.86,
+    "end": 27.09,
     "paragraph": 0
   },
   {
-    "text": "Darum ist die Welt für den Erkennenden nicht in zwei Hälften zerrissen, in ein unerreichbares Ding an sich und ein bloßes Bild im Kopf.",
-    "start": 27.85,
-    "end": 36.45,
+    "text": "Sie erklärt nur, warum sie vor der Welt haltmacht.",
+    "start": 27.09,
+    "end": 31.13,
+    "paragraph": 0
+  },
+  {
+    "text": "Deshalb weist Steiner die Ansicht zurück, der Mensch sei zum Scheinwissen verurteilt.",
+    "start": 31.13,
+    "end": 36.73,
     "paragraph": 1
   },
   {
-    "text": "Die Trennung von Subjekt und Objekt ist der Ausgangspunkt des bewussten Lebens, nicht sein letztes Ergebnis.",
-    "start": 36.45,
-    "end": 43.56,
+    "text": "Eine Grenze der Erkenntnis liegt dort, wo jemand nicht weiterdenkt, nicht dort, wo die Welt aufhört, denkbar zu sein.",
+    "start": 36.73,
+    "end": 44.99,
     "paragraph": 1
   },
   {
-    "text": "Im denkenden Erkennen wächst zusammen, was die Wahrnehmung getrennt antrifft.",
-    "start": 43.56,
-    "end": 48.77,
+    "text": "Freiheit im Erkennen heißt, diesen Schritt selbst zu tun, statt ihn einer Autorität zu überlassen.",
+    "start": 44.99,
+    "end": 51.74,
     "paragraph": 1
   }
 ]

@@ -1,80 +1,56 @@
 [
   {
-    "text": "Blink eins: Denken, das sich selbst beobachtet.",
+    "text": "Blink zwei: Was die Wahrnehmung nicht zeigt.",
     "start": 0,
-    "end": 4.32,
+    "end": 3.68,
     "paragraph": -1
   },
   {
-    "text": "Steiner beginnt nicht bei einem Glaubenssatz.",
-    "start": 4.32,
-    "end": 7.5,
+    "text": "Eine einzelne Wahrnehmung ist arm.",
+    "start": 3.68,
+    "end": 6.6,
     "paragraph": 0
   },
   {
-    "text": "Er beginnt bei einer Tätigkeit, die jeder Mensch an sich bemerken kann.",
-    "start": 7.5,
-    "end": 12.31,
+    "text": "Sie zeigt, dass etwas da ist, aber noch nicht, was es im Zusammenhang der Welt bedeutet.",
+    "start": 6.6,
+    "end": 13.1,
     "paragraph": 0
   },
   {
-    "text": "Wer eine Rose ansieht, hat eine Wahrnehmung.",
-    "start": 12.31,
-    "end": 15.93,
+    "text": "Erst der Begriff hebt sie aus der Vereinzelung.",
+    "start": 13.1,
+    "end": 16.52,
     "paragraph": 0
   },
   {
-    "text": "Wer begreift, was er da sieht, denkt.",
-    "start": 15.93,
-    "end": 19.46,
+    "text": "Der Begriff ist für Steiner kein Etikett, das der Mensch nachträglich anklebt.",
+    "start": 16.52,
+    "end": 21.94,
     "paragraph": 0
   },
   {
-    "text": "Die Wahrnehmung gibt Farben, Formen und Düfte.",
-    "start": 19.46,
-    "end": 23.27,
+    "text": "Im Erkennen tritt zutage, was zur Sache gehört und was die Sinne allein nicht hergeben.",
+    "start": 21.94,
+    "end": 27.85,
     "paragraph": 0
   },
   {
-    "text": "Erst das Denken fügt daraus einen Zusammenhang.",
-    "start": 23.27,
-    "end": 26.78,
-    "paragraph": 0
-  },
-  {
-    "text": "Viele Theorien behandeln das Denken, als stünde es draußen vor der Welt und dürfe sie nur unsicher abbilden.",
-    "start": 26.78,
-    "end": 34.14,
+    "text": "Darum ist die Welt für den Erkennenden nicht in zwei Hälften zerrissen, in ein unerreichbares Ding an sich und ein bloßes Bild im Kopf.",
+    "start": 27.85,
+    "end": 36.45,
     "paragraph": 1
   },
   {
-    "text": "Steiner kehrt diese Ansicht um.",
-    "start": 34.14,
-    "end": 36.9,
+    "text": "Die Trennung von Subjekt und Objekt ist der Ausgangspunkt des bewussten Lebens, nicht sein letztes Ergebnis.",
+    "start": 36.45,
+    "end": 43.56,
     "paragraph": 1
   },
   {
-    "text": "Das Denken ist selbst ein Vorgang in der Wirklichkeit.",
-    "start": 36.9,
-    "end": 40.8,
-    "paragraph": 1
-  },
-  {
-    "text": "Es ist die Stelle, an der die Welt nicht nur auf den Menschen eindringt, sondern in ihm aufklart.",
-    "start": 40.8,
-    "end": 47.05,
-    "paragraph": 1
-  },
-  {
-    "text": "Wer das eigene Denken beobachtet, sieht nicht bloß ein privates Bild.",
-    "start": 47.05,
-    "end": 52.14,
-    "paragraph": 1
-  },
-  {
-    "text": "Er beobachtet die Tätigkeit, durch die Zusammenhänge fassbar werden.",
-    "start": 52.14,
-    "end": 57.29,
+    "text": "Im denkenden Erkennen wächst zusammen, was die Wahrnehmung getrennt antrifft.",
+    "start": 43.56,
+    "end": 48.77,
     "paragraph": 1
   }
 ]

@@ -158,6 +158,8 @@ def parse_file(path: Path) -> dict:
 
     chapters: list[dict] = []
     current: dict | None = None
+    # The opening sentence is spoken inside the first chapter, not as its own five-second track.
+    intro: list[str] = []
 
     def start(title_text: str, speak_title: bool) -> dict:
         chapter = {
@@ -171,11 +173,22 @@ def parse_file(path: Path) -> dict:
     for paragraph in paragraphs:
         if is_heading(paragraph):
             current = start(paragraph.strip(), True)
+            if intro:
+                current["paragraphs"] = intro + current["paragraphs"]
+                intro = []
             continue
         if current is None:
+            intro.append(paragraph)
+            continue
+        current["paragraphs"].append(paragraph)
+
+    if intro:
+        if chapters:
+            chapters[0]["paragraphs"] = intro + chapters[0]["paragraphs"]
+        else:
             opening = "Zum Hören" if language == "de" else "Opening"
             current = start(opening, False)
-        current["paragraphs"].append(paragraph)
+            current["paragraphs"].extend(intro)
 
     if not chapters:
         raise SystemExit(f"{path.name}: no chapters parsed")

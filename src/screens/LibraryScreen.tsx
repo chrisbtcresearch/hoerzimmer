@@ -27,7 +27,7 @@ export function LibraryScreen() {
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-5xl flex-col px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-16">
       <header className="flex items-start justify-between gap-4">
-        <div>
+        <div className="min-w-0 flex-1">
           <p className="text-xs tracking-[0.22em] text-muted-foreground uppercase">Zum Hören</p>
           <h1 className="font-display mt-1 text-4xl tracking-tight sm:text-5xl">Hörzimmer</h1>
           <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">

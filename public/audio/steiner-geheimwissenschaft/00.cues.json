@@ -1,8 +1,74 @@
 [
   {
-    "text": "Dies ist eine Zusammenfassung von Die Geheimwissenschaft im Umriss von Rudolf Steiner.",
+    "text": "Blink eins: Welche Wissenschaft das sein soll.",
     "start": 0,
-    "end": 5.98,
+    "end": 3.79,
+    "paragraph": -1
+  },
+  {
+    "text": "Dies ist eine Zusammenfassung von Die Geheimwissenschaft im Umriss von Rudolf Steiner.",
+    "start": 3.79,
+    "end": 9.6,
     "paragraph": 0
+  },
+  {
+    "text": "Steiner stellt das Buch unter einen anspruchsvollen Namen und mildert ihn sogleich.",
+    "start": 9.6,
+    "end": 15.0,
+    "paragraph": 1
+  },
+  {
+    "text": "Geheim ist diese Wissenschaft nicht, weil sie sich versteckt, sondern weil ihr Gegenstand sich dem gewöhnlichen Sinn nicht von selbst zeigt.",
+    "start": 15.0,
+    "end": 23.51,
+    "paragraph": 1
+  },
+  {
+    "text": "Im Umriss ist sie, weil ein Menschenleben nicht reicht, das Gebiet auszumalen, und weil ein Buch die Methode nicht ersetzen kann.",
+    "start": 23.51,
+    "end": 31.64,
+    "paragraph": 1
+  },
+  {
+    "text": "Wer Ergebnisse hören will, ohne den Weg der Prüfung mitzudenken, bekommt nach Steiner Meinungen, keine Erkenntnis.",
+    "start": 31.64,
+    "end": 39.31,
+    "paragraph": 1
+  },
+  {
+    "text": "Er grenzt sich von zwei Seiten ab.",
+    "start": 39.31,
+    "end": 42.19,
+    "paragraph": 2
+  },
+  {
+    "text": "Gegen eine Naturwissenschaft, die nur gelten lässt, was sich wägen und zählen lässt, und die daraus schließt, alles andere sei Einbildung.",
+    "start": 42.19,
+    "end": 51.24,
+    "paragraph": 2
+  },
+  {
+    "text": "Und gegen eine Schwärmerei, die innere Bilder schon deshalb für höher hält, weil sie ungewöhnlich sind.",
+    "start": 51.24,
+    "end": 57.94,
+    "paragraph": 2
+  },
+  {
+    "text": "Geheimwissenschaft soll dieselbe Redlichkeit haben wie die Forschung an der Natur, nur auf Wachen, Schlaf, Tod und Werden der Welt gerichtet.",
+    "start": 57.94,
+    "end": 67.15,
+    "paragraph": 2
+  },
+  {
+    "text": "Der Leser darf widersprechen.",
+    "start": 67.15,
+    "end": 69.76,
+    "paragraph": 2
+  },
+  {
+    "text": "Er soll aber wissen, welcher Art der Bericht ist.",
+    "start": 69.76,
+    "end": 73.46,
+    "paragraph": 2
   }
 ]
