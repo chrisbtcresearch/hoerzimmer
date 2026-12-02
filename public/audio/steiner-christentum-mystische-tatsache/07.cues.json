@@ -1,56 +1,62 @@
 [
   {
-    "text": "Ein Blick aus der Tradition.",
+    "text": "Blink sechs: Plato ist nach Steiner ein Mystiker, dessen Sokrates das Sterben als Weg zur Weisheit vorlebt und dessen Weltseele am Kreuz hängt.",
     "start": 0,
-    "end": 2.68,
+    "end": 9.85,
     "paragraph": -1
   },
   {
-    "text": "Die These hat Vorläufer bei den Lesern, die schon in der Alten Kirche die Evangelien mit der Sprache der Mysterien zusammenhörten, und sie hat Gegner bei jeder Auslegung, die nur den historischen Jesus der Quellenkritik gelten lässt.",
-    "start": 2.68,
-    "end": 16.84,
+    "text": "Im siebten Brief heißt es, über das Eigentliche gebe es keine Schrift von Plato; es entzünde sich nach langer Beschäftigung wie ein Funke in der Seele.",
+    "start": 9.85,
+    "end": 19.31,
     "paragraph": 0
   },
   {
-    "text": "Steiner stellt sich 1902 zwischen diese Lager.",
-    "start": 16.84,
-    "end": 21.14,
+    "text": "Steiner lässt die Echtheitsfrage ausdrücklich offen, weil es ihm nur auf die Gesinnung ankommt.",
+    "start": 19.31,
+    "end": 25.43,
     "paragraph": 0
   },
   {
-    "text": "Er will die historische Gestalt nicht auflösen, und er will die mystische Lesart nicht als nachträgliche Zutat behandeln.",
-    "start": 21.14,
-    "end": 28.91,
+    "text": "Im Phaidon stirbt Sokrates so, dass seine Freunde kein Mitleid empfinden, so glückselig erscheint er ihnen.",
+    "start": 25.43,
+    "end": 32.9,
     "paragraph": 0
   },
   {
-    "text": "Wer von diesem Buch zu den Vorträgen über die Evangelien und zum fünften Evangelium weitergeht, nimmt eine Regel mit.",
-    "start": 28.91,
-    "end": 36.93,
-    "paragraph": 1
+    "text": "Er lehrt, wer recht philosophiere, strebe nach nichts anderem als zu sterben, also sich vom Leib abzuwenden.",
+    "start": 32.9,
+    "end": 40.77,
+    "paragraph": 0
   },
   {
-    "text": "Bilder sind bei Steiner ernst, auch wo sie sich nicht als Protokoll prüfen lassen.",
-    "start": 36.93,
-    "end": 42.41,
-    "paragraph": 1
+    "text": "Logische Beweise der Unsterblichkeit gebe er nicht, und Steiner fragt, wie man dem beweisen müsse, dass die Rose rot ist, der sie sieht.",
+    "start": 40.77,
+    "end": 49.89,
+    "paragraph": 0
   },
   {
-    "text": "Ernst heißt nicht gutgläubig.",
-    "start": 42.41,
-    "end": 45.16,
-    "paragraph": 1
+    "text": "Im Timaios hat der Schöpfer die Weltseele in Kreuzesform auf den Weltleib gespannt: Das Göttliche hat den Kreuzestod gefunden, damit die Welt sein kann, und die Natur ist sein Grab, aus dem es im Menschen auferstehen soll.",
+    "start": 49.89,
+    "end": 63.74,
+    "paragraph": 0
   },
   {
-    "text": "Es heißt, zu fragen, welche Erfahrung ein Text für mitteilbar gehalten hat.",
-    "start": 45.16,
-    "end": 50.92,
-    "paragraph": 1
+    "text": "Bei Philo von Alexandrien wird diese in der Seele geborene Weltvernunft zum Logos und zum Sohn Gottes; Philo beschreibt, wie ihm Gedanken wie Schneeflocken von oben zufielen.",
+    "start": 63.74,
+    "end": 74.83,
+    "paragraph": 0
   },
   {
-    "text": "Das Christentum als mystische Tatsache ist sein früher Versuch, diese Frage an den Mittelpunkt der europäischen Religion zu legen.",
-    "start": 50.92,
-    "end": 59.42,
-    "paragraph": 1
+    "text": "Im Symposion schließlich erscheint die Liebe als mütterliche Vorbotin der Weisheit.",
+    "start": 74.83,
+    "end": 80.35,
+    "paragraph": 0
+  },
+  {
+    "text": "Von hier aus wendet sich Steiner den Mythen zu.",
+    "start": 80.35,
+    "end": 83.88,
+    "paragraph": 0
   }
 ]

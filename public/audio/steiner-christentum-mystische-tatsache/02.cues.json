@@ -1,68 +1,56 @@
 [
   {
-    "text": "Blink drei: Die Evangelien als Einweihungsschriften.",
+    "text": "Blink eins: Steiner will den Geist so erforschen, wie Darwin und Lyell die Natur erforscht haben, und nicht wie ein Chemiker im Labor.",
     "start": 0,
-    "end": 4.4,
+    "end": 8.85,
     "paragraph": -1
   },
   {
-    "text": "An diesem Punkt liest Steiner die Evangelien.",
-    "start": 4.4,
-    "end": 7.91,
+    "text": "Steiner beginnt mit dem Materialismus seiner Zeit und zitiert Robert Ingersoll, der schwärmte, welch wundervoller chemischer Prozess ein Quantum Nahrung in die göttliche Tragödie eines Hamlet verwandeln könne.",
+    "start": 8.85,
+    "end": 21.71,
     "paragraph": 0
   },
   {
-    "text": "Er bestreitet nicht, dass sie von einem Menschen in Palästina sprechen.",
-    "start": 7.91,
-    "end": 12.86,
+    "text": "Er dreht das Argument um.",
+    "start": 21.71,
+    "end": 24.16,
     "paragraph": 0
   },
   {
-    "text": "Er bestreitet, dass man sie versteht, wenn man sie nur wie einen Polizeibericht oder nur wie eine erfundene Legende liest.",
-    "start": 12.86,
-    "end": 21.0,
+    "text": "Hätten Darwin und Haeckel ihre Entdeckungen gemacht, wenn sie statt Lebewesen zu beobachten herausgeschnittene Gewebestücke chemisch untersucht hätten?",
+    "start": 24.16,
+    "end": 33.34,
     "paragraph": 0
   },
   {
-    "text": "In ihrer Komposition erkennt er den Gang einer Einweihung wieder.",
-    "start": 21.0,
-    "end": 25.5,
+    "text": "Hätte Lyell die Geschichte der Erdrinde schreiben können, indem er einzelne Steine in der Retorte prüft?",
+    "start": 33.34,
+    "end": 40.37,
     "paragraph": 0
   },
   {
-    "text": "Taufe, Versuchung, Verklärung, Leiden, Tod und Auferstehung sind für ihn Stufen, die der Myste im Tempel innerlich durchmaß und die nun als das Leben eines Einzelnen erzählt werden.",
-    "start": 25.5,
-    "end": 37.54,
+    "text": "Wer den Geist erforschen will, soll von der Naturwissenschaft lernen, aber von ihrer Methode, nicht von den Meinungen einzelner Vertreter: Er soll den geistigen Werdegang des Menschen ebenso unbefangen betrachten wie der Naturforscher die Sinnenwelt.",
+    "start": 40.37,
+    "end": 55.13,
     "paragraph": 0
   },
   {
-    "text": "Das ist der Sinn des Titels.",
-    "start": 37.54,
-    "end": 40.11,
-    "paragraph": 1
+    "text": "Wer die Quellen der Offenbarung des Johannes feststellt, habe so wenig über ihren Sinn gesagt wie der, der Retorten und Pinzetten beschreibt, über ein chemisches Gesetz.",
+    "start": 55.13,
+    "end": 65.6,
+    "paragraph": 0
   },
   {
-    "text": "Eine mystische Tatsache ist kein bloßer Vergleich und kein bloßer Glaube.",
-    "start": 40.11,
-    "end": 45.36,
-    "paragraph": 1
+    "text": "Die Geschichte sei nur der Vorhof der Forschung; man müsse sich an den Geist halten, nicht an seine Dokumente.",
+    "start": 65.6,
+    "end": 72.67,
+    "paragraph": 0
   },
   {
-    "text": "Steiner meint, dass der Vorgang der Einweihung in Jesus Christus auf dem Boden der Geschichte wirklich geworden sei.",
-    "start": 45.36,
-    "end": 52.81,
-    "paragraph": 1
-  },
-  {
-    "text": "Was früher im Verborgenen an wenigen geschah, soll hier so geschehen sein, dass es für alle erzählbar wurde.",
-    "start": 52.81,
-    "end": 60.05,
-    "paragraph": 1
-  },
-  {
-    "text": "Die Evangelisten schreiben, in seiner Sicht, aus einer Erkenntnis dieses Vorgangs, nicht aus der Absicht, einen Roman zu formen.",
-    "start": 60.05,
-    "end": 68.76,
-    "paragraph": 1
+    "text": "Mit diesem Werkzeug betritt Steiner die Welt der antiken Mysterien.",
+    "start": 72.67,
+    "end": 77.42,
+    "paragraph": 0
   }
 ]

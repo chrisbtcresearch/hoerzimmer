@@ -2,7 +2,7 @@
 
 Eine kleine Progressive Web App für das iPhone. Sie spielt vorbereitete Hörfassungen von Buchzusammenfassungen ab, merkt sich die Stelle und lässt einzelne Bücher für unterwegs auf das Gerät laden. Installation über Safari: **Teilen → Zum Home-Bildschirm**. Kein App Store.
 
-Die Oberfläche ist deutsch. Sieben Zusammenfassungen sind auf Deutsch (Stimme Conrad), eine auf Englisch (Emerson, Stimme Andrew).
+Die Oberfläche ist deutsch. Sieben Zusammenfassungen sind auf Deutsch (Stimme Conrad), eine auf Englisch: *1913* von Charles Emmerson (Stimme Andrew). Die gesprochenen Texte sind die Dateien in `summaries/`, Wort für Wort nach der Zeile `Summary begins here.` Die englische Datei hat diesen Vorspann nicht; sie wird vollständig gesprochen.
 
 ## Lokal öffnen
 
@@ -71,11 +71,12 @@ npm run preview
 
    Kapitel entstehen aus kurzen Absätzen, die für sich stehen:
 
-   - `Blink …`
+   - `Blink …` (ein eigener Absatz, zum Beispiel `Blink eins: …`)
+   - `Was bringt mir das?`
    - `Fazit.`
    - `Die wichtigsten Erkenntnisse.`
    - `Ein Blick aus der Tradition.`
-   - auf Englisch: `Blink one: …`, `In closing.`, `The main ideas.`, `A look from the tradition.`
+   - auf Englisch: `What's in it for me?`, `Blink one: …`, `Final summary.`, `Key takeaways.`, `A view from the tradition.`
 
    Absätze trennt eine Leerzeile.
 
@@ -89,34 +90,21 @@ npm run preview
 
    Voraussetzung ist Python 3, `ffmpeg`/`ffprobe` und ein Netz für die Sprachausgabe. Unter Windows, ohne die Shell-Datei: `py -3 -m venv .venv`, dann `.venv\Scripts\pip install -r scripts/requirements.txt` und `.venv\Scripts\python scripts/build_library.py`.
 
-## Veröffentlichen, sodass das iPhone sie öffnen kann
+## Aufs iPhone bringen
 
-Die App ist eine statische Seite. Der Build braucht nur Node, nicht Python, weil die MP3s schon im Ordner `public/` liegen.
+Die Seite muss über eine **https**-Adresse laufen. Sonst erlaubt Safari weder „Zum Home-Bildschirm“ mit Offline-Funktion noch den Service Worker.
 
-```bash
-npm install
-npm run build
-```
+Der einfachste Weg ohne Programmieren, am Computer:
 
-Ergebnis: der Ordner `dist/`. Er muss über **HTTPS** erreichbar sein, sonst verweigert Safari Service Worker und „Zum Home-Bildschirm“ die Offline-Funktion.
+1. Im Projektordner einmal `npm install` und danach `npm run build` ausführen. Es entsteht der Ordner `dist`. Die Hördateien liegen schon im Projekt, dafür ist kein Sprachdienst mehr nötig.
+2. Im Browser [https://app.netlify.com/drop](https://app.netlify.com/drop) öffnen. Ein kostenloses Netlify-Konto genügt (E-Mail).
+3. Den Ordner `dist` auf die Seite ziehen.
+4. Netlify zeigt eine Adresse wie `https://irgendwas.netlify.app`. Diese Adresse auf dem iPhone in **Safari** öffnen.
+5. Unten auf das Teilen-Symbol tippen, dann **Zum Home-Bildschirm**. Hörzimmer wie eine App öffnen.
 
-Am einfachsten, auch wenn das Repo bei Origin liegt und nicht bei GitHub:
+Direktlinks auf ein Buch funktionieren, weil `dist` die Datei `_redirects` enthält.
 
-1. **Vercel-Kommandozeile** (kein Git-Anschluss nötig)
-
-   ```bash
-   npx vercel deploy dist --prod
-   ```
-
-   Die angezeigte `https://…vercel.app`-Adresse auf dem iPhone in Safari öffnen.
-
-2. **Netlify Drop**: [app.netlify.com/drop](https://app.netlify.com/drop) öffnen und den Ordner `dist` hineinziehen. `public/_redirects` sorgt dafür, dass direkte Links auf ein Buch funktionieren.
-
-3. **Cloudflare Pages**: Create → Direct Upload, denselben Ordner hochladen.
-
-Wer die Seite an ein Git-Repo hängen will: Build-Befehl `npm run build`, Ausgabeverzeichnis `dist`, Framework Vite. Vercel verbindet sich mit GitHub, GitLab oder Bitbucket, nicht direkt mit Origin. Dafür das Repo dorthin spiegeln, oder bei der Kommandozeile aus Schritt 1 bleiben. In `vercel.json` stehen Cache-Header für den Service Worker und die Audiodateien.
-
-Auf dem iPhone: Safari, Teilen, **Zum Home-Bildschirm**, Hörzimmer öffnen. Die Karte „Zum Home-Bildschirm“ in der App beschreibt denselben Schritt.
+Wer lieber die Kommandozeile nutzt: `npx vercel deploy dist --prod` ergibt eine `https://….vercel.app`-Adresse. Dafür ist ein kostenloses Vercel-Konto nötig. Ein automatisches Hochladen von hier aus geht nicht, weil dafür ein solches Konto fehlt.
 
 ## Bedienung
 
@@ -139,16 +127,10 @@ Das sind die neuronalen Stimmen aus dem kostenlosen Edge-Vorlesedienst, nicht di
 
 - Sinnvoll ab iOS 16.4. Dort laufen Service Worker in einer App vom Home-Bildschirm, und die Medientasten sind brauchbar.
 - Die App muss einmal online geöffnet worden sein, damit die Hülle im Cache liegt. Bücher sind offline nur nach **Herunterladen**.
-- iOS gibt Web-Apps nur einen begrenzten Speicher und kann ihn bei Platzmangel wieder leeren. Die acht Hörfassungen sind zusammen etwa 64 Minuten und 23 MB. Pro Buch zeigt die App die ungefähre Größe. Trotzdem kann iOS den Cache verwerfen. Dann das Buch erneut laden.
+- iOS gibt Web-Apps nur einen begrenzten Speicher und kann ihn bei Platzmangel wieder leeren. Die acht Hörfassungen sind zusammen etwa 3,5 Stunden und 74 MB, einzeln etwa 22 bis 39 Minuten und 8 bis 13 MB. Die App zeigt die Größe vor dem Herunterladen. Lieber ein Buch nach dem anderen laden. iOS kann den Cache trotzdem verwerfen; dann das Buch erneut laden.
 - Der Stummschalter des iPhones kann die Wiedergabe im Browser stummschalten. Lautstärke hoch, Stummschalter aus, wenn nichts zu hören ist.
 - Im Hintergrund spielt das Kapitel weiter, solange die Audio-Wiedergabe läuft. iOS kann die App danach einfrieren. Die Stelle ist dann gespeichert.
 - edge-tts klingt nah an einer Vorlesestimme und ist keine Studioaufnahme. Satzgrenzen können hörbar sein, weil lange Texte in Abschnitten erzeugt und aneinandergesetzt werden.
-
-## Hinweis zu den Texten
-
-Die ursprünglich angehängten Zusammenfassungen waren in dieser Arbeitsumgebung nicht als Dateien erreichbar. Die Texte in `summaries/` sind deshalb eigenständige Hörfassungen der genannten gemeinfreien Werke, im verlangten Aufbau geschrieben. Steiners Schriften und Emersons Essays sind gemeinfrei. Die Dateien sind keine Vorlesung der Originale.
-
-Liegen die ursprünglichen `.txt`-Dateien vor, ersetzen sie die Dateien in `summaries/` (der kurze Hash im Dateinamen darf bleiben) und `npm run books` spricht sie neu.
 
 ## Technik
 

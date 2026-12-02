@@ -1,92 +1,68 @@
 [
   {
-    "text": "Blink two: Trust yourself.",
+    "text": "What's in it for me?",
     "start": 0,
-    "end": 2.32,
+    "end": 1.32,
     "paragraph": -1
   },
   {
-    "text": "Self-Reliance is the essay people quote when they want permission.",
-    "start": 2.32,
+    "text": "We almost always see 1913 through the lens of 1914.",
+    "start": 1.32,
     "end": 5.94,
     "paragraph": 0
   },
   {
-    "text": "Emerson is more demanding than the quotation.",
+    "text": "It becomes the last summer before the storm, a sepia world of uniforms and garden parties drifting toward catastrophe.",
     "start": 5.94,
-    "end": 8.69,
+    "end": 13.28,
     "paragraph": 0
   },
   {
-    "text": "To trust yourself is not to indulge every impulse.",
-    "start": 8.69,
-    "end": 12.07,
+    "text": "Charles Emmerson, an Australian-born writer and historian who lives in London, wants to take that lens away.",
+    "start": 13.28,
+    "end": 19.85,
     "paragraph": 0
   },
   {
-    "text": "It is to refuse a life assembled entirely from other people's expectations.",
-    "start": 12.07,
-    "end": 16.82,
+    "text": "He published the book in 2013, exactly a century later, while working on geopolitics at Chatham House, the Royal Institute of International Affairs.",
+    "start": 19.85,
+    "end": 30.04,
     "paragraph": 0
   },
   {
-    "text": "Society, he says, conspires against the manhood of each of its members.",
-    "start": 16.82,
-    "end": 21.37,
+    "text": "His question is simple: what did the world look like to the people living in it, before anyone knew what was coming?",
+    "start": 30.04,
+    "end": 36.27,
     "paragraph": 0
   },
   {
-    "text": "The conspiracy is polite.",
-    "start": 21.37,
-    "end": 23.39,
-    "paragraph": 0
-  },
-  {
-    "text": "It rewards consistency with yesterday's opinion more than it rewards an honest change of mind.",
-    "start": 23.39,
-    "end": 29.03,
-    "paragraph": 0
-  },
-  {
-    "text": "He is hard on the fear of contradicting oneself.",
-    "start": 29.03,
-    "end": 31.9,
+    "text": "His answer is a journey through more than 20 cities on six continents, from London and Vienna to Detroit, Durban, Tehran and Tokyo.",
+    "start": 36.27,
+    "end": 45.22,
     "paragraph": 1
   },
   {
-    "text": "A foolish consistency is the hobgoblin of little minds.",
-    "start": 31.9,
-    "end": 35.67,
+    "text": "Drawing on travel guides, memoirs, diaries, newspapers and diplomatic reports, he rebuilds the mood of each place.",
+    "start": 45.22,
+    "end": 53.26,
     "paragraph": 1
   },
   {
-    "text": "The line has become a proverb, and it still cuts.",
-    "start": 35.67,
-    "end": 38.81,
-    "paragraph": 1
+    "text": "You will learn why the world of 1913 was far more globalised than we remember.",
+    "start": 53.26,
+    "end": 58.85,
+    "paragraph": 2
   },
   {
-    "text": "It does not bless carelessness.",
-    "start": 38.81,
-    "end": 40.86,
-    "paragraph": 1
+    "text": "You will see why so many contemporaries thought a great war was unlikely.",
+    "start": 58.85,
+    "end": 63.12,
+    "paragraph": 2
   },
   {
-    "text": "It blesses a person who would rather be true to the present insight than loyal to a pose.",
-    "start": 40.86,
-    "end": 45.82,
-    "paragraph": 1
-  },
-  {
-    "text": "The boy who speaks his mind before he has learned to calculate the room is, for Emerson, closer to genius than the adult who has learned only calculation.",
-    "start": 45.82,
-    "end": 54.73,
-    "paragraph": 1
-  },
-  {
-    "text": "Self-reliance is the nerve to remain that boy without becoming a child.",
-    "start": 54.73,
-    "end": 58.94,
-    "paragraph": 1
+    "text": "And you will discover how many forces of our own century were already at work far from Europe's capitals.",
+    "start": 63.12,
+    "end": 69.24,
+    "paragraph": 2
   }
 ]

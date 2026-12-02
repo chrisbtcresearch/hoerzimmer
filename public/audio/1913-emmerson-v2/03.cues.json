@@ -1,104 +1,80 @@
 [
   {
-    "text": "Blink four: Circles.",
+    "text": "Blink two: London stood at the centre of a global system, yet Britain already felt its relative decline.",
     "start": 0,
-    "end": 2.31,
+    "end": 6.58,
     "paragraph": -1
   },
   {
-    "text": "Circles is Emerson's essay against final opinions.",
-    "start": 2.31,
-    "end": 5.83,
+    "text": "In 1913 London was the capital of the largest empire on earth and, as Emmerson describes it, the core of global finance.",
+    "start": 6.58,
+    "end": 15.22,
     "paragraph": 0
   },
   {
-    "text": "Every end, he says, is a beginning.",
-    "start": 5.83,
-    "end": 8.48,
+    "text": "British money built railways across continents, and the City of London sat at the heart of the gold standard.",
+    "start": 15.22,
+    "end": 21.54,
     "paragraph": 0
   },
   {
-    "text": "Draw a circle, and a larger one can be drawn around it.",
-    "start": 8.48,
-    "end": 12.02,
+    "text": "If the world had an operating system, it was run from here.",
+    "start": 21.54,
+    "end": 25.13,
     "paragraph": 0
   },
   {
-    "text": "The same is true of beliefs, of institutions, and of the self you were last year.",
-    "start": 12.02,
-    "end": 16.79,
-    "paragraph": 0
-  },
-  {
-    "text": "This is not a shrug that nothing matters.",
-    "start": 16.79,
-    "end": 19.39,
-    "paragraph": 0
-  },
-  {
-    "text": "It is a warning against treating any achievement as a wall.",
-    "start": 19.39,
-    "end": 22.86,
-    "paragraph": 0
-  },
-  {
-    "text": "The ardent soul is always starting a new circumference.",
-    "start": 22.86,
-    "end": 26.41,
-    "paragraph": 0
-  },
-  {
-    "text": "He knows the pain in that.",
-    "start": 26.41,
-    "end": 28.07,
+    "text": "But Emmerson avoids painting serene confidence.",
+    "start": 25.13,
+    "end": 28.2,
     "paragraph": 1
   },
   {
-    "text": "Permanence is what people beg from love, from law, and from God.",
-    "start": 28.07,
-    "end": 32.38,
+    "text": "Britain had long since lost its industrial lead and faced rising challenges from the United States, Germany and others.",
+    "start": 28.2,
+    "end": 35.46,
     "paragraph": 1
   },
   {
-    "text": "Emerson will not pretend that a living mind can offer permanence of statement.",
-    "start": 32.38,
-    "end": 36.86,
+    "text": "At home, suffragettes campaigned for the vote with bombs and, in one famous case, by throwing themselves in front of horses.",
+    "start": 35.46,
+    "end": 43.05,
     "paragraph": 1
   },
   {
-    "text": "He offers permanence of direction instead.",
-    "start": 36.86,
-    "end": 39.56,
+    "text": "Irish nationalism shook the kingdom from within.",
+    "start": 43.05,
+    "end": 45.97,
     "paragraph": 1
   },
   {
-    "text": "Keep faith with growth.",
-    "start": 39.56,
-    "end": 41.11,
-    "paragraph": 1
+    "text": "The press reflected the same mixed mood.",
+    "start": 45.97,
+    "end": 48.45,
+    "paragraph": 2
   },
   {
-    "text": "The terror of this essay is that it will not let you settle.",
-    "start": 41.11,
-    "end": 44.44,
-    "paragraph": 1
+    "text": "The newspaper baron Lord Northcliffe believed his readers enjoyed a good hate, and his papers ran invasion scares about Germany.",
+    "start": 48.45,
+    "end": 56.22,
+    "paragraph": 2
   },
   {
-    "text": "Its comfort is that no failure and no dogma is the whole story.",
-    "start": 44.44,
-    "end": 48.27,
-    "paragraph": 1
+    "text": "Yet the very same papers printed friendly articles about Britain's German cousins.",
+    "start": 56.22,
+    "end": 60.87,
+    "paragraph": 2
   },
   {
-    "text": "Life is circular, and the circle is not a cage.",
-    "start": 48.27,
-    "end": 51.65,
-    "paragraph": 1
+    "text": "Rivalry and kinship existed side by side.",
+    "start": 60.87,
+    "end": 64.12,
+    "paragraph": 2
   },
   {
-    "text": "It is the shape of a horizon that moves when you walk.",
-    "start": 51.65,
-    "end": 54.74,
-    "paragraph": 1
+    "text": "From London, Emmerson crosses the Channel to the two capitals that competed most fiercely with it for prestige.",
+    "start": 64.12,
+    "end": 70.87,
+    "paragraph": 3
   }
 ]

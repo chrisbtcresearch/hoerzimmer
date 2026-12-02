@@ -1,80 +1,50 @@
 [
   {
-    "text": "Blink zwei: Die Glieder des Menschen.",
+    "text": "Was bringt mir das?",
     "start": 0,
-    "end": 3.31,
+    "end": 2.35,
     "paragraph": -1
   },
   {
-    "text": "Genauer beschreibt Steiner den Menschen in aufeinander aufbauenden Gliedern.",
-    "start": 3.31,
-    "end": 8.01,
+    "text": "1904 erschienen, ist dieses schmale Buch die Grundschrift dessen, was Steiner später Anthroposophie nannte.",
+    "start": 2.35,
+    "end": 10.07,
     "paragraph": 0
   },
   {
-    "text": "Der physische Leib ist das, was auch die Sinne und die gewöhnliche Wissenschaft vor sich haben.",
-    "start": 8.01,
-    "end": 14.29,
+    "text": "Wer verstehen will, woraus Waldorfschulen, biologisch dynamische Landwirtschaft oder die anthroposophische Medizin ihre Begriffe beziehen, findet hier das Fundament.",
+    "start": 10.07,
+    "end": 20.36,
     "paragraph": 0
   },
   {
-    "text": "Der Ätherleib ist für ihn das Glied der Lebensvorgänge, des Wachstums, der Ernährung und der Erneuerung.",
-    "start": 14.29,
-    "end": 21.34,
+    "text": "Die Frage, die Steiner stellt, ist alt und unbequem modern zugleich: Ist der Mensch mit seinem Leib erschöpft, oder trägt er einen Kern, der Geburt und Tod übergreift, und lässt sich darüber etwas wissen statt nur glauben?",
+    "start": 20.36,
+    "end": 34.99,
     "paragraph": 0
   },
   {
-    "text": "Der Astralleib ist das Glied der Triebe, Begierden und Empfindungen.",
-    "start": 21.34,
-    "end": 26.28,
+    "text": "Steiner antwortet mit einem Anspruch, der das Buch von jeder bloßen Philosophie trennt: Er berichtet, so sagt er, nur, was er selbst erfahren hat.",
+    "start": 34.99,
+    "end": 45.19,
     "paragraph": 0
   },
   {
-    "text": "Das Ich ist der Mittelpunkt, der zu all dem Ich sagen kann.",
-    "start": 26.28,
-    "end": 30.46,
+    "text": "Du lernst die Gliederung des Menschen kennen, die vom physischen Körper bis zum Geistesmenschen reicht und in allen späteren Werken Steiners wiederkehrt.",
+    "start": 45.19,
+    "end": 54.28,
     "paragraph": 0
   },
   {
-    "text": "Im Seelischen unterscheidet er Empfindungsseele, Verstandesseele und Bewusstseinsseele.",
-    "start": 30.46,
-    "end": 36.64,
-    "paragraph": 1
+    "text": "Du erfährst, wie er Wiederverkörperung und Karma nicht aus Überlieferung, sondern aus der Eigenart der menschlichen Biographie begründet.",
+    "start": 54.28,
+    "end": 63.22,
+    "paragraph": 0
   },
   {
-    "text": "Die eine lebt im unmittelbaren Gefühl.",
-    "start": 36.64,
-    "end": 39.79,
-    "paragraph": 1
-  },
-  {
-    "text": "Die nächste ordnet die Welt in Gedanken.",
-    "start": 39.79,
-    "end": 42.9,
-    "paragraph": 1
-  },
-  {
-    "text": "Die dritte kann sich selbst gegenübertreten und nach dem fragen, was unabhängig vom eigenen Zustand gilt.",
-    "start": 42.9,
-    "end": 49.93,
-    "paragraph": 1
-  },
-  {
-    "text": "Darüber deutet Steiner drei geistige Glieder an, die nicht fertig gegeben sind, sondern Aufgaben bleiben.",
-    "start": 49.93,
-    "end": 56.78,
-    "paragraph": 1
-  },
-  {
-    "text": "Geistselbst, Lebensgeist und Geistesmensch.",
-    "start": 56.78,
-    "end": 60.69,
-    "paragraph": 1
-  },
-  {
-    "text": "Sie sind das, was der Mensch aus seinen niederen Gliedern im Laufe einer langen Entwicklung umarbeiten kann.",
-    "start": 60.69,
-    "end": 67.46,
-    "paragraph": 1
+    "text": "Und du folgst seiner Beschreibung des Weges der Seele nach dem Tod durch Seelenwelt und Geisterland, bis zu dem Erkenntnispfad, auf dem jeder diese Welten selbst schauen können soll.",
+    "start": 63.22,
+    "end": 74.3,
+    "paragraph": 0
   }
 ]

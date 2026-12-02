@@ -1,62 +1,44 @@
 [
   {
-    "text": "Blink zwei: Die Jahre, von denen die vier Evangelien schweigen.",
+    "text": "Was bringt mir das?",
     "start": 0,
-    "end": 5.26,
+    "end": 2.35,
     "paragraph": -1
   },
   {
-    "text": "Steiner schildert einen jungen Menschen von ungewöhnlicher Offenheit und von wachsender Einsamkeit.",
-    "start": 5.26,
-    "end": 11.61,
+    "text": "Im Herbst 1913, wenige Wochen nach der Grundsteinlegung des Dornacher Baus, trat Steiner vor seine Mitglieder in Kristiania mit einem Stoff, der in keinem der vier Evangelien steht.",
+    "start": 2.35,
+    "end": 15.05,
     "paragraph": 0
   },
   {
-    "text": "Jesus von Nazareth durchwandert, in diesem Bericht, Gegenden und Gemeinschaften und nimmt wahr, was aus den alten heiligen Wegen geworden ist.",
-    "start": 11.61,
-    "end": 20.85,
+    "text": "Er nannte ihn das Fünfte Evangelium, noch ungeschrieben und doch so alt wie die anderen, und er sprach davon mit spürbarer Scheu: aus okkulter Verpflichtung, unter Mühe und mit dem Vorbehalt späterer Korrektur.",
+    "start": 15.05,
+    "end": 28.39,
     "paragraph": 0
   },
   {
-    "text": "Er hört Gebete, die sich fortsetzen, obwohl die Nähe, von der sie sprechen, nicht mehr in ihnen wohnt.",
-    "start": 20.85,
-    "end": 27.89,
+    "text": "Die Frage, die ihn leitet, ist einfach und groß.",
+    "start": 28.39,
+    "end": 32.41,
     "paragraph": 0
   },
   {
-    "text": "Er sieht Frömmigkeit, die Form behalten hat und Kraft verloren.",
-    "start": 27.89,
-    "end": 32.69,
+    "text": "Wie konnte sich das Christentum durchsetzen, obwohl seine Anhänger wie seine Gegner es kaum verstanden, und warum muss es heute verstanden werden?",
+    "start": 32.41,
+    "end": 41.62,
     "paragraph": 0
   },
   {
-    "text": "Das ist keine Anklage aus Hochmut.",
-    "start": 32.69,
-    "end": 35.81,
-    "paragraph": 1
+    "text": "Die Antwort führt durch eine dichte Erzählung: die Jugendjahre Jesu, ein Altar heidnischer Priester, das Kloster der Essäer, ein Gespräch mit der Mutter, eine Versuchung, die nicht ganz gelang.",
+    "start": 41.62,
+    "end": 54.03,
+    "paragraph": 0
   },
   {
-    "text": "Steiner zeichnet einen Menschen, der mitleidet, was er sieht, bis das Mitleiden selbst zur Erkenntnis wird.",
-    "start": 35.81,
-    "end": 43.19,
-    "paragraph": 1
-  },
-  {
-    "text": "Die Jahre der Stille sind Jahre einer Erziehung durch die Gegenwart.",
-    "start": 43.19,
-    "end": 47.65,
-    "paragraph": 1
-  },
-  {
-    "text": "Nicht durch eine Schule, die ihn unterrichtet, sondern durch das Gewicht dessen, was die religiöse Welt noch sagt und nicht mehr tragen kann.",
-    "start": 47.65,
-    "end": 56.6,
-    "paragraph": 1
-  },
-  {
-    "text": "Das fünfte Evangelium ist vor allem die Geschichte dieser Last.",
-    "start": 56.6,
-    "end": 61.01,
-    "paragraph": 1
+    "text": "Sie erfahren, wie Steiner das Vaterunser aus einem umgekehrten Mysteriengebet herleitet, warum für ihn das Geld der Rest ist, den Ahriman behielt, und weshalb er Parzival zum Vorbild für die Gegenwart erhebt.",
+    "start": 54.03,
+    "end": 67.58,
+    "paragraph": 0
   }
 ]

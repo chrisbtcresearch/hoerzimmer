@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 """Build the Hörzimmer library from summaries/*.txt.
 
-Each file has a source-check header, a line "Summary begins here.", and the
-spoken text. Chapters start at short paragraphs whose first line is a heading
-such as "Blink eins: …", "Fazit.", "Die wichtigsten Erkenntnisse." or
-"Ein Blick aus der Tradition." English files use "Blink one:", "In closing.",
-"The main ideas." and "A look from the tradition."
+Each German file has a Quellenprüfung block, then a line "Summary begins here.",
+then the spoken text. The English file may be the spoken text only.
+Chapters start at a paragraph that is only a heading, for example
+"Blink eins: …", "Was bringt mir das?", "Fazit.",
+"Die wichtigsten Erkenntnisse.", "Ein Blick aus der Tradition.",
+"What's in it for me?", "Final summary.", "Key takeaways." or
+"A view from the tradition."
 
 The first spoken line must be:
   Dies ist eine Zusammenfassung von {Titel} von {Autor}.
   This is a summary of {Title} by {Author}.
+
+Nothing is added to or removed from the text after the marker. The narration
+is that text, split into chapters, word for word.
 
 Optional header fields, one per line, before the marker:
   Sprache: de
@@ -78,9 +83,11 @@ HEADING = re.compile(
     r"|Fazit\.?"
     r"|Die wichtigsten Erkenntnisse\.?"
     r"|Ein Blick aus der Tradition\.?"
-    r"|In closing\.?"
-    r"|The main ideas\.?"
-    r"|A look from the tradition\.?"
+    r"|Was bringt mir das\?"
+    r"|What's in it for me\?"
+    r"|Final summary\.?"
+    r"|Key takeaways\.?"
+    r"|A view from the tradition\.?"
     r")$",
     re.IGNORECASE,
 )
@@ -121,12 +128,14 @@ def is_heading(paragraph: str) -> bool:
 
 def parse_file(path: Path) -> dict:
     raw = normalize(path.read_text(encoding="utf-8"))
-    if MARKER not in raw:
-        raise SystemExit(f"{path.name}: missing line {MARKER!r}")
-    header, _, body = raw.partition(MARKER)
-    body = body.strip()
+    if MARKER in raw:
+        header, _, body = raw.partition(MARKER)
+        # The marker line itself is never spoken. A following blank line is whitespace.
+        body = body.strip()
+    else:
+        header, body = "", raw.strip()
     if not body:
-        raise SystemExit(f"{path.name}: nothing to speak after the marker")
+        raise SystemExit(f"{path.name}: nothing to speak")
 
     paragraphs = [part.strip() for part in re.split(r"\n\s*\n", body) if part.strip()]
     first_line = paragraphs[0].split("\n", 1)[0].strip()
@@ -158,8 +167,6 @@ def parse_file(path: Path) -> dict:
 
     chapters: list[dict] = []
     current: dict | None = None
-    # The opening sentence is spoken inside the first chapter, not as its own five-second track.
-    intro: list[str] = []
 
     def start(title_text: str, speak_title: bool) -> dict:
         chapter = {
@@ -173,22 +180,12 @@ def parse_file(path: Path) -> dict:
     for paragraph in paragraphs:
         if is_heading(paragraph):
             current = start(paragraph.strip(), True)
-            if intro:
-                current["paragraphs"] = intro + current["paragraphs"]
-                intro = []
             continue
         if current is None:
-            intro.append(paragraph)
+            # The opening line is the chapter title and is spoken once, unchanged.
+            current = start(paragraph.strip(), True)
             continue
         current["paragraphs"].append(paragraph)
-
-    if intro:
-        if chapters:
-            chapters[0]["paragraphs"] = intro + chapters[0]["paragraphs"]
-        else:
-            opening = "Zum Hören" if language == "de" else "Opening"
-            current = start(opening, False)
-            current["paragraphs"].extend(intro)
 
     if not chapters:
         raise SystemExit(f"{path.name}: no chapters parsed")
@@ -199,6 +196,15 @@ def parse_file(path: Path) -> dict:
         if not text:
             raise SystemExit(f"{path.name}: chapter {index} is empty")
         spoken.append(text)
+
+    narration = "\n\n".join(spoken)
+    source_paragraphs = [part.strip() for part in re.split(r"\n\s*\n", body) if part.strip()]
+    source_text = "\n\n".join(source_paragraphs)
+    if narration != source_text:
+        raise SystemExit(
+            f"{path.name}: narrated text does not match the source after the marker.\n"
+            f"source chars {len(source_text)}, narration chars {len(narration)}"
+        )
 
     return {
         "id": book_id(path),
@@ -223,20 +229,12 @@ def parse_file(path: Path) -> dict:
 
 
 def spoken_text(chapter: dict) -> str:
+    """Join the heading and the following paragraphs without changing a word."""
     parts: list[str] = []
     if chapter["speak_title"]:
-        title = chapter["title"].strip()
-        if title[-1:] not in ".?!":
-            title += "."
-        parts.append(title)
-    body = "\n\n".join(chapter["paragraphs"]).strip()
-    if body:
-        parts.append(body)
-    text = "\n\n".join(parts)
-    text = text.replace("—", ", ").replace("–", ", ").replace("…", ".")
-    text = re.sub(r"[ \t]+", " ", text)
-    text = re.sub(r" *\n *", "\n", text)
-    return text.strip()
+        parts.append(chapter["title"].strip())
+    parts.extend(part.strip() for part in chapter["paragraphs"] if part.strip())
+    return "\n\n".join(parts)
 
 
 def chapter_hash(voice: str, rate: str, text: str) -> str:
@@ -365,7 +363,7 @@ async def synthesize(text: str, voice: str, rate: str, dest: Path) -> list[dict]
                 rate=rate,
                 boundary="SentenceBoundary",
                 connect_timeout=30,
-                receive_timeout=180,
+                receive_timeout=300,
             )
             audio = bytearray()
             boundaries: list[dict] = []
@@ -397,7 +395,7 @@ async def synthesize(text: str, voice: str, rate: str, dest: Path) -> list[dict]
 
 
 async def build(books: list[dict], force: bool) -> None:
-    sem = asyncio.Semaphore(2)
+    sem = asyncio.Semaphore(3)
     jobs: list[asyncio.Task] = []
 
     async def one(book: dict, chapter: dict, dest: Path) -> None:

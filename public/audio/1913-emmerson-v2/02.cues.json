@@ -1,86 +1,98 @@
 [
   {
-    "text": "Blink three: The Over-Soul.",
+    "text": "Blink one: The world of 1913 was more modern, global and open than our memory of it.",
     "start": 0,
-    "end": 2.41,
+    "end": 6.46,
     "paragraph": -1
   },
   {
-    "text": "If Self-Reliance stopped at the private will, it would be a doctrine of isolation.",
-    "start": 2.41,
-    "end": 6.96,
+    "text": "Emmerson opens at a world's fair in the Belgian city of Ghent in 1913.",
+    "start": 6.46,
+    "end": 11.21,
     "paragraph": 0
   },
   {
-    "text": "Emerson does not stop there.",
-    "start": 6.96,
-    "end": 8.88,
+    "text": "Visitors from every nation crowd the stands, swap business cards and talk about British ball bearings, Flemish lace and Portuguese wine.",
+    "start": 11.21,
+    "end": 19.45,
     "paragraph": 0
   },
   {
-    "text": "Behind the separate persons he sets what he calls the Over-Soul, a unity that each soul shares and that no soul owns.",
-    "start": 8.88,
-    "end": 15.89,
+    "text": "Someone mentions the recent royal wedding in Berlin, where three cousins met: the British king, the Russian tsar and the German kaiser.",
+    "start": 19.45,
+    "end": 27.66,
     "paragraph": 0
   },
   {
-    "text": "Revelation, on this account, is not a parcel of news handed to one century and then closed.",
-    "start": 15.89,
-    "end": 21.73,
+    "text": "Most books would now darken the sky and bring on the guns.",
+    "start": 27.66,
+    "end": 31.26,
     "paragraph": 0
   },
   {
-    "text": "It is the inflow of this larger life whenever a person becomes simple enough to receive it.",
-    "start": 21.73,
-    "end": 26.8,
+    "text": "Emmerson deliberately does not.",
+    "start": 31.26,
+    "end": 33.34,
     "paragraph": 0
   },
   {
-    "text": "Prayer, friendship, and great writing are signs of that inflow, not its replacement.",
-    "start": 26.8,
-    "end": 32.26,
+    "text": "He is not explaining why the war began.",
+    "start": 33.34,
+    "end": 35.86,
+    "paragraph": 0
+  },
+  {
+    "text": "He wants you to stay at the fair.",
+    "start": 35.86,
+    "end": 37.71,
+    "paragraph": 0
+  },
+  {
+    "text": "His case rests on three claims.",
+    "start": 37.71,
+    "end": 40.02,
     "paragraph": 1
   },
   {
-    "text": "Emerson distrusts the second-hand sacred.",
-    "start": 32.26,
-    "end": 34.97,
+    "text": "First, cities in 1913 were full of electric light, cinemas, cars, aeroplanes, skyscrapers and advertising.",
+    "start": 40.02,
+    "end": 49.19,
     "paragraph": 1
   },
   {
-    "text": "A sermon that only reports someone else's fire leaves the church cold.",
-    "start": 34.97,
-    "end": 39.42,
+    "text": "Second, the world was integrated as never before.",
+    "start": 49.19,
+    "end": 52.76,
     "paragraph": 1
   },
   {
-    "text": "He also distrusts the vanity that calls every personal preference divine.",
-    "start": 39.42,
-    "end": 43.92,
+    "text": "The gold standard tied together flows of money and goods, steamships and undersea cables circled the earth, and millions of migrants moved between continents.",
+    "start": 52.76,
+    "end": 62.46,
     "paragraph": 1
   },
   {
-    "text": "The Over-Soul corrects both.",
-    "start": 43.92,
-    "end": 45.93,
+    "text": "A poor wheat harvest in Canada could move the London stock market the next day.",
+    "start": 62.46,
+    "end": 66.91,
     "paragraph": 1
   },
   {
-    "text": "You must speak in the first person, because borrowed faith is dead.",
-    "start": 45.93,
-    "end": 50.08,
+    "text": "Third, for most people, war was not seen as inevitable.",
+    "start": 66.91,
+    "end": 70.81,
     "paragraph": 1
   },
   {
-    "text": "You must not worship the first person, because the source is wider than your mood.",
-    "start": 50.08,
-    "end": 54.98,
+    "text": "In Emmerson's words, it was a year of possibility rather than predestination.",
+    "start": 70.81,
+    "end": 75.67,
     "paragraph": 1
   },
   {
-    "text": "The essay is his way of saying that conscience has a depth under the individual, and that the individual is still the place where it has to speak.",
-    "start": 54.98,
-    "end": 62.59,
-    "paragraph": 1
+    "text": "To make that case, he begins where the world's power was concentrated: in the capitals of Europe, which the book groups under the part title Centre of the Universe.",
+    "start": 75.67,
+    "end": 85.39,
+    "paragraph": 2
   }
 ]

@@ -1,80 +1,44 @@
 [
   {
-    "text": "Blink zwei: Mythus und Einweihung.",
+    "text": "Was bringt mir das?",
     "start": 0,
-    "end": 3.43,
+    "end": 2.35,
     "paragraph": -1
   },
   {
-    "text": "Mythen sind in diesem Buch keine kindlichen Erklärungen für Gewitter.",
-    "start": 3.43,
-    "end": 8.06,
+    "text": "Steiner hielt die zugrunde liegenden Vorträge 1902 und nannte das Buch später ausdrücklich einen Versuch, die Entstehung des Christentums aus mystischer Anschauung zu schildern, nicht bloß seinen mystischen Gehalt historisch darzustellen.",
+    "start": 2.35,
+    "end": 17.03,
     "paragraph": 0
   },
   {
-    "text": "Sie sind Bilder eines inneren Weges, festgehalten so, dass eine Gemeinschaft sich daran erinnern konnte.",
-    "start": 8.06,
-    "end": 15.05,
+    "text": "Das Buch ist zugleich ein Gang durch die abendländische Geistesgeschichte von Heraklit und Plato über Philo und Plotin bis Augustinus und Thomas von Aquin.",
+    "start": 17.03,
+    "end": 26.84,
     "paragraph": 0
   },
   {
-    "text": "Osiris, der zerstückelt und gesucht wird, Dionysos, der leidet und wiederkehrt, Herakles in seinen Arbeiten.",
-    "start": 15.05,
-    "end": 23.51,
+    "text": "Die Frage lautet: Ist das Christentum etwas völlig Neues, oder setzt es fort, was in Eleusis, in Ägypten und in den Philosophenschulen gepflegt wurde?",
+    "start": 26.84,
+    "end": 37.26,
     "paragraph": 0
   },
   {
-    "text": "Steiner deutet solche Züge als Spiegel dessen, was der Einzuweihende an sich erfahren sollte.",
-    "start": 23.51,
-    "end": 30.08,
+    "text": "Steiners Antwort ist ein doppeltes Ja: Es setzt die Mysterien voraus wie die Pflanze den Boden, und es ist doch eigenständig.",
+    "start": 37.26,
+    "end": 45.51,
     "paragraph": 0
   },
   {
-    "text": "Das niedere Seelenleben wird zerlegt.",
-    "start": 30.08,
-    "end": 33.19,
+    "text": "Sie erfahren, wie Steiner Mythen von Theseus bis Persephone als Bilder innerer Entwicklung liest, warum er die Auferweckung des Lazarus für eine Einweihung hält, und wie er erklärt, dass aus der Erkenntnis der Mysten bei Augustinus der Glaube der Kirche wurde.",
+    "start": 45.51,
+    "end": 61.06,
     "paragraph": 0
   },
   {
-    "text": "Ein höheres muss daraus neu gesammelt werden.",
-    "start": 33.19,
-    "end": 36.66,
+    "text": "Und Sie sehen, warum er die Evangelien nicht als Biographien liest.",
+    "start": 61.06,
+    "end": 66.05,
     "paragraph": 0
-  },
-  {
-    "text": "Die Philosophie der Griechen steht für ihn nicht außerhalb dieses Zusammenhangs.",
-    "start": 36.66,
-    "end": 41.73,
-    "paragraph": 1
-  },
-  {
-    "text": "Platon spricht so, dass man die Mysterien noch im Rücken hört.",
-    "start": 41.73,
-    "end": 46.22,
-    "paragraph": 1
-  },
-  {
-    "text": "Das Denken beginnt, öffentlich zu sagen, was der Kult im Bild verhüllt hatte.",
-    "start": 46.22,
-    "end": 51.66,
-    "paragraph": 1
-  },
-  {
-    "text": "Damit ist eine Gefahr und eine Möglichkeit da.",
-    "start": 51.66,
-    "end": 55.39,
-    "paragraph": 1
-  },
-  {
-    "text": "Die Gefahr, dass das Bild zur bloßen Sage verflacht.",
-    "start": 55.39,
-    "end": 59.34,
-    "paragraph": 1
-  },
-  {
-    "text": "Die Möglichkeit, dass Erkenntnis nicht länger das Vorrecht eines Tempelkreises bleibt.",
-    "start": 59.34,
-    "end": 65.14,
-    "paragraph": 1
   }
 ]

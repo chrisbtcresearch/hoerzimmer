@@ -1,50 +1,92 @@
 [
   {
-    "text": "In closing.",
+    "text": "Blink three: Paris and Berlin competed as the capitals of culture and of electric modernity.",
     "start": 0,
-    "end": 1.24,
+    "end": 6.55,
     "paragraph": -1
   },
   {
-    "text": "Read together, these essays ask for a person who can look, who can speak without permission, who can feel a life larger than private advantage, and who can let today's insight be overtaken by a truer one.",
-    "start": 1.24,
-    "end": 12.83,
+    "text": "Paris saw itself as the city of light, the universal capital of art and taste.",
+    "start": 6.55,
+    "end": 11.9,
     "paragraph": 0
   },
   {
-    "text": "Nature trains the eye.",
-    "start": 12.83,
-    "end": 14.41,
+    "text": "Emmerson shows a city of extraordinary energy.",
+    "start": 11.9,
+    "end": 15.01,
     "paragraph": 0
   },
   {
-    "text": "Self-reliance trains the nerve.",
-    "start": 14.41,
-    "end": 16.58,
+    "text": "Cinemas were dominated by Fantômas, a masked master criminal who seemed to embody the almost occult power of modern life.",
+    "start": 15.01,
+    "end": 22.48,
     "paragraph": 0
   },
   {
-    "text": "The Over-Soul keeps the nerve from becoming mere pride.",
-    "start": 16.58,
-    "end": 19.68,
+    "text": "The Eiffel Tower beamed time signals around the globe.",
+    "start": 22.48,
+    "end": 25.7,
     "paragraph": 0
   },
   {
-    "text": "Circles keep every conclusion provisional.",
-    "start": 19.68,
-    "end": 22.3,
+    "text": "And Stravinsky's Rite of Spring provoked a riot at its premiere.",
+    "start": 25.7,
+    "end": 29.56,
     "paragraph": 0
   },
   {
-    "text": "Emerson wrote for a young republic that was in danger of copying its books, its sermons, and its manners from older countries.",
-    "start": 22.3,
-    "end": 29.77,
+    "text": "Yet older wounds remained.",
+    "start": 29.56,
+    "end": 31.39,
     "paragraph": 0
   },
   {
-    "text": "The advice still fits anywhere a person is tempted to live by quotation alone.",
-    "start": 29.77,
-    "end": 34.82,
+    "text": "Many French people still resented the loss of Alsace and Lorraine to Germany, young nationalists marched, and Parisians complained that the real old Paris was vanishing under tourism.",
+    "start": 31.39,
+    "end": 42.1,
     "paragraph": 0
+  },
+  {
+    "text": "Berlin wanted to be the city of electricity, proud of the nickname Elektropolis.",
+    "start": 42.1,
+    "end": 46.87,
+    "paragraph": 1
+  },
+  {
+    "text": "It had electric trams, spotless streets and, by Emmerson's account, 8 times as many telephones per head as London.",
+    "start": 46.87,
+    "end": 54.6,
+    "paragraph": 1
+  },
+  {
+    "text": "In May the kaiser's daughter married, gathering the three royal cousins.",
+    "start": 54.6,
+    "end": 58.72,
+    "paragraph": 1
+  },
+  {
+    "text": "Wilhelm the Second was celebrating 25 years on the throne and was widely praised as a peacemaker, not least because Germany restrained Austria-Hungary during the Balkan crisis of that year.",
+    "start": 58.72,
+    "end": 70.29,
+    "paragraph": 1
+  },
+  {
+    "text": "At the same time, he forbade officers in uniform to dance the tango.",
+    "start": 70.29,
+    "end": 74.72,
+    "paragraph": 1
+  },
+  {
+    "text": "Modern and old-fashioned, confident and nervous, Berlin mirrored its ruler.",
+    "start": 74.72,
+    "end": 80.0,
+    "paragraph": 1
+  },
+  {
+    "text": "Further south and east, Emmerson finds capitals where tradition weighed even more heavily.",
+    "start": 80.0,
+    "end": 85.44,
+    "paragraph": 2
   }
 ]

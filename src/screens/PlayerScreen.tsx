@@ -91,14 +91,16 @@ function Player({ book }: { book: Book }) {
           <Transcript chapter={chapter} time={shownTime} onSeek={playback.playFrom} />
         ) : null}
 
+        {book.quellenpruefung.trim() ? (
         <details className="mt-10 rounded-3xl border border-border bg-card">
           <summary className="cursor-pointer list-none px-4 py-3 text-sm font-medium [&::-webkit-details-marker]:hidden">
             Quellenprüfung
           </summary>
           <div className="px-4 pb-4 text-sm leading-relaxed whitespace-pre-wrap text-muted-foreground">
-            {book.quellenpruefung.replace(/^\s*Quellenprüfung\s*\n/, '').trim()}
+            {book.quellenpruefung.replace(/^\s*Quellenprüfung\.?\s*\n/, '').trim()}
           </div>
         </details>
+        ) : null}
       </article>
 
       <div className="sticky bottom-0 z-20 border-t border-border bg-background/92 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md">
