@@ -2,6 +2,7 @@ import { Bookmark, Pencil, Trash2 } from 'lucide-react'
 import { useEffect, useRef, useState, type TouchEvent } from 'react'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from '@/components/ui/dialog'
+import { cueIndexAt } from '@/lib/cues'
 import { defaultBookmarkLabel, type Bookmark as SavedBookmark, type BookmarkStore } from '@/lib/bookmarks'
 import { formatClock } from '@/lib/time'
 import type { Book } from '@/lib/types'
@@ -51,11 +52,14 @@ export function Bookmarks({
 
   const saveDraft = () => {
     if (!draft) return
+    const chapter = book.chapters[draft.chapterIndex]
+    const cueIndex = cueIndexAt(chapter?.cues ?? [], draft.time)
     const saved = store.add({
       chapterIndex: draft.chapterIndex,
       time: draft.time,
       label: draft.label,
       note: draft.note.slice(0, NOTE_LIMIT),
+      ...(cueIndex >= 0 ? { cueIndex } : {}),
     })
     if (!saved) return
     setDraft(null)

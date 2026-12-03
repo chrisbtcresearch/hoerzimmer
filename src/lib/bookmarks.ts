@@ -1,7 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { cueIndexAt } from '@/lib/cues'
 import { formatClock } from '@/lib/time'
-import type { Chapter } from '@/lib/types'
+import type { Book, Chapter } from '@/lib/types'
+
+/** Bookmarks saved against Killian at +0% (or later) carry this revision. */
+export const AUDIO_REV = 2
 
 const BOOKMARKS_PREFIX = 'hoerzimmer:v1:bookmarks:'
 
@@ -13,6 +16,8 @@ export type Bookmark = {
   label: string
   note: string
   createdAt: number
+  cueIndex?: number
+  audioRev?: number
 }
 
 export type NewBookmark = {
@@ -20,6 +25,7 @@ export type NewBookmark = {
   time: number
   label: string
   note: string
+  cueIndex?: number
 }
 
 function compareBookmarks(a: Bookmark, b: Bookmark): number {
@@ -79,6 +85,10 @@ export function readBookmarks(bookId: string): Bookmark[] {
         label: item.label,
         note: typeof item.note === 'string' ? item.note : '',
         createdAt: typeof item.createdAt === 'number' ? item.createdAt : 0,
+        ...(typeof item.cueIndex === 'number' && Number.isInteger(item.cueIndex) && item.cueIndex >= 0
+          ? { cueIndex: item.cueIndex }
+          : {}),
+        ...(typeof item.audioRev === 'number' ? { audioRev: item.audioRev } : {}),
       }))
       .sort(compareBookmarks)
   } catch {
@@ -149,6 +159,8 @@ export function useBookmarks(bookId: string) {
         label: input.label,
         note: input.note.trim(),
         createdAt: Date.now(),
+        audioRev: AUDIO_REV,
+        ...(typeof input.cueIndex === 'number' ? { cueIndex: input.cueIndex } : {}),
       }
       return commit([...bookmarksRef.current, bookmark])
     },
@@ -166,7 +178,45 @@ export function useBookmarks(bookId: string) {
     [commit],
   )
 
-  return { bookmarks: visible, storageError, add, updateNote, remove }
+  const replace = useCallback((next: Bookmark[]) => commit(next), [commit])
+
+  return { bookmarks: visible, storageError, add, updateNote, remove, replace }
+}
+
+function sentenceFromLabel(label: string): string | null {
+  const stampAt = label.lastIndexOf(' · ')
+  if (stampAt < 0) return null
+  const stamp = label.slice(stampAt + 3)
+  if (!/^\d+:\d{2}(?::\d{2})?$/.test(stamp)) return null
+  const rest = label.slice(0, stampAt)
+  const titleAt = rest.lastIndexOf(' · ')
+  if (titleAt <= 0) return null
+  return rest.slice(0, titleAt)
+}
+
+/** Move a German bookmark from the old Conrad timing onto the same sentence. */
+export function migrateBookmarksToCues(book: Book, bookmarks: Bookmark[]): Bookmark[] | null {
+  if (book.language !== 'de') return null
+  let changed = false
+  const next = bookmarks.map((bookmark) => {
+    if (bookmark.audioRev === AUDIO_REV) return bookmark
+    changed = true
+    const chapter = book.chapters[bookmark.chapterIndex]
+    const cues = chapter?.cues ?? []
+    const sentence = sentenceFromLabel(bookmark.label)
+    const matches = sentence ? cues.map((cue, cueIndex) => ({ cue, cueIndex })).filter((item) => item.cue.text === sentence) : []
+    if (!chapter || matches.length === 0) return { ...bookmark, audioRev: AUDIO_REV }
+    const chosen = matches[0]
+    const time = chosen.cue.start
+    return {
+      ...bookmark,
+      time,
+      cueIndex: chosen.cueIndex,
+      audioRev: AUDIO_REV,
+      label: bookmark.note.trim() ? bookmark.label : defaultBookmarkLabel(chapter, time),
+    }
+  })
+  return changed ? next : null
 }
 
 export type BookmarkStore = ReturnType<typeof useBookmarks>

@@ -2,7 +2,7 @@
 
 Eine kleine Progressive Web App für das iPhone. Sie spielt vorbereitete Hörfassungen von Buchzusammenfassungen ab, merkt sich die Stelle und lässt einzelne Bücher für unterwegs auf das Gerät laden. Installation über Safari: **Teilen → Zum Home-Bildschirm**. Kein App Store.
 
-Die Oberfläche ist deutsch. Sieben Zusammenfassungen sind auf Deutsch (Stimme Conrad), eine auf Englisch: *1913* von Charles Emmerson (Stimme Andrew). Die gesprochenen Texte sind die Dateien in `summaries/`, Wort für Wort nach der Zeile `Summary begins here.` Die englische Datei hat diesen Vorspann nicht; sie wird vollständig gesprochen.
+Die Oberfläche ist deutsch. Sieben Zusammenfassungen sind auf Deutsch (Stimme Killian), eine auf Englisch: *1913* von Charles Emmerson (Stimme Andrew). Die gesprochenen Texte sind die Dateien in `summaries/`, Wort für Wort nach der Zeile `Summary begins here.` Die englische Datei hat diesen Vorspann nicht; sie wird vollständig gesprochen.
 
 ## Lokal öffnen
 
@@ -33,7 +33,7 @@ npm run preview
    Quellenprüfung
    Werk: …
    Sprache: de
-   Stimme: de-DE-ConradNeural
+   Stimme: de-DE-KillianNeural
 
    Summary begins here.
 
@@ -110,13 +110,13 @@ Ein Push auf `main` startet GitHub Actions: `npm ci` und `npm run build`, dann V
 - Player: Play und Pause, 15 Sekunden zurück, 30 Sekunden vor, Kapitel, Geschwindigkeit. Der Text läuft mit: der gerade gesprochene Satz ist markiert, rückt ins Bild und springt beim Antippen an diese Stelle. Die Satzzeiten stammen aus derselben Sprachausgabe wie die MP3s und liegen in `library.json`, also auch offline.
 - Die Stelle wird pro Buch in `localStorage` gespeichert und beim nächsten Öffnen weitergespielt, sobald man auf Play tippt. Automatisch starten blockiert iOS.
 - Sperrbildschirm: die Media Session API meldet Titel, Play, Pause, Vor und Zurück. Am zuverlässigsten, nachdem die Seite auf dem Home-Bildschirm liegt.
-- **Herunterladen** legt die MP3s im Cache `book-audio` ab. Der Service Worker spielt sie daraus, auch ohne Netz, und beantwortet die Bereichsabfragen, die Safari zum Spulen schickt. Die App-Hülle (HTML, Skripte, Bibliothek) wird beim ersten Besuch zwischengespeichert.
+- **Herunterladen** legt die MP3s im Cache `book-audio-v2` ab. Der Service Worker spielt sie daraus, auch ohne Netz, und beantwortet die Bereichsabfragen, die Safari zum Spulen schickt. Die App-Hülle (HTML, Skripte, Bibliothek) wird beim ersten Besuch zwischengespeichert.
 
 ## Stimmen
 
 | Sprache | Stimme | Tempo |
 | --- | --- | --- |
-| Deutsch | `de-DE-ConradNeural` | −6 % |
+| Deutsch | `de-DE-KillianNeural` | +0 % |
 | Englisch | `en-US-AndrewNeural` | −6 % |
 
 Das sind die neuronalen Stimmen aus dem kostenlosen Edge-Vorlesedienst, nicht die Systemstimme des Browsers. Der Dienst ist nicht als bezahlte API gedacht. Wenn er ausfällt, später `npm run books` erneut ausführen. Eine andere Stimme trägt man als `Stimme:` in den Kopf der Textdatei ein. Verfügbare Namen zeigt `.venv/bin/edge-tts --list-voices`.
@@ -125,7 +125,7 @@ Das sind die neuronalen Stimmen aus dem kostenlosen Edge-Vorlesedienst, nicht di
 
 - Sinnvoll ab iOS 16.4. Dort laufen Service Worker in einer App vom Home-Bildschirm, und die Medientasten sind brauchbar.
 - Die App muss einmal online geöffnet worden sein, damit die Hülle im Cache liegt. Bücher sind offline nur nach **Herunterladen**.
-- iOS gibt Web-Apps nur einen begrenzten Speicher und kann ihn bei Platzmangel wieder leeren. Die acht Hörfassungen sind zusammen etwa 3,5 Stunden und 74 MB, einzeln etwa 22 bis 39 Minuten und 8 bis 13 MB. Die App zeigt die Größe vor dem Herunterladen. Lieber ein Buch nach dem anderen laden. iOS kann den Cache trotzdem verwerfen; dann das Buch erneut laden.
+- iOS gibt Web-Apps nur einen begrenzten Speicher und kann ihn bei Platzmangel wieder leeren. Die acht Hörfassungen sind zusammen etwa 3,3 Stunden und 68 MB, einzeln etwa 22 bis 36 Minuten und 8 bis 13 MB. Die App zeigt die Größe vor dem Herunterladen. Lieber ein Buch nach dem anderen laden. iOS kann den Cache trotzdem verwerfen; dann das Buch erneut laden.
 - Der Stummschalter des iPhones kann die Wiedergabe im Browser stummschalten. Lautstärke hoch, Stummschalter aus, wenn nichts zu hören ist.
 - Im Hintergrund spielt das Kapitel weiter, solange die Audio-Wiedergabe läuft. iOS kann die App danach einfrieren. Die Stelle ist dann gespeichert.
 - edge-tts klingt nah an einer Vorlesestimme und ist keine Studioaufnahme. Satzgrenzen können hörbar sein, weil lange Texte in Abschnitten erzeugt und aneinandergesetzt werden.

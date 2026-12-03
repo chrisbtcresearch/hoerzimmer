@@ -19,7 +19,7 @@ is that text, split into chapters, word for word.
 Optional header fields, one per line, before the marker:
   Sprache: de
   Sprache: en
-  Stimme: de-DE-ConradNeural
+  Stimme: de-DE-KillianNeural
 
 Audio is generated with edge-tts (no API key). Chapters whose text, voice and
 rate are unchanged are skipped. Output:
@@ -71,7 +71,7 @@ ORDER = [
 ]
 
 VOICES = {
-    "de": ("de-DE-ConradNeural", "-6%"),
+    "de": ("de-DE-KillianNeural", "+0%"),
     "en": ("en-US-AndrewNeural", "-6%"),
 }
 

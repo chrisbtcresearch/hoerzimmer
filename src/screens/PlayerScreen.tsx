@@ -1,5 +1,5 @@
 import { ChevronLeft, Download, List, Pause, Play, Trash2 } from 'lucide-react'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Bookmarks } from '@/components/Bookmarks'
 import { ThemeToggle } from '@/components/ThemeToggle'
@@ -7,7 +7,7 @@ import { Transcript } from '@/components/Transcript'
 import { Button } from '@/components/ui/button'
 import { Dialog, DialogContent, DialogDescription, DialogTitle, DialogTrigger } from '@/components/ui/dialog'
 import { Slider } from '@/components/ui/slider'
-import { useBookmarks } from '@/lib/bookmarks'
+import { migrateBookmarksToCues, useBookmarks } from '@/lib/bookmarks'
 import { useLibrary } from '@/lib/library'
 import { useOfflineLibrary } from '@/lib/offline'
 import { usePlayback } from '@/lib/playback'
@@ -55,7 +55,14 @@ export function PlayerScreen() {
 function Player({ book }: { book: Book }) {
   const playback = usePlayback(book)
   const bookmarks = useBookmarks(book.id)
+  const savedBookmarks = bookmarks.bookmarks
+  const replaceBookmarks = bookmarks.replace
   const offline = useOfflineLibrary([book])
+
+  useEffect(() => {
+    const next = migrateBookmarksToCues(book, savedBookmarks)
+    if (next) replaceBookmarks(next)
+  }, [book, savedBookmarks, replaceBookmarks])
   const [chaptersOpen, setChaptersOpen] = useState(false)
   const [dragValue, setDragValue] = useState<number | null>(null)
   const shownTime = dragValue ?? playback.currentTime
