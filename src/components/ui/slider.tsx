@@ -15,7 +15,7 @@ function Slider({ className, ...props }: SliderProps) {
       </SliderPrimitive.Track>
       <SliderPrimitive.Thumb
         className="block h-5 w-5 rounded-full border border-primary bg-card shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        aria-label="Stelle im Kapitel"
+        aria-label="Position in the chapter"
       />
     </SliderPrimitive.Root>
   )

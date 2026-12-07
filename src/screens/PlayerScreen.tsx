@@ -22,7 +22,7 @@ export function PlayerScreen() {
   if (status === 'loading') {
     return (
       <main className="mx-auto min-h-dvh max-w-2xl px-5 pt-16">
-        <p className="text-muted-foreground">Die Aufnahme wird geladen …</p>
+        <p className="text-muted-foreground">Loading the recording…</p>
       </main>
     )
   }
@@ -30,9 +30,9 @@ export function PlayerScreen() {
   if (status === 'error') {
     return (
       <main className="mx-auto min-h-dvh max-w-2xl px-5 pt-16">
-        <p>Die Bibliothek ließ sich nicht laden.</p>
+        <p>The library couldn’t be loaded.</p>
         <Button className="mt-4" onClick={reload}>
-          Erneut versuchen
+          Try again
         </Button>
       </main>
     )
@@ -42,9 +42,9 @@ export function PlayerScreen() {
     return (
       <main className="mx-auto flex min-h-dvh max-w-2xl flex-col px-5 pt-10">
         <Link to="/" className="text-sm text-muted-foreground">
-          Zur Bibliothek
+          Back to the library
         </Link>
-        <h1 className="font-display mt-6 text-3xl">Dieses Buch ist nicht in der Bibliothek.</h1>
+        <h1 className="font-display mt-6 text-3xl">This book isn’t in the library.</h1>
       </main>
     )
   }
@@ -79,7 +79,7 @@ function Player({ book }: { book: Book }) {
     <div className="mx-auto flex min-h-dvh w-full max-w-2xl flex-col">
       <header className="sticky top-0 z-20 flex items-center gap-2 border-b border-border bg-background/85 px-3 pt-[env(safe-area-inset-top)] backdrop-blur-md">
         <Button variant="ghost" size="icon" asChild>
-          <Link to="/" aria-label="Zur Bibliothek">
+          <Link to="/" aria-label="Back to the library">
             <ChevronLeft className="h-5 w-5" />
           </Link>
         </Button>
@@ -87,7 +87,7 @@ function Player({ book }: { book: Book }) {
           <p className="truncate text-sm font-medium">{book.title}</p>
           <p className="truncate text-xs text-muted-foreground">
             {book.author}
-            {book.language === 'en' ? ' · Englisch' : ''} · Kapitel {playback.chapterIndex + 1} von {book.chapters.length}
+            {book.language === 'en' ? ' · English' : ''} · Chapter {playback.chapterIndex + 1} of {book.chapters.length}
           </p>
         </div>
         <ThemeToggle />
@@ -95,7 +95,7 @@ function Player({ book }: { book: Book }) {
 
       <article className="flex-1 px-5 pt-6 pb-8" lang={book.language}>
         <p className="text-xs tracking-[0.16em] text-muted-foreground uppercase">
-          Im Buch {formatClock(place)} von {formatLength(book.duration)}
+          In the book {formatClock(place)} of {formatLength(book.duration)}
         </p>
         {chapter ? (
           <Transcript
@@ -109,7 +109,7 @@ function Player({ book }: { book: Book }) {
         {book.quellenpruefung.trim() ? (
         <details className="mt-10 rounded-3xl border border-border bg-card">
           <summary className="cursor-pointer list-none px-4 py-3 text-sm font-medium [&::-webkit-details-marker]:hidden">
-            Quellenprüfung
+            Sources
           </summary>
           <div className="px-4 pb-4 text-sm leading-relaxed whitespace-pre-wrap text-muted-foreground">
             {book.quellenpruefung.replace(/^\s*Quellenprüfung\.?\s*\n/, '').trim()}
@@ -123,13 +123,13 @@ function Player({ book }: { book: Book }) {
           <div className="mb-3 flex items-start justify-between gap-3 text-sm">
             <p>{playback.error}</p>
             <Button size="sm" variant="secondary" onClick={playback.retry}>
-              Nochmal
+              Try again
             </Button>
           </div>
         ) : null}
         {offline.message ? <p className="mb-3 text-sm">{offline.message}</p> : null}
 
-        <p className="mb-1 text-center text-xs text-muted-foreground">Im Kapitel</p>
+        <p className="mb-1 text-center text-xs text-muted-foreground">In this chapter</p>
         <div className="flex items-center gap-3">
           <span className="w-11 text-xs tabular-nums text-muted-foreground">{formatClock(shownTime)}</span>
           <Slider
@@ -150,7 +150,7 @@ function Player({ book }: { book: Book }) {
 
         <div className="mt-2 grid grid-cols-[1fr_auto_1fr] items-center">
           <div className="flex justify-end">
-            <Button variant="ghost" className="h-12 px-3" onClick={() => playback.skip(-15)} aria-label="15 Sekunden zurück">
+            <Button variant="ghost" className="h-12 px-3" onClick={() => playback.skip(-15)} aria-label="Back 15 seconds">
               −15s
             </Button>
           </div>
@@ -158,13 +158,13 @@ function Player({ book }: { book: Book }) {
             size="icon"
             className="h-16 w-16"
             onClick={playback.toggle}
-            aria-label={playback.playing ? 'Pause' : 'Wiedergabe'}
+            aria-label={playback.playing ? 'Pause' : 'Play'}
             aria-pressed={playback.playing}
           >
             {playback.playing ? <Pause className="h-7 w-7" /> : <Play className="h-7 w-7 translate-x-0.5" />}
           </Button>
           <div className="flex justify-start">
-            <Button variant="ghost" className="h-12 px-3" onClick={() => playback.skip(30)} aria-label="30 Sekunden vor">
+            <Button variant="ghost" className="h-12 px-3" onClick={() => playback.skip(30)} aria-label="Forward 30 seconds">
               +30s
             </Button>
           </div>
@@ -183,12 +183,12 @@ function Player({ book }: { book: Book }) {
             <DialogTrigger asChild>
               <Button variant="ghost" size="sm">
                 <List className="h-4 w-4" />
-                Kapitel
+                Chapters
               </Button>
             </DialogTrigger>
             <DialogContent aria-describedby="kapitel-hinweis">
               <div className="px-5 pt-5 pb-2">
-                <DialogTitle>Kapitel</DialogTitle>
+                <DialogTitle>Chapters</DialogTitle>
                 <DialogDescription id="kapitel-hinweis" className="mt-1">
                   {book.title}
                 </DialogDescription>
@@ -217,7 +217,7 @@ function Player({ book }: { book: Book }) {
             </DialogContent>
           </Dialog>
 
-          <div className="flex flex-wrap gap-1" role="group" aria-label="Geschwindigkeit">
+          <div className="flex flex-wrap gap-1" role="group" aria-label="Speed">
             {SPEEDS.map((value) => (
               <Button
                 key={value}
@@ -234,18 +234,18 @@ function Player({ book }: { book: Book }) {
 
         <div className="mt-2 flex items-center justify-between gap-3 pb-1">
           <p className="text-xs text-muted-foreground">
-            {saved ? 'Auf dem Gerät' : `Offline laden, ${formatSize(book.duration)}`}
-            {busy && offline.progress ? ` · ${offline.progress.done} von ${offline.progress.total}` : ''}
+            {saved ? 'On this device' : `Download for offline, ${formatSize(book.duration)}`}
+            {busy && offline.progress ? ` · ${offline.progress.done} of ${offline.progress.total}` : ''}
           </p>
           {saved ? (
             <Button variant="ghost" size="sm" disabled={busy} onClick={() => void offline.remove(book)}>
               <Trash2 className="h-4 w-4" />
-              Entfernen
+              Remove
             </Button>
           ) : (
             <Button variant="outline" size="sm" disabled={busy} onClick={() => void offline.download(book)}>
               <Download className="h-4 w-4" />
-              {busy ? 'Lädt' : 'Herunterladen'}
+              {busy ? 'Loading' : 'Download'}
             </Button>
           )}
         </div>

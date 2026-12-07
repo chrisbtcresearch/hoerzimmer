@@ -15,7 +15,7 @@ export function ThemeToggle() {
     <Button
       variant="ghost"
       size="icon"
-      aria-label={dark ? 'Helles Erscheinungsbild' : 'Dunkles Erscheinungsbild'}
+      aria-label={dark ? 'Switch to light appearance' : 'Switch to dark appearance'}
       onClick={() => {
         const next = !document.documentElement.classList.contains('dark')
         applyTheme(next)

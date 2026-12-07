@@ -63,7 +63,7 @@ export function Bookmarks({
     })
     if (!saved) return
     setDraft(null)
-    setNotice('Lesezeichen gespeichert.')
+    setNotice('Bookmark saved.')
   }
 
   return (
@@ -71,15 +71,15 @@ export function Bookmarks({
       <div className="flex items-center gap-2">
         <Button variant="outline" className="h-12 min-h-12 flex-1" onClick={beginAdd}>
           <Bookmark className="h-4 w-4 fill-current" />
-          Lesezeichen setzen
+          Add bookmark
         </Button>
         <Button
           variant="ghost"
           className="h-12 min-h-12 px-3"
           onClick={() => setListOpen(true)}
-          aria-label={count === 1 ? '1 Lesezeichen anzeigen' : `${count} Lesezeichen anzeigen`}
+          aria-label={count === 1 ? 'Show 1 bookmark' : `Show ${count} bookmarks`}
         >
-          Liste{count > 0 ? ` ${count}` : ''}
+          List{count > 0 ? ` ${count}` : ''}
         </Button>
       </div>
       <p
@@ -94,13 +94,13 @@ export function Bookmarks({
         <DialogContent aria-describedby="lesezeichen-setzen-hinweis">
           {draft ? (
             <div className="px-5 pt-5 pb-[max(1.25rem,env(safe-area-inset-bottom))]">
-              <DialogTitle>Lesezeichen</DialogTitle>
+              <DialogTitle>Bookmark</DialogTitle>
               <DialogDescription id="lesezeichen-setzen-hinweis" className="mt-1">
                 {chapterTitle(book, draft.chapterIndex)} · {formatClock(draft.time)}
               </DialogDescription>
               <p className="mt-4 text-sm leading-relaxed">{draft.label}</p>
               <label className="mt-4 block text-sm font-medium" htmlFor="bookmark-note">
-                Notiz
+                Note
               </label>
               <textarea
                 id="bookmark-note"
@@ -109,12 +109,12 @@ export function Bookmarks({
                 rows={3}
                 enterKeyHint="done"
                 autoComplete="off"
-                placeholder="Kurze Notiz (optional)"
+                placeholder="Short note (optional)"
                 className="mt-2 w-full resize-none rounded-2xl border border-input bg-background px-3 py-3 text-base leading-snug text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring"
                 onChange={(event) => setDraft({ ...draft, note: event.target.value })}
               />
               <Button className="mt-4 h-12 w-full" onClick={saveDraft}>
-                Sichern
+                Save
               </Button>
             </div>
           ) : null}
@@ -124,14 +124,14 @@ export function Bookmarks({
       <Dialog open={listOpen} onOpenChange={setListOpen}>
         <DialogContent aria-describedby="lesezeichen-liste-hinweis">
           <div className="px-5 pt-5 pb-2">
-            <DialogTitle>Lesezeichen</DialogTitle>
+            <DialogTitle>Bookmarks</DialogTitle>
             <DialogDescription id="lesezeichen-liste-hinweis" className="mt-1">
               {book.title}
             </DialogDescription>
           </div>
           {count === 0 ? (
             <p className="px-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-sm text-muted-foreground">
-              Noch keine Lesezeichen in diesem Buch.
+              No bookmarks in this book yet.
             </p>
           ) : (
             <ul className="max-h-[55dvh] overflow-y-auto px-2 pb-[max(1rem,env(safe-area-inset-bottom))]">
@@ -157,7 +157,7 @@ export function Bookmarks({
 }
 
 function chapterTitle(book: Book, chapterIndex: number): string {
-  return book.chapters[chapterIndex]?.title ?? `Kapitel ${chapterIndex + 1}`
+  return book.chapters[chapterIndex]?.title ?? `Chapter ${chapterIndex + 1}`
 }
 
 function BookmarkRow({
@@ -225,7 +225,7 @@ function BookmarkRow({
         {editing ? (
           <div className="px-3 py-3">
             <label className="text-sm font-medium" htmlFor={`bookmark-note-${bookmark.id}`}>
-              Notiz
+              Note
             </label>
             <textarea
               id={`bookmark-note-${bookmark.id}`}
@@ -233,7 +233,7 @@ function BookmarkRow({
               maxLength={NOTE_LIMIT}
               rows={3}
               autoComplete="off"
-              placeholder="Kurze Notiz (optional)"
+              placeholder="Short note (optional)"
               className="mt-2 w-full resize-none rounded-2xl border border-input bg-background px-3 py-3 text-base leading-snug text-foreground outline-none focus-visible:ring-2 focus-visible:ring-ring"
               onChange={(event) => setNote(event.target.value)}
             />
@@ -244,7 +244,7 @@ function BookmarkRow({
                   if (onUpdateNote(note.slice(0, NOTE_LIMIT))) setEditing(false)
                 }}
               >
-                Sichern
+                Save
               </Button>
               <Button
                 variant="ghost"
@@ -254,19 +254,19 @@ function BookmarkRow({
                   setEditing(false)
                 }}
               >
-                Abbrechen
+                Cancel
               </Button>
             </div>
           </div>
         ) : confirming ? (
           <div className="px-3 py-3">
-            <p className="text-sm">Dieses Lesezeichen entfernen?</p>
+            <p className="text-sm">Remove this bookmark?</p>
             <div className="mt-2 flex gap-2">
               <Button className="h-12 flex-1" onClick={() => onRemove()}>
-                Löschen
+                Delete
               </Button>
               <Button variant="ghost" className="h-12" onClick={() => setConfirming(false)}>
-                Abbrechen
+                Cancel
               </Button>
             </div>
           </div>
@@ -287,7 +287,7 @@ function BookmarkRow({
                 variant="ghost"
                 size="icon"
                 className="h-12 w-12"
-                aria-label="Notiz bearbeiten"
+                aria-label="Edit note"
                 onClick={() => {
                   setNote(bookmark.note)
                   setConfirming(false)
@@ -300,7 +300,7 @@ function BookmarkRow({
                 variant="ghost"
                 size="icon"
                 className="h-12 w-12"
-                aria-label="Lesezeichen entfernen"
+                aria-label="Remove bookmark"
                 onClick={() => setConfirming(true)}
               >
                 <Trash2 className="h-4 w-4" />

@@ -25,7 +25,7 @@ function DialogContent({ className, children, ...props }: ComponentProps<typeof 
         {children}
         <DialogPrimitive.Close
           className="absolute top-4 right-4 rounded-full p-2 text-muted-foreground hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring focus-visible:outline-none"
-          aria-label="Schließen"
+          aria-label="Close"
         >
           <X className="h-4 w-4" />
         </DialogPrimitive.Close>

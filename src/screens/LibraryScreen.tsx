@@ -28,10 +28,10 @@ export function LibraryScreen() {
     <div className="mx-auto flex min-h-dvh w-full max-w-5xl flex-col px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-16">
       <header className="flex items-start justify-between gap-4">
         <div className="min-w-0 flex-1">
-          <p className="text-xs tracking-[0.22em] text-muted-foreground uppercase">Zum Hören</p>
+          <p className="text-xs tracking-[0.22em] text-muted-foreground uppercase">For listening</p>
           <h1 className="font-display mt-1 text-4xl tracking-tight sm:text-5xl">Hörzimmer</h1>
           <p className="mt-2 max-w-xl text-sm leading-relaxed text-muted-foreground">
-            Zusammenfassungen, gelesen von einer Stimme. Lade ein Buch auf das Gerät, dann läuft es auch ohne Netz.
+            Summaries, read aloud. Download a book to this device and it plays without a connection.
           </p>
         </div>
         <ThemeToggle />
@@ -50,18 +50,18 @@ export function LibraryScreen() {
       {status === 'loading' ? <LibrarySkeleton /> : null}
       {status === 'error' ? (
         <div className="mt-10 rounded-3xl border border-border bg-card px-5 py-8">
-          <p className="font-display text-2xl">Die Bibliothek ließ sich nicht laden.</p>
+          <p className="font-display text-2xl">The library couldn’t be loaded.</p>
           <p className="mt-2 text-sm text-muted-foreground">
-            Prüfe die Verbindung. Wenn du die Seite schon einmal geöffnet hast, sollte sie danach auch offline da sein.
+            Check your connection. If you’ve opened this page before, it should still be here offline.
           </p>
           <Button className="mt-5" onClick={reload}>
-            Erneut versuchen
+            Try again
           </Button>
         </div>
       ) : null}
 
       {status === 'ready' && books.length === 0 ? (
-        <p className="mt-10 text-muted-foreground">Noch keine Zusammenfassungen in dieser Bibliothek.</p>
+        <p className="mt-10 text-muted-foreground">No summaries in this library yet.</p>
       ) : null}
 
       {resume ? (
@@ -69,10 +69,10 @@ export function LibraryScreen() {
           to={`/buch/${resume.book.id}`}
           className="mt-6 block rounded-3xl border border-primary/40 bg-card px-5 py-4 transition-colors hover:bg-accent"
         >
-          <p className="text-xs tracking-[0.16em] text-primary uppercase">Weiterhören</p>
+          <p className="text-xs tracking-[0.16em] text-primary uppercase">Continue</p>
           <p className="font-display mt-1 text-2xl tracking-tight">{resume.book.title}</p>
           <p className="mt-1 text-sm text-muted-foreground">
-            bei {formatClock(positionSeconds(resume.book, resume.progress))} von {formatLength(resume.book.duration)}
+            at {formatClock(positionSeconds(resume.book, resume.progress))} of {formatLength(resume.book.duration)}
           </p>
         </Link>
       ) : null}
@@ -86,7 +86,7 @@ export function LibraryScreen() {
               busy={offline.busyId === book.id}
               progressLabel={
                 offline.busyId === book.id && offline.progress
-                  ? `${offline.progress.done} von ${offline.progress.total}`
+                  ? `${offline.progress.done} of ${offline.progress.total}`
                   : null
               }
               onDownload={() => void offline.download(book)}
@@ -118,7 +118,7 @@ function BookCard({
   const heard = positionSeconds(book, progress)
   const ratio = listenedRatio(book, progress)
   const status =
-    ratio >= 0.98 ? 'Gehört' : heard > 1 ? `Weiter bei ${formatClock(heard)}` : 'Noch nicht begonnen'
+    ratio >= 0.98 ? 'Finished' : heard > 1 ? `Resume at ${formatClock(heard)}` : 'Not started'
 
   return (
     <article className="flex h-full flex-col rounded-3xl border border-border bg-card p-4">
@@ -126,20 +126,20 @@ function BookCard({
         <div className="flex items-center gap-2 text-xs tracking-[0.14em] text-muted-foreground uppercase">
           <Headphones className="h-3.5 w-3.5" aria-hidden />
           <span>{formatLength(book.duration)}</span>
-          {book.language === 'en' ? <span>Englisch</span> : null}
-          {downloaded ? <span>Auf dem Gerät</span> : null}
+          {book.language === 'en' ? <span>English</span> : null}
+          {downloaded ? <span>On this device</span> : null}
         </div>
         <h2 className="font-display mt-3 text-2xl leading-tight tracking-tight">{book.title}</h2>
         <p className="mt-1 text-sm text-muted-foreground">{book.author}</p>
         <p className="mt-4 text-sm">{status}</p>
         {heard > 1 ? (
-          <Progress className="mt-2" value={Math.max(2, Math.round(ratio * 100))} aria-label="Fortschritt" />
+          <Progress className="mt-2" value={Math.max(2, Math.round(ratio * 100))} aria-label="Progress" />
         ) : (
           <div className="mt-3 h-1" />
         )}
       </Link>
       <div className="mt-3 flex items-center justify-between gap-3">
-        <p className="text-xs text-muted-foreground">{downloaded ? 'Bereit ohne Netz' : formatSize(book.duration)}</p>
+        <p className="text-xs text-muted-foreground">{downloaded ? 'Ready offline' : formatSize(book.duration)}</p>
         <Button
           variant={downloaded ? 'secondary' : 'outline'}
           size="sm"
@@ -147,7 +147,7 @@ function BookCard({
           onClick={downloaded ? onRemove : onDownload}
         >
           {downloaded ? <Check className="h-4 w-4" /> : <Download className="h-4 w-4" />}
-          {busy ? (progressLabel ?? 'Lädt') : downloaded ? 'Entfernen' : 'Herunterladen'}
+          {busy ? (progressLabel ?? 'Loading') : downloaded ? 'Remove' : 'Download'}
         </Button>
       </div>
     </article>

@@ -61,7 +61,7 @@ export function bookmarkKey(bookId: string): string {
 }
 
 export function defaultBookmarkLabel(chapter: Chapter | undefined, time: number): string {
-  const title = chapter?.title.trim() || 'Kapitel'
+  const title = chapter?.title.trim() || 'Chapter'
   const stamp = formatClock(time)
   const cues = chapter?.cues ?? []
   const index = cueIndexAt(cues, time)
@@ -138,7 +138,7 @@ export function useBookmarks(bookId: string) {
     (next: Bookmark[]) => {
       const sorted = [...next].sort(compareBookmarks)
       if (!writeBookmarks(bookId, sorted)) {
-        setStorageError('Die Lesezeichen lassen sich auf diesem Gerät gerade nicht speichern.')
+        setStorageError('Bookmarks can’t be saved on this device right now.')
         return false
       }
       bookmarksRef.current = sorted

@@ -69,11 +69,11 @@ export function usePlayback(book: Book) {
           setPlaying(false)
           if (playError instanceof DOMException && playError.name === 'AbortError') return
           if (playError instanceof DOMException && playError.name === 'NotAllowedError') {
-            setError('Tippe auf Play, damit die Wiedergabe starten kann.')
+            setError('Tap Play to start playback.')
             return
           }
           setError(
-            'Dieses Kapitel lässt sich gerade nicht abspielen. Wenn du offline bist, lade das Buch zuerst auf das Gerät.',
+            'This chapter can’t be played right now. If you’re offline, download the book to this device first.',
           )
         })
       }
@@ -193,7 +193,7 @@ export function usePlayback(book: Book) {
       if (disposedRef.current) return
       if (!audio.src || audio.src === window.location.href) return
       setError(
-        'Dieses Kapitel lässt sich gerade nicht abspielen. Wenn du offline bist, lade das Buch zuerst auf das Gerät.',
+        'This chapter can’t be played right now. If you’re offline, download the book to this device first.',
       )
       playingRef.current = false
       setPlaying(false)

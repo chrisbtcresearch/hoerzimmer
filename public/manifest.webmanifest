@@ -1,8 +1,8 @@
 {
   "name": "Hörzimmer",
   "short_name": "Hörzimmer",
-  "description": "Zusammenfassungen zum Hören, auch ohne Netz.",
-  "lang": "de",
+  "description": "Book summaries you can listen to, even offline.",
+  "lang": "en",
   "dir": "ltr",
   "id": "/hoerzimmer/",
   "start_url": "/hoerzimmer/",

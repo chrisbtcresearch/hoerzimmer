@@ -66,7 +66,7 @@ export function Transcript({
           chapter.title
         )}
       </h1>
-      <p className="mt-3 text-xs text-muted-foreground">Tippe einen Satz an, um dort weiterzuhören.</p>
+      <p className="mt-3 text-xs text-muted-foreground">Tap a sentence to keep listening from there.</p>
       <div className="reading mt-4 space-y-5">
         {chapter.paragraphs.map((paragraph, index) => {
           const sentences = cues.filter((cue) => cue.paragraph === index)
@@ -106,7 +106,7 @@ export function Transcript({
 function BookmarkMark() {
   return (
     <>
-      <span className="sr-only">Lesezeichen. </span>
+      <span className="sr-only">Bookmark. </span>
       <Bookmark className="mr-1.5 inline h-3.5 w-3.5 -translate-y-px fill-current text-primary align-middle" aria-hidden="true" />
     </>
   )

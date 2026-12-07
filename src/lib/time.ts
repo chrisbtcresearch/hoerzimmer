@@ -16,22 +16,22 @@ export function formatClock(seconds: number): string {
 
 export function formatLength(seconds: number): string {
   const minutes = Math.round(seconds / 60)
-  if (minutes < 1) return 'unter 1 Min.'
-  if (minutes < 60) return `${minutes} Min.`
+  if (minutes < 1) return 'under 1 min.'
+  if (minutes < 60) return `${minutes} min.`
   const hours = Math.floor(minutes / 60)
   const rest = minutes % 60
-  return rest ? `${hours} Std. ${rest} Min.` : `${hours} Std.`
+  return rest ? `${hours} hr ${rest} min.` : `${hours} hr`
 }
 
 export function formatSize(seconds: number): string {
   const megabytes = (seconds * 6000) / (1024 * 1024)
-  if (megabytes < 0.1) return 'unter 1 MB'
+  if (megabytes < 0.1) return 'under 1 MB'
   const digits = megabytes < 10 ? 1 : 0
-  return `etwa ${megabytes.toFixed(digits).replace('.', ',')} MB`
+  return `about ${megabytes.toFixed(digits)} MB`
 }
 
 export function formatSpeed(speed: number): string {
-  return `${speed.toLocaleString('de-DE')}×`
+  return `${speed.toLocaleString('en-US')}×`
 }
 
 export function positionSeconds(book: Book, progress: Progress | null): number {

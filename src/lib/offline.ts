@@ -117,10 +117,10 @@ export function useOfflineLibrary(books: Book[]) {
       const code = error instanceof Error ? error.message : ''
       setMessage(
         code === 'quota'
-          ? 'Der Speicher auf diesem Gerät reicht nicht. Entferne ein anderes Buch. iOS kann gespeicherte Audiodaten außerdem von sich aus löschen, wenn der Platz knapp wird.'
+          ? 'This device doesn’t have enough storage. Remove another book. iOS can also delete saved audio on its own when space runs low.'
           : code === 'unsupported'
-            ? 'Dieser Browser kann Bücher nicht für später speichern.'
-            : 'Das Buch konnte nicht vollständig geladen werden. Prüfe die Verbindung und versuche es erneut.',
+            ? 'This browser can’t save books for later.'
+            : 'The book didn’t finish downloading. Check your connection and try again.',
       )
     } finally {
       setBusyId(null)

@@ -22,10 +22,10 @@ export function InstallHint() {
 
   return (
     <aside className="rounded-3xl border border-border bg-card px-4 py-4 text-sm leading-relaxed">
-      <p className="font-medium">Zum Home-Bildschirm</p>
+      <p className="font-medium">Add to Home Screen</p>
       <p className="mt-1 text-muted-foreground">
-        Tippe in Safari auf das Teilen-Symbol und dann auf „Zum Home-Bildschirm“. Danach läuft die Wiedergabe auch
-        bei gesperrtem Bildschirm, und heruntergeladene Bücher bleiben in dieser App.
+        In Safari, tap the Share button, then “Add to Home Screen.” Playback then continues with the screen locked,
+        and downloaded books stay in this app.
       </p>
       <Button
         variant="secondary"
@@ -36,7 +36,7 @@ export function InstallHint() {
           setVisible(false)
         }}
       >
-        Verstanden
+        Got it
       </Button>
     </aside>
   )
