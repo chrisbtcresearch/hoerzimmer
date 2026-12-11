@@ -3,7 +3,7 @@
    in the cache named "book-audio-v3". Safari sends Range requests for MP3s; those are
    sliced from the stored file so lock-screen seeking still works offline.
    The build replaces the empty PRECACHE list with the real dist files. */
-const SHELL = 'hoerzimmer-shell-v7'
+const SHELL = 'hoerzimmer-shell-v8'
 const AUDIO = 'book-audio-v3'
 const BASE = '/hoerzimmer'
 const PRECACHE = []

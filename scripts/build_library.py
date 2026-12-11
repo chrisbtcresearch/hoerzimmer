@@ -67,6 +67,7 @@ ORDER = [
     "steiner-geheimwissenschaft",
     "steiner-ga94-kosmogonie-okkultismus-johannes",
     "steiner-fuenftes-evangelium",
+    "spengler-untergang-des-abendlandes",
     "1913-emmerson-v2",
     "holland-dominion",
 ]

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:43:02Z",
+  "generatedAt": "2026-12-11T09:13:10Z",
   "books": [
     {
       "id": "steiner-philosophie-der-freiheit",
@@ -12554,6 +12554,1438 @@
               "start": 94.82,
               "end": 103.78,
               "paragraph": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "spengler-untergang-des-abendlandes",
+      "title": "Der Untergang des Abendlandes",
+      "author": "Oswald Spengler",
+      "language": "de",
+      "voice": "de-DE-KillianNeural",
+      "duration": 1475.52,
+      "quellenpruefung": "Quellenprüfung.\n\nGrundlage dieser Zusammenfassung ist der deutsche Originaltext beider Bände von Oswald Spenglers Der Untergang des Abendlandes, gelesen in den Digitalisaten von Archive.org. Für Band 1, Gestalt und Wirklichkeit, habe ich die 1923 erschienene, als völlig umgestaltet bezeichnete Fassung verwendet, die 48. bis 52. Auflage bei C. H. Beck in München, und sie mit der Ausgabe von 1920 verglichen. Für Band 2, Welthistorische Perspektiven, habe ich die Erstausgabe von 1922 herangezogen. Die Gliederung beider Bände, Spenglers Begriffe und alle Beispiele habe ich am Text geprüft. Direkte Zitate habe ich nicht verwendet, alle Aussagen sind paraphrasiert. Wenige Angaben zur Entstehungsgeschichte beruhen auf den Vorworten und auf allgemeinem Wissen.\n\nVertrauen: hoch. Das Werk ist berühmt, und ich kenne seinen Aufbau, seine Leitbegriffe und seine wichtigsten Vergleiche aus der direkten Lektüre der Kapitel und Inhaltsverzeichnisse. Eine Einschränkung: Mit rund 1200 Seiten ist das Werk zu umfangreich, als dass eine Zusammenfassung von etwa 3400 Wörtern jeden Abschnitt abbilden könnte. Einzelne Exkurse, etwa zur Sprachgeschichte, zum Recht der Kulturen oder zu den vergleichenden Tafeln, treten deshalb zurück, ohne dass der Gedankengang dadurch verfälscht würde.",
+      "chapters": [
+        {
+          "index": 0,
+          "title": "Dies ist eine Zusammenfassung von Der Untergang des Abendlandes von Oswald Spengler.",
+          "paragraphs": [
+            "Das Buch behandelt Kulturen als Lebewesen mit Geburt, Jugend, Alter und Tod und will aus dem Vergleich ihrer Lebensläufe voraussagen, wie die abendländische Geschichte zu Ende gehen wird."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/00.mp3",
+          "duration": 16.54,
+          "cues": [
+            {
+              "text": "Dies ist eine Zusammenfassung von Der Untergang des Abendlandes von Oswald Spengler.",
+              "start": 0,
+              "end": 5.55,
+              "paragraph": -1
+            },
+            {
+              "text": "Das Buch behandelt Kulturen als Lebewesen mit Geburt, Jugend, Alter und Tod und will aus dem Vergleich ihrer Lebensläufe voraussagen, wie die abendländische Geschichte zu Ende gehen wird.",
+              "start": 5.55,
+              "end": 16.54,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "title": "Was bringt mir das?",
+          "paragraphs": [
+            "Spenglers Werk von 1918 und 1922 gehört zu den kühnsten Versuchen des 20. Jahrhunderts, Geschichte als Formenwelt zu begreifen. Spengler fragt, ob die Geschichte eine innere Logik besitzt, die von Zufällen und einzelnen Personen unabhängig ist. Seine Antwort sprengt das Schema von Altertum, Mittelalter und Neuzeit und setzt hohe Kulturen an seine Stelle, die jede für sich aufblühen, reifen und erstarren. Es richtet sich an Leser, die Mathematik, Kunst, Religion, Politik und Wirtschaft als Ausdruck ein und derselben Seele lesen wollen. Du erfährst, warum Spengler die griechische Zahl als Maß und die abendländische als Funktion versteht. Du lernst, weshalb er Griechentum als Kultur und Römertum als Zivilisation gegenüberstellt und im römischen Imperium das Vorbild unserer Zukunft sieht. Und du verstehst, wie er den Weg von der Demokratie über Geld und Presse zum Cäsarismus zeichnet, an dessen Ende das Blut über das Geld siegt. Dabei begegnen dir Begriffe wie Gleichzeitigkeit, Ursymbol, Pseudomorphose und Fellachentum."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/01.mp3",
+          "duration": 70.61,
+          "cues": [
+            {
+              "text": "Was bringt mir das?",
+              "start": 0,
+              "end": 2.16,
+              "paragraph": -1
+            },
+            {
+              "text": "Spenglers Werk von 1918 und 1922 gehört zu den kühnsten Versuchen des 20.",
+              "start": 2.16,
+              "end": 8.3,
+              "paragraph": 0
+            },
+            {
+              "text": "Jahrhunderts, Geschichte als Formenwelt zu begreifen.",
+              "start": 8.3,
+              "end": 12.64,
+              "paragraph": 0
+            },
+            {
+              "text": "Spengler fragt, ob die Geschichte eine innere Logik besitzt, die von Zufällen und einzelnen Personen unabhängig ist.",
+              "start": 12.64,
+              "end": 20.01,
+              "paragraph": 0
+            },
+            {
+              "text": "Seine Antwort sprengt das Schema von Altertum, Mittelalter und Neuzeit und setzt hohe Kulturen an seine Stelle, die jede für sich aufblühen, reifen und erstarren.",
+              "start": 20.01,
+              "end": 30.26,
+              "paragraph": 0
+            },
+            {
+              "text": "Es richtet sich an Leser, die Mathematik, Kunst, Religion, Politik und Wirtschaft als Ausdruck ein und derselben Seele lesen wollen.",
+              "start": 30.26,
+              "end": 39.09,
+              "paragraph": 0
+            },
+            {
+              "text": "Du erfährst, warum Spengler die griechische Zahl als Maß und die abendländische als Funktion versteht.",
+              "start": 39.09,
+              "end": 45.5,
+              "paragraph": 0
+            },
+            {
+              "text": "Du lernst, weshalb er Griechentum als Kultur und Römertum als Zivilisation gegenüberstellt und im römischen Imperium das Vorbild unserer Zukunft sieht.",
+              "start": 45.5,
+              "end": 55.06,
+              "paragraph": 0
+            },
+            {
+              "text": "Und du verstehst, wie er den Weg von der Demokratie über Geld und Presse zum Cäsarismus zeichnet, an dessen Ende das Blut über das Geld siegt.",
+              "start": 55.06,
+              "end": 64.03,
+              "paragraph": 0
+            },
+            {
+              "text": "Dabei begegnen dir Begriffe wie Gleichzeitigkeit, Ursymbol, Pseudomorphose und Fellachentum.",
+              "start": 64.03,
+              "end": 70.61,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Snap eins: Die Weltgeschichte hat keinen Mittelpunkt im Abendland, und deshalb lässt sich ihr Verlauf vorausbestimmen.",
+          "paragraphs": [
+            "Spengler will zum ersten Mal Geschichte vorausbestimmen, nämlich das Schicksal der westeuropäisch amerikanischen Kultur. Voraussetzung ist der Bruch mit dem überlieferten Geschichtsbild. Das Schema von Altertum, Mittelalter und Neuzeit nennt er das ptolemäische System der Geschichte, weil es Westeuropa in die Mitte stellt. Seine Herkunft führt er auf das magische Weltgefühl der persischen und jüdischen Religion und auf das Buch Daniel von den vier Weltaltern zurück. Dem stellt er eine kopernikanische Betrachtung entgegen, in der Antike und Abendland neben Indien, Babylon, China, Ägypten, der arabischen und der mexikanischen Kultur stehen. Goethes lebendige Natur ist für ihn die Welt als Geschichte. Tote Formen erkenne man durch das mathematische Gesetz, lebendige verstehe man durch die Analogie, und historische Vergleiche, bisher Sache der Laune, sollen Methode werden. So lässt sich die Zukunft in Umrissen erkennen. Was aber Kultur überhaupt ist, muss zuerst geklärt werden."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/02.mp3",
+          "duration": 69.5,
+          "cues": [
+            {
+              "text": "Snap eins: Die Weltgeschichte hat keinen Mittelpunkt im Abendland, und deshalb lässt sich ihr Verlauf vorausbestimmen.",
+              "start": 0,
+              "end": 7.47,
+              "paragraph": -1
+            },
+            {
+              "text": "Spengler will zum ersten Mal Geschichte vorausbestimmen, nämlich das Schicksal der westeuropäisch amerikanischen Kultur.",
+              "start": 7.47,
+              "end": 14.6,
+              "paragraph": 0
+            },
+            {
+              "text": "Voraussetzung ist der Bruch mit dem überlieferten Geschichtsbild.",
+              "start": 14.6,
+              "end": 18.59,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Schema von Altertum, Mittelalter und Neuzeit nennt er das ptolemäische System der Geschichte, weil es Westeuropa in die Mitte stellt.",
+              "start": 18.59,
+              "end": 27.23,
+              "paragraph": 0
+            },
+            {
+              "text": "Seine Herkunft führt er auf das magische Weltgefühl der persischen und jüdischen Religion und auf das Buch Daniel von den vier Weltaltern zurück.",
+              "start": 27.23,
+              "end": 35.8,
+              "paragraph": 0
+            },
+            {
+              "text": "Dem stellt er eine kopernikanische Betrachtung entgegen, in der Antike und Abendland neben Indien, Babylon, China, Ägypten, der arabischen und der mexikanischen Kultur stehen.",
+              "start": 35.8,
+              "end": 47.09,
+              "paragraph": 0
+            },
+            {
+              "text": "Goethes lebendige Natur ist für ihn die Welt als Geschichte.",
+              "start": 47.09,
+              "end": 51.11,
+              "paragraph": 0
+            },
+            {
+              "text": "Tote Formen erkenne man durch das mathematische Gesetz, lebendige verstehe man durch die Analogie, und historische Vergleiche, bisher Sache der Laune, sollen Methode werden.",
+              "start": 51.11,
+              "end": 61.6,
+              "paragraph": 0
+            },
+            {
+              "text": "So lässt sich die Zukunft in Umrissen erkennen.",
+              "start": 61.6,
+              "end": 64.96,
+              "paragraph": 0
+            },
+            {
+              "text": "Was aber Kultur überhaupt ist, muss zuerst geklärt werden.",
+              "start": 64.96,
+              "end": 69.5,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Snap zwei: Jede Kultur ist ein Organismus, und ihre Zivilisation ist ihr unausweichliches Alter.",
+          "paragraphs": [
+            "Eine Kultur ist für Spengler ein Lebewesen höherer Ordnung mit eigener Seele, Heimatlandschaft und sicherem Tod. Kultur und Zivilisation sind für ihn keine Werturteile, sondern Stufen eines Lebenslaufs: Die Kultur ist das Werden, die Zivilisation das Gewordene. Der Übergang vollzieht sich in der Antike im 4. und im Abendland im 19. Jahrhundert. Von da an fallen die großen Entscheidungen in wenigen Weltstädten, während die übrige Landschaft zur Provinz herabsinkt. Auf Athen und Alexandria folgt Rom, auf Paris und London folgen Berlin und New York. Der Römer ist für ihn der Nachfolger des Hellenen, seelenlos, unphilosophisch und auf reale Erfolge bedacht. Als Sinnbild nennt er Crassus, den allmächtigen Bauplatzspekulanten, während das Volk in Mietskasernen hauste. Das Ende jeder Zivilisation ist der Imperialismus, verkörpert in Cecil Rhodes, für den Ausdehnung alles war. Der Untergang ist also kein Unglück, sondern ein Problem der Form, das zuerst an der Mathematik sichtbar wird."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/03.mp3",
+          "duration": 71.64,
+          "cues": [
+            {
+              "text": "Snap zwei: Jede Kultur ist ein Organismus, und ihre Zivilisation ist ihr unausweichliches Alter.",
+              "start": 0,
+              "end": 6.95,
+              "paragraph": -1
+            },
+            {
+              "text": "Eine Kultur ist für Spengler ein Lebewesen höherer Ordnung mit eigener Seele, Heimatlandschaft und sicherem Tod.",
+              "start": 6.95,
+              "end": 13.98,
+              "paragraph": 0
+            },
+            {
+              "text": "Kultur und Zivilisation sind für ihn keine Werturteile, sondern Stufen eines Lebenslaufs: Die Kultur ist das Werden, die Zivilisation das Gewordene.",
+              "start": 13.98,
+              "end": 23.8,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Übergang vollzieht sich in der Antike im 4.",
+              "start": 23.8,
+              "end": 27.16,
+              "paragraph": 0
+            },
+            {
+              "text": "und im Abendland im 19.",
+              "start": 27.16,
+              "end": 28.77,
+              "paragraph": 0
+            },
+            {
+              "text": "Jahrhundert.",
+              "start": 28.77,
+              "end": 29.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Von da an fallen die großen Entscheidungen in wenigen Weltstädten, während die übrige Landschaft zur Provinz herabsinkt.",
+              "start": 29.58,
+              "end": 36.8,
+              "paragraph": 0
+            },
+            {
+              "text": "Auf Athen und Alexandria folgt Rom, auf Paris und London folgen Berlin und New York.",
+              "start": 36.8,
+              "end": 43.01,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Römer ist für ihn der Nachfolger des Hellenen, seelenlos, unphilosophisch und auf reale Erfolge bedacht.",
+              "start": 43.01,
+              "end": 49.89,
+              "paragraph": 0
+            },
+            {
+              "text": "Als Sinnbild nennt er Crassus, den allmächtigen Bauplatzspekulanten, während das Volk in Mietskasernen hauste.",
+              "start": 49.89,
+              "end": 57.02,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Ende jeder Zivilisation ist der Imperialismus, verkörpert in Cecil Rhodes, für den Ausdehnung alles war.",
+              "start": 57.02,
+              "end": 64.4,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Untergang ist also kein Unglück, sondern ein Problem der Form, das zuerst an der Mathematik sichtbar wird.",
+              "start": 64.4,
+              "end": 71.64,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Snap drei: Es gibt nicht die eine Mathematik, sondern jede Kultur besitzt ihre eigene Zahl.",
+          "paragraphs": [
+            "Das Kapitel Vom Sinn der Zahlen beginnt mit einer Herausforderung an die Mathematiker. Es gibt keine Mathematik, es gibt nur Mathematiken. Denn die Zahl ist für Spengler kein Ding an sich, sondern ein Zeichen der Grenzsetzung, das jede Kultur anders setzt. Die antike Zahl ist Größe und Maß, gebunden an das sinnlich Gegenwärtige. Deshalb kannten die Griechen weder irrationale noch negative Zahlen, und ihr Grenzproblem war die Quadratur des Kreises. Aristarch von Samos entwarf zwar ein heliozentrisches Weltsystem, schloss den Kosmos aber in eine begrenzte Himmelskugel ein und wurde vergessen, während derselbe Gedanke bei Kopernikus das Abendland erregte. Bei Diophant, um 250 nach Christus, erkennt er ein neues, magisches Zahlengefühl. Die abendländische Zahl schließlich ist Funktion, und ihre Geschichte ist seit Descartes eine fortschreitende Befreiung vom Größenbegriff. Ihr Grenzproblem ist der Grenzwert, der kein Zustand, sondern ein Verhalten ist. Jede Mathematik ist innerlich verwandt mit den gleichzeitigen Künsten, die euklidische Geometrie mit der Statuenplastik, die Analysis mit dem Kontrapunkt. Ist schon die Zahl kulturgebunden, dann erst recht die Geschichte."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/04.mp3",
+          "duration": 81.77,
+          "cues": [
+            {
+              "text": "Snap drei: Es gibt nicht die eine Mathematik, sondern jede Kultur besitzt ihre eigene Zahl.",
+              "start": 0,
+              "end": 6.38,
+              "paragraph": -1
+            },
+            {
+              "text": "Das Kapitel Vom Sinn der Zahlen beginnt mit einer Herausforderung an die Mathematiker.",
+              "start": 6.38,
+              "end": 11.49,
+              "paragraph": 0
+            },
+            {
+              "text": "Es gibt keine Mathematik, es gibt nur Mathematiken.",
+              "start": 11.49,
+              "end": 15.32,
+              "paragraph": 0
+            },
+            {
+              "text": "Denn die Zahl ist für Spengler kein Ding an sich, sondern ein Zeichen der Grenzsetzung, das jede Kultur anders setzt.",
+              "start": 15.32,
+              "end": 22.6,
+              "paragraph": 0
+            },
+            {
+              "text": "Die antike Zahl ist Größe und Maß, gebunden an das sinnlich Gegenwärtige.",
+              "start": 22.6,
+              "end": 27.85,
+              "paragraph": 0
+            },
+            {
+              "text": "Deshalb kannten die Griechen weder irrationale noch negative Zahlen, und ihr Grenzproblem war die Quadratur des Kreises.",
+              "start": 27.85,
+              "end": 35.21,
+              "paragraph": 0
+            },
+            {
+              "text": "Aristarch von Samos entwarf zwar ein heliozentrisches Weltsystem, schloss den Kosmos aber in eine begrenzte Himmelskugel ein und wurde vergessen, während derselbe Gedanke bei Kopernikus das Abendland erregte.",
+              "start": 35.21,
+              "end": 47.71,
+              "paragraph": 0
+            },
+            {
+              "text": "Bei Diophant, um 250 nach Christus, erkennt er ein neues, magisches Zahlengefühl.",
+              "start": 47.71,
+              "end": 54.33,
+              "paragraph": 0
+            },
+            {
+              "text": "Die abendländische Zahl schließlich ist Funktion, und ihre Geschichte ist seit Descartes eine fortschreitende Befreiung vom Größenbegriff.",
+              "start": 54.33,
+              "end": 62.41,
+              "paragraph": 0
+            },
+            {
+              "text": "Ihr Grenzproblem ist der Grenzwert, der kein Zustand, sondern ein Verhalten ist.",
+              "start": 62.41,
+              "end": 67.99,
+              "paragraph": 0
+            },
+            {
+              "text": "Jede Mathematik ist innerlich verwandt mit den gleichzeitigen Künsten, die euklidische Geometrie mit der Statuenplastik, die Analysis mit dem Kontrapunkt.",
+              "start": 67.99,
+              "end": 77.44,
+              "paragraph": 0
+            },
+            {
+              "text": "Ist schon die Zahl kulturgebunden, dann erst recht die Geschichte.",
+              "start": 77.44,
+              "end": 81.77,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Snap vier: Geschichte erschließt sich nicht durch Gesetze, sondern durch Physiognomik und durch den Vergleich gleichzeitiger Epochen.",
+          "paragraphs": [
+            "Das zweite Kapitel unterscheidet zwei Arten der Weltbetrachtung: Die Systematik ordnet das Gewordene nach Gesetzen, die Physiognomik erfasst das Werdende an seiner Gestalt, denn Geschichte und Natur verhalten sich wie Gestalt und Gesetz. Der Geschichtskenner wird geboren, zur Naturerkenntnis kann man erzogen werden. Aus der vergleichenden Anatomie übernimmt er den Begriff der Homologie, nach dem Lunge und Schwimmblase verwandte Organe sind. Gleichzeitig nennt er zwei Tatsachen, die in ihrer jeweiligen Kultur in derselben relativen Lage auftreten und deshalb entsprechende Bedeutung haben. So sind Pythagoras und Descartes, Polyklet und Bach für ihn Zeitgenossen. Gleichzeitig entstehen die Ionik und das Barock, gleichzeitig vollzieht sich die Wende zur Zivilisation, in der Antike mit Philipp und Alexander, im Abendland mit der Revolution und Napoleon, und gleichzeitig erscheinen die antike Münze und die doppelte Buchführung. Der Protestantismus findet sein Gegenbild in der dionysischen Bewegung, der englische Puritanismus im Islam. Wer diese Entsprechungen sieht, kann auch die noch nicht abgelaufenen Zeitalter des Abendlandes berechnen. Dahinter steht die Frage nach Schicksal und Kausalität."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/05.mp3",
+          "duration": 81.65,
+          "cues": [
+            {
+              "text": "Snap vier: Geschichte erschließt sich nicht durch Gesetze, sondern durch Physiognomik und durch den Vergleich gleichzeitiger Epochen.",
+              "start": 0,
+              "end": 7.92,
+              "paragraph": -1
+            },
+            {
+              "text": "Das zweite Kapitel unterscheidet zwei Arten der Weltbetrachtung: Die Systematik ordnet das Gewordene nach Gesetzen, die Physiognomik erfasst das Werdende an seiner Gestalt, denn Geschichte und Natur verhalten sich wie Gestalt und Gesetz.",
+              "start": 7.92,
+              "end": 21.61,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Geschichtskenner wird geboren, zur Naturerkenntnis kann man erzogen werden.",
+              "start": 21.61,
+              "end": 26.87,
+              "paragraph": 0
+            },
+            {
+              "text": "Aus der vergleichenden Anatomie übernimmt er den Begriff der Homologie, nach dem Lunge und Schwimmblase verwandte Organe sind.",
+              "start": 26.87,
+              "end": 34.38,
+              "paragraph": 0
+            },
+            {
+              "text": "Gleichzeitig nennt er zwei Tatsachen, die in ihrer jeweiligen Kultur in derselben relativen Lage auftreten und deshalb entsprechende Bedeutung haben.",
+              "start": 34.38,
+              "end": 43.48,
+              "paragraph": 0
+            },
+            {
+              "text": "So sind Pythagoras und Descartes, Polyklet und Bach für ihn Zeitgenossen.",
+              "start": 43.48,
+              "end": 48.88,
+              "paragraph": 0
+            },
+            {
+              "text": "Gleichzeitig entstehen die Ionik und das Barock, gleichzeitig vollzieht sich die Wende zur Zivilisation, in der Antike mit Philipp und Alexander, im Abendland mit der Revolution und Napoleon, und gleichzeitig erscheinen die antike Münze und die doppelte Buchführung.",
+              "start": 48.88,
+              "end": 64.44,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Protestantismus findet sein Gegenbild in der dionysischen Bewegung, der englische Puritanismus im Islam.",
+              "start": 64.44,
+              "end": 71.61,
+              "paragraph": 0
+            },
+            {
+              "text": "Wer diese Entsprechungen sieht, kann auch die noch nicht abgelaufenen Zeitalter des Abendlandes berechnen.",
+              "start": 71.61,
+              "end": 77.84,
+              "paragraph": 0
+            },
+            {
+              "text": "Dahinter steht die Frage nach Schicksal und Kausalität.",
+              "start": 77.84,
+              "end": 81.65,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "title": "Snap fünf: Das Schicksal gehört dem Leben, die Kausalität dem Verstand, und jede Kultur hat ihre eigenen Zeichen der Zeit.",
+          "paragraphs": [
+            "Spengler stellt die Schicksalsidee dem Kausalitätsprinzip gegenüber. Kausalität ist das Verstandesmäßige, Gesetzhafte, Schicksal eine innere Gewissheit, die sich nur als Künstler mitteilen lässt, durch ein Bildnis, eine Tragödie, durch Musik. Wer sie mit Fatalismus oder Prädestination verwechselt, verwechsle das Erlebnis mit dem Erkannten. Hier berührt Spengler die christliche Erfahrung, denn die Polarität von Erbsünde und Gnade sei die Grundlage jeder Beichte und der letzte Sinn von Rembrandts Selbstbildnissen. Die Zeit selbst ist für ihn kein wissenschaftlicher Gegenstand, sondern Richtung und Unumkehrbarkeit, und deshalb achtet er auf die Zeitsymbole. Über der abendländischen Landschaft hallen Tag und Nacht die Glockenschläge von Tausenden von Türmen, und schon die Sachsenkaiserzeit sah die Erfindung der Räderuhren. Die Barockzeit steigerte dieses Symbol zur Taschenuhr. Daneben stehen die Bestattungsformen: Der antike Mensch wählte die Totenverbrennung als Akt der Vernichtung, der Ägypter bewahrte den Leib als Mumie. Wie eine Seele die Welt gestaltet, zeigt sich am Raum."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/06.mp3",
+          "duration": 75.34,
+          "cues": [
+            {
+              "text": "Snap fünf: Das Schicksal gehört dem Leben, die Kausalität dem Verstand, und jede Kultur hat ihre eigenen Zeichen der Zeit.",
+              "start": 0,
+              "end": 8.29,
+              "paragraph": -1
+            },
+            {
+              "text": "Spengler stellt die Schicksalsidee dem Kausalitätsprinzip gegenüber.",
+              "start": 8.29,
+              "end": 12.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Kausalität ist das Verstandesmäßige, Gesetzhafte, Schicksal eine innere Gewissheit, die sich nur als Künstler mitteilen lässt, durch ein Bildnis, eine Tragödie, durch Musik.",
+              "start": 12.75,
+              "end": 23.93,
+              "paragraph": 0
+            },
+            {
+              "text": "Wer sie mit Fatalismus oder Prädestination verwechselt, verwechsle das Erlebnis mit dem Erkannten.",
+              "start": 23.93,
+              "end": 30.36,
+              "paragraph": 0
+            },
+            {
+              "text": "Hier berührt Spengler die christliche Erfahrung, denn die Polarität von Erbsünde und Gnade sei die Grundlage jeder Beichte und der letzte Sinn von Rembrandts Selbstbildnissen.",
+              "start": 30.36,
+              "end": 40.55,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Zeit selbst ist für ihn kein wissenschaftlicher Gegenstand, sondern Richtung und Unumkehrbarkeit, und deshalb achtet er auf die Zeitsymbole.",
+              "start": 40.55,
+              "end": 49.24,
+              "paragraph": 0
+            },
+            {
+              "text": "Über der abendländischen Landschaft hallen Tag und Nacht die Glockenschläge von Tausenden von Türmen, und schon die Sachsenkaiserzeit sah die Erfindung der Räderuhren.",
+              "start": 49.24,
+              "end": 58.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Barockzeit steigerte dieses Symbol zur Taschenuhr.",
+              "start": 58.58,
+              "end": 62.39,
+              "paragraph": 0
+            },
+            {
+              "text": "Daneben stehen die Bestattungsformen: Der antike Mensch wählte die Totenverbrennung als Akt der Vernichtung, der Ägypter bewahrte den Leib als Mumie.",
+              "start": 62.39,
+              "end": 71.3,
+              "paragraph": 0
+            },
+            {
+              "text": "Wie eine Seele die Welt gestaltet, zeigt sich am Raum.",
+              "start": 71.3,
+              "end": 75.34,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "title": "Snap sechs: Jede Kultur deutet die Tiefe des Raumes durch ein eigenes Ursymbol, und daraus entstehen ihre Götter, Bauten und Künste.",
+          "paragraphs": [
+            "Das dritte Kapitel handelt vom Makrokosmos, der Welt als Inbegriff von Symbolen für eine Seele. Entscheidend ist das Tiefenerlebnis, denn nur die Tiefe bildet Raum, und jede Kultur verwirklicht es in einem Ursymbol. Das Ursymbol der Antike ist der Einzelkörper, das der arabischen Kultur die Höhle, das des Abendlandes der unendliche Raum. Das ägyptische Ursymbol fasst er im Wort Weg zusammen, sichtbar am heiligen Weg der Pyramidentempel vom Nil bis zur Totenkammer. Die antike Seele nennt er apollinisch, die abendländische faustisch, die arabische magisch. Apollinisch ist die Bildsäule des nackten Menschen, faustisch die Kunst der Fuge, apollinisch sind die olympischen Kulte, faustisch die Dynamik Galileis und das Ideal der Madonna bis zum Schluss des zweiten Faust. Die magische Seele erwacht zur Zeit des Augustus zwischen Tigris und Nil, mit Algebra und Alchymie, Mosaiken und Arabesken, Kalifaten und Moscheen. Die Vielheit antiker Körper fordert viele Götter, der eine Weltraum den einen Gott, und die Gottheit der Reformation und Gegenreformation kann nur im Sturm einer Orgelfuge erscheinen. Wie sich das in der Kunst ausprägt, zeigt das folgende Kapitel."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/07.mp3",
+          "duration": 82.25,
+          "cues": [
+            {
+              "text": "Snap sechs: Jede Kultur deutet die Tiefe des Raumes durch ein eigenes Ursymbol, und daraus entstehen ihre Götter, Bauten und Künste.",
+              "start": 0,
+              "end": 8.94,
+              "paragraph": -1
+            },
+            {
+              "text": "Das dritte Kapitel handelt vom Makrokosmos, der Welt als Inbegriff von Symbolen für eine Seele.",
+              "start": 8.94,
+              "end": 15.35,
+              "paragraph": 0
+            },
+            {
+              "text": "Entscheidend ist das Tiefenerlebnis, denn nur die Tiefe bildet Raum, und jede Kultur verwirklicht es in einem Ursymbol.",
+              "start": 15.35,
+              "end": 22.73,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Ursymbol der Antike ist der Einzelkörper, das der arabischen Kultur die Höhle, das des Abendlandes der unendliche Raum.",
+              "start": 22.73,
+              "end": 30.81,
+              "paragraph": 0
+            },
+            {
+              "text": "Das ägyptische Ursymbol fasst er im Wort Weg zusammen, sichtbar am heiligen Weg der Pyramidentempel vom Nil bis zur Totenkammer.",
+              "start": 30.81,
+              "end": 39.01,
+              "paragraph": 0
+            },
+            {
+              "text": "Die antike Seele nennt er apollinisch, die abendländische faustisch, die arabische magisch.",
+              "start": 39.01,
+              "end": 45.0,
+              "paragraph": 0
+            },
+            {
+              "text": "Apollinisch ist die Bildsäule des nackten Menschen, faustisch die Kunst der Fuge, apollinisch sind die olympischen Kulte, faustisch die Dynamik Galileis und das Ideal der Madonna bis zum Schluss des zweiten Faust.",
+              "start": 45.0,
+              "end": 57.06,
+              "paragraph": 0
+            },
+            {
+              "text": "Die magische Seele erwacht zur Zeit des Augustus zwischen Tigris und Nil, mit Algebra und Alchymie, Mosaiken und Arabesken, Kalifaten und Moscheen.",
+              "start": 57.06,
+              "end": 66.89,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Vielheit antiker Körper fordert viele Götter, der eine Weltraum den einen Gott, und die Gottheit der Reformation und Gegenreformation kann nur im Sturm einer Orgelfuge erscheinen.",
+              "start": 66.89,
+              "end": 77.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Wie sich das in der Kunst ausprägt, zeigt das folgende Kapitel.",
+              "start": 77.75,
+              "end": 82.25,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "title": "Snap sieben: Die Antike fand ihre höchste Kunst in der Plastik des nackten Körpers, das Abendland in der Instrumentalmusik und im Porträt.",
+          "paragraphs": [
+            "Musik ist für Spengler ebenfalls eine bildende Kunst, denn die Künste scheidet das Weltgefühl, und jede Kultur wählt die Künste, die ihrer Seele entsprechen. Die antiken Künste streben zur Rundplastik, die abendländischen zur Instrumentalmusik zwischen 1500 und 1800. Die Renaissance versteht er als antigotische und damit antimusikalische Bewegung aus Florenz. In der Malerei sind Blau und Grün Raumfarben, der Horizont ist das stärkste Symbol der Ferne, und in keinem Gemälde Rembrandts gebe es ein Vorn. Auch der Mensch wird verschieden dargestellt: Der Grieche gestaltet die Grenzflächen des Körpers, der faustische Mensch findet seinen Ausdruck im Porträt. Das Porträt verbindet er mit dem Sakrament der Buße, denn in der Beichte erlebte der Einzelne sein Leben als Teil der Heilsgeschichte, wie sie Chartres erzählt. Um 1670 siegt die Instrumentalmusik über die Ölmalerei, wie um 460 vor Christus die Rundplastik über das Fresko, und im Tristan stirbt die letzte der faustischen Künste. Pergamon ist das Seitenstück von Bayreuth, denn Nietzsches Einwände gegen Wagner passen mit denselben Worten auf den Gigantenfries des pergamenischen Altars. Von der Kunst führt der Weg zum Seelenbild jeder Kultur."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/08.mp3",
+          "duration": 86.62,
+          "cues": [
+            {
+              "text": "Snap sieben: Die Antike fand ihre höchste Kunst in der Plastik des nackten Körpers, das Abendland in der Instrumentalmusik und im Porträt.",
+              "start": 0,
+              "end": 9.1,
+              "paragraph": -1
+            },
+            {
+              "text": "Musik ist für Spengler ebenfalls eine bildende Kunst, denn die Künste scheidet das Weltgefühl, und jede Kultur wählt die Künste, die ihrer Seele entsprechen.",
+              "start": 9.1,
+              "end": 18.54,
+              "paragraph": 0
+            },
+            {
+              "text": "Die antiken Künste streben zur Rundplastik, die abendländischen zur Instrumentalmusik zwischen 1500 und 1800.",
+              "start": 18.54,
+              "end": 27.35,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Renaissance versteht er als antigotische und damit antimusikalische Bewegung aus Florenz.",
+              "start": 27.35,
+              "end": 33.49,
+              "paragraph": 0
+            },
+            {
+              "text": "In der Malerei sind Blau und Grün Raumfarben, der Horizont ist das stärkste Symbol der Ferne, und in keinem Gemälde Rembrandts gebe es ein Vorn.",
+              "start": 33.49,
+              "end": 42.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Auch der Mensch wird verschieden dargestellt: Der Grieche gestaltet die Grenzflächen des Körpers, der faustische Mensch findet seinen Ausdruck im Porträt.",
+              "start": 42.58,
+              "end": 51.52,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Porträt verbindet er mit dem Sakrament der Buße, denn in der Beichte erlebte der Einzelne sein Leben als Teil der Heilsgeschichte, wie sie Chartres erzählt.",
+              "start": 51.52,
+              "end": 61.16,
+              "paragraph": 0
+            },
+            {
+              "text": "Um 1670 siegt die Instrumentalmusik über die Ölmalerei, wie um 460 vor Christus die Rundplastik über das Fresko, und im Tristan stirbt die letzte der faustischen Künste.",
+              "start": 61.16,
+              "end": 73.56,
+              "paragraph": 0
+            },
+            {
+              "text": "Pergamon ist das Seitenstück von Bayreuth, denn Nietzsches Einwände gegen Wagner passen mit denselben Worten auf den Gigantenfries des pergamenischen Altars.",
+              "start": 73.56,
+              "end": 82.66,
+              "paragraph": 0
+            },
+            {
+              "text": "Von der Kunst führt der Weg zum Seelenbild jeder Kultur.",
+              "start": 82.66,
+              "end": 86.62,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "title": "Snap acht: Jede Kultur entwirft ihr eigenes Bild der Seele, und am Ende jeder Kultur stehen Buddhismus, Stoizismus und Sozialismus.",
+          "paragraphs": [
+            "Eine Wissenschaft von der Seele hält Spengler für unmöglich, denn jedes Seelenbild folgt dem Weltbild. Die antike Psychologie kennt Seelenteile, die sich wie Körper zueinander verhalten, die abendländische einen Seelenraum, in dem der Wille herrscht. Der Wille vertritt das historische Gefühl, daher ist die antike Tragödie eine der Haltung, die faustische eine des Charakters. Dann folgt die Moral. Das abendländische Du sollst beansprucht allgemeine Geltung, und darin seien Luther und Nietzsche, Sozialisten und Jesuiten einander gleich, während Buddha ein freies Vorbild gab. Beim Übergang zur Zivilisation treten verwandte Weltstimmungen auf. Rousseau ist für ihn der Ahnherr des ethischen Sozialismus, neben Sokrates und Buddha. Alle drei predigen ein Evangelium der Menschlichkeit, aber das des Stadtmenschen, der die Kultur satt hat. In Wagner, Nietzsche und Ibsen sieht er die Heraufkunft des Nihilismus. Kultur und Zivilisation sind der lebendige Leib eines Seelentums und seine Mumie. Der Bauer bleibt der einzige organische Mensch, doch die Weltstadt verachtet ihn. Ob auch die Wissenschaft einer Kultur angehört, prüft das letzte Kapitel."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/09.mp3",
+          "duration": 81.7,
+          "cues": [
+            {
+              "text": "Snap acht: Jede Kultur entwirft ihr eigenes Bild der Seele, und am Ende jeder Kultur stehen Buddhismus, Stoizismus und Sozialismus.",
+              "start": 0,
+              "end": 8.99,
+              "paragraph": -1
+            },
+            {
+              "text": "Eine Wissenschaft von der Seele hält Spengler für unmöglich, denn jedes Seelenbild folgt dem Weltbild.",
+              "start": 8.99,
+              "end": 15.25,
+              "paragraph": 0
+            },
+            {
+              "text": "Die antike Psychologie kennt Seelenteile, die sich wie Körper zueinander verhalten, die abendländische einen Seelenraum, in dem der Wille herrscht.",
+              "start": 15.25,
+              "end": 23.93,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Wille vertritt das historische Gefühl, daher ist die antike Tragödie eine der Haltung, die faustische eine des Charakters.",
+              "start": 23.93,
+              "end": 31.79,
+              "paragraph": 0
+            },
+            {
+              "text": "Dann folgt die Moral.",
+              "start": 31.79,
+              "end": 33.86,
+              "paragraph": 0
+            },
+            {
+              "text": "Das abendländische Du sollst beansprucht allgemeine Geltung, und darin seien Luther und Nietzsche, Sozialisten und Jesuiten einander gleich, während Buddha ein freies Vorbild gab.",
+              "start": 33.86,
+              "end": 44.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Beim Übergang zur Zivilisation treten verwandte Weltstimmungen auf.",
+              "start": 44.75,
+              "end": 49.19,
+              "paragraph": 0
+            },
+            {
+              "text": "Rousseau ist für ihn der Ahnherr des ethischen Sozialismus, neben Sokrates und Buddha.",
+              "start": 49.19,
+              "end": 54.86,
+              "paragraph": 0
+            },
+            {
+              "text": "Alle drei predigen ein Evangelium der Menschlichkeit, aber das des Stadtmenschen, der die Kultur satt hat.",
+              "start": 54.86,
+              "end": 61.5,
+              "paragraph": 0
+            },
+            {
+              "text": "In Wagner, Nietzsche und Ibsen sieht er die Heraufkunft des Nihilismus.",
+              "start": 61.5,
+              "end": 66.16,
+              "paragraph": 0
+            },
+            {
+              "text": "Kultur und Zivilisation sind der lebendige Leib eines Seelentums und seine Mumie.",
+              "start": 66.16,
+              "end": 71.66,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Bauer bleibt der einzige organische Mensch, doch die Weltstadt verachtet ihn.",
+              "start": 71.66,
+              "end": 76.69,
+              "paragraph": 0
+            },
+            {
+              "text": "Ob auch die Wissenschaft einer Kultur angehört, prüft das letzte Kapitel.",
+              "start": 76.69,
+              "end": 81.7,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "title": "Snap neun: Auch die Naturwissenschaft ist Ausdruck einer Seele, und die moderne Physik kehrt in ihrem Ausgang zu mythischen Vorstellungen zurück.",
+          "paragraphs": [
+            "Das letzte Kapitel des ersten Bandes, Faustische und apollinische Naturerkenntnis, zeigt, dass jedes Wissen von der Natur von einer voraufgegangenen Religion abhängt. Die antike Physik ist Statik, die arabische Alchymie, die abendländische Dynamik, und der Kraftbegriff ist religiösen Ursprungs. Theorie ist für ihn eine Art Mythus, und der faustische Mythus entstand zwischen 900 und 1200. Doch die moderne Physik steht an der Grenze ihrer Möglichkeiten. Die Relativitätstheorie nennt Spengler eine Arbeitshypothese von zynischer Rücksichtslosigkeit, die den Begriff der absoluten Zeit zerstöre. In der Entropielehre dringt mit der Nichtumkehrbarkeit ein historisches Motiv in das Naturbild, und beim radioaktiven Zerfall einzelner Atome werde Geschichte statt Natur beschrieben. Die Entropielehre ist für ihn die letzte, irreligiöse Fassung des Mythus von der Götterdämmerung, und die abendländische Wissenschaft werde sich durch intellektuelle Verfeinerung selbst vernichten und im Skeptizismus enden. Der zweite Band von 1922 wendet sich nun der Wirklichkeit des geschichtlichen Lebens zu."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/10.mp3",
+          "duration": 77.45,
+          "cues": [
+            {
+              "text": "Snap neun: Auch die Naturwissenschaft ist Ausdruck einer Seele, und die moderne Physik kehrt in ihrem Ausgang zu mythischen Vorstellungen zurück.",
+              "start": 0,
+              "end": 8.59,
+              "paragraph": -1
+            },
+            {
+              "text": "Das letzte Kapitel des ersten Bandes, Faustische und apollinische Naturerkenntnis, zeigt, dass jedes Wissen von der Natur von einer voraufgegangenen Religion abhängt.",
+              "start": 8.59,
+              "end": 18.82,
+              "paragraph": 0
+            },
+            {
+              "text": "Die antike Physik ist Statik, die arabische Alchymie, die abendländische Dynamik, und der Kraftbegriff ist religiösen Ursprungs.",
+              "start": 18.82,
+              "end": 27.2,
+              "paragraph": 0
+            },
+            {
+              "text": "Theorie ist für ihn eine Art Mythus, und der faustische Mythus entstand zwischen 900 und 1200.",
+              "start": 27.2,
+              "end": 34.48,
+              "paragraph": 0
+            },
+            {
+              "text": "Doch die moderne Physik steht an der Grenze ihrer Möglichkeiten.",
+              "start": 34.48,
+              "end": 38.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Relativitätstheorie nennt Spengler eine Arbeitshypothese von zynischer Rücksichtslosigkeit, die den Begriff der absoluten Zeit zerstöre.",
+              "start": 38.58,
+              "end": 47.17,
+              "paragraph": 0
+            },
+            {
+              "text": "In der Entropielehre dringt mit der Nichtumkehrbarkeit ein historisches Motiv in das Naturbild, und beim radioaktiven Zerfall einzelner Atome werde Geschichte statt Natur beschrieben.",
+              "start": 47.17,
+              "end": 57.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Entropielehre ist für ihn die letzte, irreligiöse Fassung des Mythus von der Götterdämmerung, und die abendländische Wissenschaft werde sich durch intellektuelle Verfeinerung selbst vernichten und im Skeptizismus enden.",
+              "start": 57.75,
+              "end": 70.35,
+              "paragraph": 0
+            },
+            {
+              "text": "Der zweite Band von 1922 wendet sich nun der Wirklichkeit des geschichtlichen Lebens zu.",
+              "start": 70.35,
+              "end": 77.45,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "title": "Snap zehn: Weltgeschichte ist Stadtgeschichte, und die Weltstadt endet in Unfruchtbarkeit und Fellachentum.",
+          "paragraphs": [
+            "Der zweite Band beginnt beim Ursprung des Lebens, beim pflanzenhaften, kosmischen Dasein und dem tierhaften Mikrokosmos, und trennt Dasein und Wachsein. Das Dasein hat Takt und Richtung, das Wachsein ist Spannung, im Dasein waltet ein Schicksal, das Wachsein unterscheidet Ursachen und Wirkungen. Dem bodenverbundenen Bauerntum gilt Spenglers Aufmerksamkeit, doch höhere Geschichte entsteht erst mit der Stadt. Politische und wirtschaftliche Geschichte sei nur von der Stadt her zu begreifen, denn Weltgeschichte ist Stadtgeschichte. Theben ist Ägypten, Bagdad ist der Islam, Paris ist Frankreich. Am Ende steht die Weltstadt, und es gibt nur noch Weltstädter und Provinzler. So waren das habsburgische Madrid und das päpstliche Rom im 17. Jahrhundert führend, bis London und Paris sie zur Provinz herabdrückten. Ihre Häuser hat nicht das Blut, sondern der Zweck geschaffen, ihre Bewohner werden zu intellektuellen Nomaden, und künstlich angelegte Städte wie Alexandria oder Washington streben zum Schachbrett, dem Symbol der Seelenlosigkeit. Schließlich schwindet die Bevölkerung trotz aller Ehegesetze des Augustus, und übrig bleibt der Fellache, ein Mensch ohne Geschichte. Wie Kulturen einander überlagern, zeigt die arabische Welt."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/11.mp3",
+          "duration": 83.47,
+          "cues": [
+            {
+              "text": "Snap zehn: Weltgeschichte ist Stadtgeschichte, und die Weltstadt endet in Unfruchtbarkeit und Fellachentum.",
+              "start": 0,
+              "end": 7.13,
+              "paragraph": -1
+            },
+            {
+              "text": "Der zweite Band beginnt beim Ursprung des Lebens, beim pflanzenhaften, kosmischen Dasein und dem tierhaften Mikrokosmos, und trennt Dasein und Wachsein.",
+              "start": 7.13,
+              "end": 16.76,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Dasein hat Takt und Richtung, das Wachsein ist Spannung, im Dasein waltet ein Schicksal, das Wachsein unterscheidet Ursachen und Wirkungen.",
+              "start": 16.76,
+              "end": 25.68,
+              "paragraph": 0
+            },
+            {
+              "text": "Dem bodenverbundenen Bauerntum gilt Spenglers Aufmerksamkeit, doch höhere Geschichte entsteht erst mit der Stadt.",
+              "start": 25.68,
+              "end": 32.54,
+              "paragraph": 0
+            },
+            {
+              "text": "Politische und wirtschaftliche Geschichte sei nur von der Stadt her zu begreifen, denn Weltgeschichte ist Stadtgeschichte.",
+              "start": 32.54,
+              "end": 39.64,
+              "paragraph": 0
+            },
+            {
+              "text": "Theben ist Ägypten, Bagdad ist der Islam, Paris ist Frankreich.",
+              "start": 39.64,
+              "end": 44.47,
+              "paragraph": 0
+            },
+            {
+              "text": "Am Ende steht die Weltstadt, und es gibt nur noch Weltstädter und Provinzler.",
+              "start": 44.47,
+              "end": 49.4,
+              "paragraph": 0
+            },
+            {
+              "text": "So waren das habsburgische Madrid und das päpstliche Rom im 17.",
+              "start": 49.4,
+              "end": 53.44,
+              "paragraph": 0
+            },
+            {
+              "text": "Jahrhundert führend, bis London und Paris sie zur Provinz herabdrückten.",
+              "start": 53.44,
+              "end": 58.0,
+              "paragraph": 0
+            },
+            {
+              "text": "Ihre Häuser hat nicht das Blut, sondern der Zweck geschaffen, ihre Bewohner werden zu intellektuellen Nomaden, und künstlich angelegte Städte wie Alexandria oder Washington streben zum Schachbrett, dem Symbol der Seelenlosigkeit.",
+              "start": 58.0,
+              "end": 71.39,
+              "paragraph": 0
+            },
+            {
+              "text": "Schließlich schwindet die Bevölkerung trotz aller Ehegesetze des Augustus, und übrig bleibt der Fellache, ein Mensch ohne Geschichte.",
+              "start": 71.39,
+              "end": 79.28,
+              "paragraph": 0
+            },
+            {
+              "text": "Wie Kulturen einander überlagern, zeigt die arabische Welt.",
+              "start": 79.28,
+              "end": 83.47,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "title": "Snap elf: Die arabische Kultur wurde von fremden Formen überdeckt, und eine zweite Pseudomorphose erlebt Russland seit Peter dem Großen.",
+          "paragraphs": [
+            "Der Mineralogie entlehnt Spengler den Begriff der Pseudomorphose, also eines Kristalls, dessen innere Struktur dem äußeren Bau widerspricht. Historisch meint er Fälle, in denen eine fremde alte Kultur so mächtig über einem Land liegt, dass eine junge dort nicht zu Atem kommt. Die arabische Kultur erwachte seit 300 vor Christus in der aramäischen Welt, doch die Makedonier legten eine Schicht antiker Zivilisation darüber. Die Pseudomorphose beginnt mit der Schlacht bei Aktium, in der Antonius hätte siegen müssen, denn dort stand die ungeborene arabische Kultur gegen die greisenhafte antike Zivilisation, der magische Geist gegen den apollinischen. Die magische Seele erlebt die Welt als Höhle, in der Licht und Finsternis ringen. Eine zweite Pseudomorphose sieht er im petrinischen Russland, denn Peter der Große zwang die primitive russische Seele in die fremden Formen des Barock und der Aufklärung. Petersburg nennt er mit Dostojewski die abstrakteste und künstlichste Stadt. Im selben Kapitel beschreibt er die zweite Religiosität, die in späten Zivilisationen den Frühglauben wieder hervortreten lässt und das Gegenstück zum Cäsarismus bildet. Dann folgt der Staat."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/12.mp3",
+          "duration": 80.83,
+          "cues": [
+            {
+              "text": "Snap elf: Die arabische Kultur wurde von fremden Formen überdeckt, und eine zweite Pseudomorphose erlebt Russland seit Peter dem Großen.",
+              "start": 0,
+              "end": 8.97,
+              "paragraph": -1
+            },
+            {
+              "text": "Der Mineralogie entlehnt Spengler den Begriff der Pseudomorphose, also eines Kristalls, dessen innere Struktur dem äußeren Bau widerspricht.",
+              "start": 8.97,
+              "end": 17.68,
+              "paragraph": 0
+            },
+            {
+              "text": "Historisch meint er Fälle, in denen eine fremde alte Kultur so mächtig über einem Land liegt, dass eine junge dort nicht zu Atem kommt.",
+              "start": 17.68,
+              "end": 25.85,
+              "paragraph": 0
+            },
+            {
+              "text": "Die arabische Kultur erwachte seit 300 vor Christus in der aramäischen Welt, doch die Makedonier legten eine Schicht antiker Zivilisation darüber.",
+              "start": 25.85,
+              "end": 35.19,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Pseudomorphose beginnt mit der Schlacht bei Aktium, in der Antonius hätte siegen müssen, denn dort stand die ungeborene arabische Kultur gegen die greisenhafte antike Zivilisation, der magische Geist gegen den apollinischen.",
+              "start": 35.19,
+              "end": 48.51,
+              "paragraph": 0
+            },
+            {
+              "text": "Die magische Seele erlebt die Welt als Höhle, in der Licht und Finsternis ringen.",
+              "start": 48.51,
+              "end": 53.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Eine zweite Pseudomorphose sieht er im petrinischen Russland, denn Peter der Große zwang die primitive russische Seele in die fremden Formen des Barock und der Aufklärung.",
+              "start": 53.58,
+              "end": 63.55,
+              "paragraph": 0
+            },
+            {
+              "text": "Petersburg nennt er mit Dostojewski die abstrakteste und künstlichste Stadt.",
+              "start": 63.55,
+              "end": 68.66,
+              "paragraph": 0
+            },
+            {
+              "text": "Im selben Kapitel beschreibt er die zweite Religiosität, die in späten Zivilisationen den Frühglauben wieder hervortreten lässt und das Gegenstück zum Cäsarismus bildet.",
+              "start": 68.66,
+              "end": 78.78,
+              "paragraph": 0
+            },
+            {
+              "text": "Dann folgt der Staat.",
+              "start": 78.78,
+              "end": 80.83,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "title": "Snap zwölf: Adel und Priestertum tragen die frühe Kultur, und die Demokratie geht durch das Geld und die Presse in den Cäsarismus über.",
+          "paragraphs": [
+            "Alle wirkliche Geschichte beginnt mit den Urständen, Adel und Priestertum, die sich über das Bauerntum erheben. Ein mittelalterlicher Spruch kennt drei Leben, Bauern, Ritter und Pfaffen, und der Adel ist für Spengler die Zeit, das Priestertum der Raum. Mit der Stadt entsteht das Bürgertum als dritter Stand, die Zivilisation ersetzt das Volk durch die Masse. Vom Lehnsstaat führt der Weg über den absoluten Staat zur bürgerlichen Revolution und zur Emanzipation des Geldes. Die Demokratie ist für Spengler die Herrschaft des Geistes und des Geldes, und ihr Werkzeug ist die Presse, eine Armee mit Journalisten als Offizieren und Lesern als Soldaten. Einst durfte man nicht wagen, frei zu denken, jetzt darf man es, aber man kann es nicht mehr, und statt der Scheiterhaufen herrscht das große Schweigen. Parlamente werden ein leeres Schauspiel, Wahlen sinken zur Komödie herab. Durch das Geld vernichtet die Demokratie sich selbst, nachdem das Geld den Geist vernichtet hat. Dann erwachen die Mächte des Blutes wieder, und der Cäsarismus wächst auf dem Boden der Demokratie, mit Wurzeln in Blut und Tradition. Wie das Geld mächtig wurde, zeigt das letzte Kapitel."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/13.mp3",
+          "duration": 79.82,
+          "cues": [
+            {
+              "text": "Snap zwölf: Adel und Priestertum tragen die frühe Kultur, und die Demokratie geht durch das Geld und die Presse in den Cäsarismus über.",
+              "start": 0,
+              "end": 8.74,
+              "paragraph": -1
+            },
+            {
+              "text": "Alle wirkliche Geschichte beginnt mit den Urständen, Adel und Priestertum, die sich über das Bauerntum erheben.",
+              "start": 8.74,
+              "end": 15.46,
+              "paragraph": 0
+            },
+            {
+              "text": "Ein mittelalterlicher Spruch kennt drei Leben, Bauern, Ritter und Pfaffen, und der Adel ist für Spengler die Zeit, das Priestertum der Raum.",
+              "start": 15.46,
+              "end": 24.06,
+              "paragraph": 0
+            },
+            {
+              "text": "Mit der Stadt entsteht das Bürgertum als dritter Stand, die Zivilisation ersetzt das Volk durch die Masse.",
+              "start": 24.06,
+              "end": 30.59,
+              "paragraph": 0
+            },
+            {
+              "text": "Vom Lehnsstaat führt der Weg über den absoluten Staat zur bürgerlichen Revolution und zur Emanzipation des Geldes.",
+              "start": 30.59,
+              "end": 37.64,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Demokratie ist für Spengler die Herrschaft des Geistes und des Geldes, und ihr Werkzeug ist die Presse, eine Armee mit Journalisten als Offizieren und Lesern als Soldaten.",
+              "start": 37.64,
+              "end": 48.15,
+              "paragraph": 0
+            },
+            {
+              "text": "Einst durfte man nicht wagen, frei zu denken, jetzt darf man es, aber man kann es nicht mehr, und statt der Scheiterhaufen herrscht das große Schweigen.",
+              "start": 48.15,
+              "end": 56.92,
+              "paragraph": 0
+            },
+            {
+              "text": "Parlamente werden ein leeres Schauspiel, Wahlen sinken zur Komödie herab.",
+              "start": 56.92,
+              "end": 61.9,
+              "paragraph": 0
+            },
+            {
+              "text": "Durch das Geld vernichtet die Demokratie sich selbst, nachdem das Geld den Geist vernichtet hat.",
+              "start": 61.9,
+              "end": 67.72,
+              "paragraph": 0
+            },
+            {
+              "text": "Dann erwachen die Mächte des Blutes wieder, und der Cäsarismus wächst auf dem Boden der Demokratie, mit Wurzeln in Blut und Tradition.",
+              "start": 67.72,
+              "end": 75.9,
+              "paragraph": 0
+            },
+            {
+              "text": "Wie das Geld mächtig wurde, zeigt das letzte Kapitel.",
+              "start": 75.9,
+              "end": 79.82,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "title": "Snap dreizehn: Geld ist kein Ding, sondern eine Form des Denkens, und das faustische Geld ist nicht die Münze, sondern der Buchwert.",
+          "paragraphs": [
+            "Das fünfte Kapitel beginnt beim Gegensatz von Landbau und Handel. Auf dem stadtlosen Land herrscht das Denken in Gütern. Für den Bauern ist seine Kuh zuerst dieses eine Wesen, dann erst Tauschgut. In der Stadt wird das Gut zur Ware und das Denken in Gütern zum Denken in Geld, das wie die Zahl eine Kategorie des Denkens ist. Mark und Dollar seien so wenig Geld wie Meter und Gramm Kräfte. Das antike Geld ist die Münze, ein Stoff in bestimmter Form, das faustische dagegen Funktion und Kraft, deren Wert in ihrer Wirkung liegt, also der Buchwert. Es geht auf die Normannen zurück, deren Rechnungswesen die Wörter Scheck, Konto und Kontrolle hinterließ, und auf Friedrich den Zweiten in Sizilien. Entscheidend wurde 1494 die doppelte Buchführung durch Fra Luca Pacioli, für Spengler eine reine Analysis des Wertraums um die Firma als Anfangspunkt. Weil Geld eine Form des Denkens ist, erlischt es auch wieder, wie die Zeit Diokletians zeigt. Seine mächtigste Schöpfung aber ist die Maschine."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/14.mp3",
+          "duration": 72.72,
+          "cues": [
+            {
+              "text": "Snap dreizehn: Geld ist kein Ding, sondern eine Form des Denkens, und das faustische Geld ist nicht die Münze, sondern der Buchwert.",
+              "start": 0,
+              "end": 8.43,
+              "paragraph": -1
+            },
+            {
+              "text": "Das fünfte Kapitel beginnt beim Gegensatz von Landbau und Handel.",
+              "start": 8.43,
+              "end": 12.82,
+              "paragraph": 0
+            },
+            {
+              "text": "Auf dem stadtlosen Land herrscht das Denken in Gütern.",
+              "start": 12.82,
+              "end": 16.43,
+              "paragraph": 0
+            },
+            {
+              "text": "Für den Bauern ist seine Kuh zuerst dieses eine Wesen, dann erst Tauschgut.",
+              "start": 16.43,
+              "end": 21.41,
+              "paragraph": 0
+            },
+            {
+              "text": "In der Stadt wird das Gut zur Ware und das Denken in Gütern zum Denken in Geld, das wie die Zahl eine Kategorie des Denkens ist.",
+              "start": 21.41,
+              "end": 29.12,
+              "paragraph": 0
+            },
+            {
+              "text": "Mark und Dollar seien so wenig Geld wie Meter und Gramm Kräfte.",
+              "start": 29.12,
+              "end": 33.36,
+              "paragraph": 0
+            },
+            {
+              "text": "Das antike Geld ist die Münze, ein Stoff in bestimmter Form, das faustische dagegen Funktion und Kraft, deren Wert in ihrer Wirkung liegt, also der Buchwert.",
+              "start": 33.36,
+              "end": 43.4,
+              "paragraph": 0
+            },
+            {
+              "text": "Es geht auf die Normannen zurück, deren Rechnungswesen die Wörter Scheck, Konto und Kontrolle hinterließ, und auf Friedrich den Zweiten in Sizilien.",
+              "start": 43.4,
+              "end": 52.27,
+              "paragraph": 0
+            },
+            {
+              "text": "Entscheidend wurde 1494 die doppelte Buchführung durch Fra Luca Pacioli, für Spengler eine reine Analysis des Wertraums um die Firma als Anfangspunkt.",
+              "start": 52.27,
+              "end": 62.99,
+              "paragraph": 0
+            },
+            {
+              "text": "Weil Geld eine Form des Denkens ist, erlischt es auch wieder, wie die Zeit Diokletians zeigt.",
+              "start": 62.99,
+              "end": 69.34,
+              "paragraph": 0
+            },
+            {
+              "text": "Seine mächtigste Schöpfung aber ist die Maschine.",
+              "start": 69.34,
+              "end": 72.72,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "title": "Snap vierzehn: Die faustische Technik will die Natur beherrschen, und am Ende siegt das Blut über das Geld.",
+          "paragraphs": [
+            "Technik ist so alt wie das bewegliche Leben, doch die faustische Technik dringt seit der frühen Gotik auf die Natur ein, um sie zu beherrschen. Der Grieche schaut, der arabische Alchimist sucht den Stein der Weisen, der Abendländer will die Welt nach seinem Willen lenken. In den Klosterzellen frühgotischer Mönche, die Gott sein Geheimnis abrangen, sieht Spengler den religiösen Ursprung der Technik und der Gestalt Fausts, doch der echte Glaube empfand die Maschine als teuflisch. Schließlich ist der faustische Mensch zum Sklaven seiner Schöpfung geworden, und die Maschine hat sich Unternehmer, Ingenieur und Fabrikarbeiter selbst herangezüchtet, wobei der Ingenieur ihr wissender Priester ist. Dann dringt die Hochfinanz auf die Industrie ein, und am Ende steht der Kampf zwischen Geld und Blut. Die Heraufkunft des Cäsarismus bricht die Diktatur des Geldes und ihre politische Waffe, die Demokratie. Das Schwert siegt über das Geld, das nur vom Blut überwältigt und aufgehoben wird. Die Weltgeschichte ist das Weltgericht, und sie hat immer die Wahrheit und Gerechtigkeit der Macht geopfert. Das Buch schließt mit dem Satz des Seneca, dass das Schicksal den Wollenden führt und den Widerstrebenden zieht."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/15.mp3",
+          "duration": 78.12,
+          "cues": [
+            {
+              "text": "Snap vierzehn: Die faustische Technik will die Natur beherrschen, und am Ende siegt das Blut über das Geld.",
+              "start": 0,
+              "end": 6.79,
+              "paragraph": -1
+            },
+            {
+              "text": "Technik ist so alt wie das bewegliche Leben, doch die faustische Technik dringt seit der frühen Gotik auf die Natur ein, um sie zu beherrschen.",
+              "start": 6.79,
+              "end": 15.06,
+              "paragraph": 0
+            },
+            {
+              "text": "Der Grieche schaut, der arabische Alchimist sucht den Stein der Weisen, der Abendländer will die Welt nach seinem Willen lenken.",
+              "start": 15.06,
+              "end": 22.52,
+              "paragraph": 0
+            },
+            {
+              "text": "In den Klosterzellen frühgotischer Mönche, die Gott sein Geheimnis abrangen, sieht Spengler den religiösen Ursprung der Technik und der Gestalt Fausts, doch der echte Glaube empfand die Maschine als teuflisch.",
+              "start": 22.52,
+              "end": 34.62,
+              "paragraph": 0
+            },
+            {
+              "text": "Schließlich ist der faustische Mensch zum Sklaven seiner Schöpfung geworden, und die Maschine hat sich Unternehmer, Ingenieur und Fabrikarbeiter selbst herangezüchtet, wobei der Ingenieur ihr wissender Priester ist.",
+              "start": 34.62,
+              "end": 46.48,
+              "paragraph": 0
+            },
+            {
+              "text": "Dann dringt die Hochfinanz auf die Industrie ein, und am Ende steht der Kampf zwischen Geld und Blut.",
+              "start": 46.48,
+              "end": 52.78,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Heraufkunft des Cäsarismus bricht die Diktatur des Geldes und ihre politische Waffe, die Demokratie.",
+              "start": 52.78,
+              "end": 59.58,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Schwert siegt über das Geld, das nur vom Blut überwältigt und aufgehoben wird.",
+              "start": 59.58,
+              "end": 64.96,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Weltgeschichte ist das Weltgericht, und sie hat immer die Wahrheit und Gerechtigkeit der Macht geopfert.",
+              "start": 64.96,
+              "end": 71.4,
+              "paragraph": 0
+            },
+            {
+              "text": "Das Buch schließt mit dem Satz des Seneca, dass das Schicksal den Wollenden führt und den Widerstrebenden zieht.",
+              "start": 71.4,
+              "end": 78.12,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "title": "Fazit.",
+          "paragraphs": [
+            "Die Weltgeschichte ist für Spengler keine einheitliche Entwicklung der Menschheit, sondern eine Gruppe hoher Kulturen, die wie Organismen geboren werden, reifen, altern und sterben. Statt des Schemas von Altertum, Mittelalter und Neuzeit steht eine kopernikanische Betrachtung ohne Vorrang des Abendlandes. Weil alle denselben Lebenslauf durchlaufen, lassen sich ihre Epochen als gleichzeitig vergleichen und die Zukunft des Abendlandes vorausbestimmen. Der erste Band zeigt, dass Mathematik, Kunst, Moral und Naturwissenschaft jeder Kultur aus ihrem Ursymbol hervorgehen. So stehen die apollinische, die magische und die faustische Seele nebeneinander. Entscheidend ist der Unterschied zwischen Kultur und Zivilisation. Die Zivilisation ist das Greisenalter von Weltstadt, Geld, Masse und Imperialismus, gefolgt vom geschichtslosen Zustand des Fellachen. Der zweite Band verfolgt sie in Städten und Völkern, in der arabischen Kultur, im Staat und in der Wirtschaft. Die Demokratie erscheint dort als Herrschaft des Geldes und der Presse, die sich selbst vernichtet und dem Cäsarismus Platz macht, und am Ende siegt das Blut über das Geld. Dem Einzelnen bleibt nicht die Freiheit, Beliebiges zu erreichen, sondern nur die, das Notwendige zu tun oder nichts."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/16.mp3",
+          "duration": 79.85,
+          "cues": [
+            {
+              "text": "Fazit.",
+              "start": 0,
+              "end": 1.57,
+              "paragraph": -1
+            },
+            {
+              "text": "Die Weltgeschichte ist für Spengler keine einheitliche Entwicklung der Menschheit, sondern eine Gruppe hoher Kulturen, die wie Organismen geboren werden, reifen, altern und sterben.",
+              "start": 1.57,
+              "end": 12.21,
+              "paragraph": 0
+            },
+            {
+              "text": "Statt des Schemas von Altertum, Mittelalter und Neuzeit steht eine kopernikanische Betrachtung ohne Vorrang des Abendlandes.",
+              "start": 12.21,
+              "end": 19.84,
+              "paragraph": 0
+            },
+            {
+              "text": "Weil alle denselben Lebenslauf durchlaufen, lassen sich ihre Epochen als gleichzeitig vergleichen und die Zukunft des Abendlandes vorausbestimmen.",
+              "start": 19.84,
+              "end": 28.45,
+              "paragraph": 0
+            },
+            {
+              "text": "Der erste Band zeigt, dass Mathematik, Kunst, Moral und Naturwissenschaft jeder Kultur aus ihrem Ursymbol hervorgehen.",
+              "start": 28.45,
+              "end": 36.42,
+              "paragraph": 0
+            },
+            {
+              "text": "So stehen die apollinische, die magische und die faustische Seele nebeneinander.",
+              "start": 36.42,
+              "end": 41.56,
+              "paragraph": 0
+            },
+            {
+              "text": "Entscheidend ist der Unterschied zwischen Kultur und Zivilisation.",
+              "start": 41.56,
+              "end": 45.78,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Zivilisation ist das Greisenalter von Weltstadt, Geld, Masse und Imperialismus, gefolgt vom geschichtslosen Zustand des Fellachen.",
+              "start": 45.78,
+              "end": 55.07,
+              "paragraph": 0
+            },
+            {
+              "text": "Der zweite Band verfolgt sie in Städten und Völkern, in der arabischen Kultur, im Staat und in der Wirtschaft.",
+              "start": 55.07,
+              "end": 62.0,
+              "paragraph": 0
+            },
+            {
+              "text": "Die Demokratie erscheint dort als Herrschaft des Geldes und der Presse, die sich selbst vernichtet und dem Cäsarismus Platz macht, und am Ende siegt das Blut über das Geld.",
+              "start": 62.0,
+              "end": 72.31,
+              "paragraph": 0
+            },
+            {
+              "text": "Dem Einzelnen bleibt nicht die Freiheit, Beliebiges zu erreichen, sondern nur die, das Notwendige zu tun oder nichts.",
+              "start": 72.31,
+              "end": 79.85,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "title": "Die wichtigsten Erkenntnisse.",
+          "paragraphs": [
+            "Erstens: Betrachte geschichtliche Erscheinungen als Stufen eines Lebenslaufs, nicht als Fortschritt oder Verfall nach eigenen Maßstäben. Frage bei einer Epoche zuerst, an welcher Stelle im Lebenslauf ihrer Kultur sie steht, bevor du sie lobst oder tadelst.",
+            "Zweitens: Vergleiche Epochen nach ihrer inneren Lage, nicht nach äußerer Ähnlichkeit. Mit Spenglers Begriff der Gleichzeitigkeit kannst du Reformbewegungen oder Spätstile verschiedener Kulturen nebeneinanderlegen und prüfen, ob sie dieselbe Bedeutung haben.",
+            "Drittens: Unterscheide zwischen gewachsenen Formen und bloßen Zweckformen. Spenglers Gegensatz von Kulturstadt und Weltstadt zeigt, wo eine Ordnung noch aus Tradition lebt und wo sie nur noch nach Nutzen und Menge rechnet.",
+            "Viertens: Achte darauf, wer die öffentliche Meinung formt. Spenglers Bild der Presse als Armee erinnert dich daran, bei Nachrichten und Kampagnen zu fragen, welche Interessen sie auswählen und welche Themen sie verschweigen.",
+            "Schließlich: Nimm Spenglers Gedanken ernst, dass Geld eine Denkform ist und keine ewige Macht. Weil er das Ende der Geldherrschaft erwartet, frage bei jeder Geldordnung, worauf ihr Wert beruht und welche Kräfte sie tragen oder ablösen könnten."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/17.mp3",
+          "duration": 77.62,
+          "cues": [
+            {
+              "text": "Die wichtigsten Erkenntnisse.",
+              "start": 0,
+              "end": 2.45,
+              "paragraph": -1
+            },
+            {
+              "text": "Erstens: Betrachte geschichtliche Erscheinungen als Stufen eines Lebenslaufs, nicht als Fortschritt oder Verfall nach eigenen Maßstäben.",
+              "start": 2.45,
+              "end": 10.9,
+              "paragraph": 0
+            },
+            {
+              "text": "Frage bei einer Epoche zuerst, an welcher Stelle im Lebenslauf ihrer Kultur sie steht, bevor du sie lobst oder tadelst.",
+              "start": 10.9,
+              "end": 18.52,
+              "paragraph": 0
+            },
+            {
+              "text": "Zweitens: Vergleiche Epochen nach ihrer inneren Lage, nicht nach äußerer Ähnlichkeit.",
+              "start": 18.52,
+              "end": 24.15,
+              "paragraph": 1
+            },
+            {
+              "text": "Mit Spenglers Begriff der Gleichzeitigkeit kannst du Reformbewegungen oder Spätstile verschiedener Kulturen nebeneinanderlegen und prüfen, ob sie dieselbe Bedeutung haben.",
+              "start": 24.15,
+              "end": 34.27,
+              "paragraph": 1
+            },
+            {
+              "text": "Drittens: Unterscheide zwischen gewachsenen Formen und bloßen Zweckformen.",
+              "start": 34.27,
+              "end": 39.33,
+              "paragraph": 2
+            },
+            {
+              "text": "Spenglers Gegensatz von Kulturstadt und Weltstadt zeigt, wo eine Ordnung noch aus Tradition lebt und wo sie nur noch nach Nutzen und Menge rechnet.",
+              "start": 39.33,
+              "end": 48.12,
+              "paragraph": 2
+            },
+            {
+              "text": "Viertens: Achte darauf, wer die öffentliche Meinung formt.",
+              "start": 48.12,
+              "end": 52.29,
+              "paragraph": 3
+            },
+            {
+              "text": "Spenglers Bild der Presse als Armee erinnert dich daran, bei Nachrichten und Kampagnen zu fragen, welche Interessen sie auswählen und welche Themen sie verschweigen.",
+              "start": 52.29,
+              "end": 62.02,
+              "paragraph": 3
+            },
+            {
+              "text": "Schließlich: Nimm Spenglers Gedanken ernst, dass Geld eine Denkform ist und keine ewige Macht.",
+              "start": 62.02,
+              "end": 68.41,
+              "paragraph": 4
+            },
+            {
+              "text": "Weil er das Ende der Geldherrschaft erwartet, frage bei jeder Geldordnung, worauf ihr Wert beruht und welche Kräfte sie tragen oder ablösen könnten.",
+              "start": 68.41,
+              "end": 77.62,
+              "paragraph": 4
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "title": "Ein Blick aus der Tradition.",
+          "paragraphs": [
+            "Für einen Leser aus dem christlichen Europa des Reiches und der Habsburger ist Spengler ein unbequemer, aber lehrreicher Gesprächspartner. Er sieht scharf, was die Moderne verloren hat: das Bauerntum als letzten organischen Stand, Adel und Priestertum als Träger von Zucht und Bildung, die Weltstadt als wurzellose Masse, die Presse als Knechtschaft unter dem Schein der Freiheit. Das bestätigt eine konservative Sicht auf die Ordnung nach 1945. Seine Abneigung gegen schachbrettartige Zweckstädte berührt den Widerwillen gegen brutalistischen Zweckbau. Auch seine Kritik am abstrakten Geld, das Qualitäten in Quantitäten auflöst, spricht einen Bitcoiner an, der im Fiatgeld eine Herrschaft bloßer Buchwerte erkennt. Doch Spengler hält jedes Geld für eine Denkform, die am Ende erlischt, und erwartet seine Überwindung nicht von einer besseren Geldordnung, sondern vom Blut und vom Cäsarismus. Wer auf dezentrales Geld setzt, wird diese Alternative nicht annehmen.",
+            "Schwerer wiegt der Widerspruch im Grundsätzlichen. Spengler kennt Vorsehung und Gnade, behandelt sie aber als Zeitsymbole einer Kultur, nicht als Wirklichkeit. Sein Determinismus lässt keinen Raum für die christliche Freiheit und für einen Gott, der in der Geschichte handelt. Ebenso verfehlt er das Reich, denn die Welt der Staufer und Habsburger erscheint bei ihm nur als Stufe oder Provinz, nicht als christliche Ordnung mit eigenem Anspruch. Die deutsche Romantik hätte in dieser kalten Morphologie kaum ihr Mittelalter wiedergefunden.",
+            "Der stärkste Einwand Spenglers gegen diese Tradition verdient Gehör. Wer an eine Wiederkehr alter Formen glaubt, muss sich fragen lassen, ob Restauration nicht selbst eine Illusion der Spätzeit ist. Doch gerade seine Beobachtung der zweiten Religiosität, in der die alten Glaubensformen nach dem Rationalismus wieder hervortreten, zeigt, dass Tradition wieder lebendig werden kann. So bleibt Spengler ein großer Diagnostiker des Niedergangs, dessen Blick man nutzen darf, ohne sein Schicksalsdogma zu übernehmen."
+          ],
+          "audio": "/audio/spengler-untergang-des-abendlandes/18.mp3",
+          "duration": 128.02,
+          "cues": [
+            {
+              "text": "Ein Blick aus der Tradition.",
+              "start": 0,
+              "end": 2.52,
+              "paragraph": -1
+            },
+            {
+              "text": "Für einen Leser aus dem christlichen Europa des Reiches und der Habsburger ist Spengler ein unbequemer, aber lehrreicher Gesprächspartner.",
+              "start": 2.52,
+              "end": 10.64,
+              "paragraph": 0
+            },
+            {
+              "text": "Er sieht scharf, was die Moderne verloren hat: das Bauerntum als letzten organischen Stand, Adel und Priestertum als Träger von Zucht und Bildung, die Weltstadt als wurzellose Masse, die Presse als Knechtschaft unter dem Schein der Freiheit.",
+              "start": 10.64,
+              "end": 25.04,
+              "paragraph": 0
+            },
+            {
+              "text": "Das bestätigt eine konservative Sicht auf die Ordnung nach 1945.",
+              "start": 25.04,
+              "end": 30.6,
+              "paragraph": 0
+            },
+            {
+              "text": "Seine Abneigung gegen schachbrettartige Zweckstädte berührt den Widerwillen gegen brutalistischen Zweckbau.",
+              "start": 30.6,
+              "end": 37.02,
+              "paragraph": 0
+            },
+            {
+              "text": "Auch seine Kritik am abstrakten Geld, das Qualitäten in Quantitäten auflöst, spricht einen Bitcoiner an, der im Fiatgeld eine Herrschaft bloßer Buchwerte erkennt.",
+              "start": 37.02,
+              "end": 47.44,
+              "paragraph": 0
+            },
+            {
+              "text": "Doch Spengler hält jedes Geld für eine Denkform, die am Ende erlischt, und erwartet seine Überwindung nicht von einer besseren Geldordnung, sondern vom Blut und vom Cäsarismus.",
+              "start": 47.44,
+              "end": 58.19,
+              "paragraph": 0
+            },
+            {
+              "text": "Wer auf dezentrales Geld setzt, wird diese Alternative nicht annehmen.",
+              "start": 58.19,
+              "end": 63.06,
+              "paragraph": 0
+            },
+            {
+              "text": "Schwerer wiegt der Widerspruch im Grundsätzlichen.",
+              "start": 63.06,
+              "end": 66.5,
+              "paragraph": 1
+            },
+            {
+              "text": "Spengler kennt Vorsehung und Gnade, behandelt sie aber als Zeitsymbole einer Kultur, nicht als Wirklichkeit.",
+              "start": 66.5,
+              "end": 73.69,
+              "paragraph": 1
+            },
+            {
+              "text": "Sein Determinismus lässt keinen Raum für die christliche Freiheit und für einen Gott, der in der Geschichte handelt.",
+              "start": 73.69,
+              "end": 80.8,
+              "paragraph": 1
+            },
+            {
+              "text": "Ebenso verfehlt er das Reich, denn die Welt der Staufer und Habsburger erscheint bei ihm nur als Stufe oder Provinz, nicht als christliche Ordnung mit eigenem Anspruch.",
+              "start": 80.8,
+              "end": 90.85,
+              "paragraph": 1
+            },
+            {
+              "text": "Die deutsche Romantik hätte in dieser kalten Morphologie kaum ihr Mittelalter wiedergefunden.",
+              "start": 90.85,
+              "end": 96.44,
+              "paragraph": 1
+            },
+            {
+              "text": "Der stärkste Einwand Spenglers gegen diese Tradition verdient Gehör.",
+              "start": 96.44,
+              "end": 101.05,
+              "paragraph": 2
+            },
+            {
+              "text": "Wer an eine Wiederkehr alter Formen glaubt, muss sich fragen lassen, ob Restauration nicht selbst eine Illusion der Spätzeit ist.",
+              "start": 101.05,
+              "end": 108.97,
+              "paragraph": 2
+            },
+            {
+              "text": "Doch gerade seine Beobachtung der zweiten Religiosität, in der die alten Glaubensformen nach dem Rationalismus wieder hervortreten, zeigt, dass Tradition wieder lebendig werden kann.",
+              "start": 108.97,
+              "end": 119.97,
+              "paragraph": 2
+            },
+            {
+              "text": "So bleibt Spengler ein großer Diagnostiker des Niedergangs, dessen Blick man nutzen darf, ohne sein Schicksalsdogma zu übernehmen.",
+              "start": 119.97,
+              "end": 128.02,
+              "paragraph": 2
             }
           ]
         }
