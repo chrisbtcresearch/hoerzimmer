@@ -71,6 +71,7 @@ ORDER = [
     "1913-emmerson-v2",
     "holland-dominion",
     "ibrahim-sword-and-scimitar",
+    "buchanan-unnecessary-war",
 ]
 
 VOICES = {
@@ -79,7 +80,7 @@ VOICES = {
 }
 
 INTRO_DE = re.compile(r"^Dies ist eine Zusammenfassung von (.+) von ([^.]+)\.$")
-INTRO_EN = re.compile(r"^This is a summary of (.+) by ([^.]+)\.$")
+INTRO_EN = re.compile(r"^This is a summary of (.+) by (.+)\.$")
 HEADING = re.compile(
     r"^(?:"
     r"(?:Snap|Blink)\s+\S.+"
