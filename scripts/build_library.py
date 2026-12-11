@@ -68,6 +68,7 @@ ORDER = [
     "steiner-ga94-kosmogonie-okkultismus-johannes",
     "steiner-fuenftes-evangelium",
     "1913-emmerson-v2",
+    "holland-dominion",
 ]
 
 VOICES = {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T08:36:07Z",
+  "generatedAt": "2026-12-11T08:43:02Z",
   "books": [
     {
       "id": "steiner-philosophie-der-freiheit",
@@ -11296,6 +11296,1264 @@
               "start": 84.49,
               "end": 92.28,
               "paragraph": 2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holland-dominion",
+      "title": "Dominion",
+      "author": "Tom Holland",
+      "language": "en",
+      "voice": "en-US-AndrewNeural",
+      "duration": 1262.69,
+      "quellenpruefung": "Source check.\n\nThis summary is based on the full text of Dominion, the 2019 American edition titled Dominion: How the Christian Revolution Remade the World, which I found as a publicly posted PDF and read chapter by chapter, from the preface through all 21 dated chapters to the closing pages. I also checked the table of contents against library catalogue records and compared my reading with a detailed chapter-by-chapter synopsis and with published reviews.\n\nConfidence: high. The structure, the dated chapter openings and the specific cases, figures and ironies below were checked against the text itself rather than against second-hand descriptions.",
+      "chapters": [
+        {
+          "index": 0,
+          "title": "This is a summary of Dominion by Tom Holland.",
+          "paragraphs": [
+            "It argues that the moral instincts of the modern West, including those of its atheists and secularists, grew out of the Christian belief that God himself died on a cross, and that this inheritance is so complete that it has become invisible."
+          ],
+          "audio": "/audio/holland-dominion/00.mp3",
+          "duration": 16.82,
+          "cues": [
+            {
+              "text": "This is a summary of Dominion by Tom Holland.",
+              "start": 0,
+              "end": 3.17,
+              "paragraph": -1
+            },
+            {
+              "text": "It argues that the moral instincts of the modern West, including those of its atheists and secularists, grew out of the Christian belief that God himself died on a cross, and that this inheritance is so complete that it has become invisible.",
+              "start": 3.17,
+              "end": 16.82,
+              "paragraph": 0
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "title": "What's in it for me?",
+          "paragraphs": [
+            "Many people in the West assume that human rights and the dignity of the weak are simply rational, traced to Greece or the Enlightenment, with Christianity as an obstacle progress had to overcome. Tom Holland, a British historian best known for his books on Persia, Greece and Rome, set out to test that story and reached a very different conclusion.",
+            "Holland argues that Christianity, which turned the values of antiquity upside down, was the most transformative development in Western history. The ancient world admired strength and domination. Christianity proclaimed that God had been tortured to death as a slave. Over two thousand years, this paradox reshaped ideas of law, charity, sex, science, politics and even atheism.",
+            "You will learn why Holland sees the papal revolution of the 11th century, not the Reformation or the French Revolution, as the pattern for later revolutions. You will see how reformers, Enlightenment philosophers and scientists attacked Christianity with its own weapons. And you will discover why he believes that human rights are not self-evident truths, but a myth in the deepest sense, one the West still lives by as churches empty."
+          ],
+          "audio": "/audio/holland-dominion/01.mp3",
+          "duration": 71.69,
+          "cues": [
+            {
+              "text": "What's in it for me?",
+              "start": 0,
+              "end": 1.32,
+              "paragraph": -1
+            },
+            {
+              "text": "Many people in the West assume that human rights and the dignity of the weak are simply rational, traced to Greece or the Enlightenment, with Christianity as an obstacle progress had to overcome.",
+              "start": 1.32,
+              "end": 12.62,
+              "paragraph": 0
+            },
+            {
+              "text": "Tom Holland, a British historian best known for his books on Persia, Greece and Rome, set out to test that story and reached a very different conclusion.",
+              "start": 12.62,
+              "end": 21.94,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland argues that Christianity, which turned the values of antiquity upside down, was the most transformative development in Western history.",
+              "start": 21.94,
+              "end": 30.8,
+              "paragraph": 1
+            },
+            {
+              "text": "The ancient world admired strength and domination.",
+              "start": 30.8,
+              "end": 33.8,
+              "paragraph": 1
+            },
+            {
+              "text": "Christianity proclaimed that God had been tortured to death as a slave.",
+              "start": 33.8,
+              "end": 38.0,
+              "paragraph": 1
+            },
+            {
+              "text": "Over two thousand years, this paradox reshaped ideas of law, charity, sex, science, politics and even atheism.",
+              "start": 38.0,
+              "end": 46.66,
+              "paragraph": 1
+            },
+            {
+              "text": "You will learn why Holland sees the papal revolution of the 11th century, not the Reformation or the French Revolution, as the pattern for later revolutions.",
+              "start": 46.66,
+              "end": 55.84,
+              "paragraph": 2
+            },
+            {
+              "text": "You will see how reformers, Enlightenment philosophers and scientists attacked Christianity with its own weapons.",
+              "start": 55.84,
+              "end": 62.4,
+              "paragraph": 2
+            },
+            {
+              "text": "And you will discover why he believes that human rights are not self-evident truths, but a myth in the deepest sense, one the West still lives by as churches empty.",
+              "start": 62.4,
+              "end": 71.69,
+              "paragraph": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "title": "Snap one: The ancient world measured greatness by power, and crucifixion was its ultimate sign of defeat.",
+          "paragraphs": [
+            "The preface begins on the Esquiline Hill in Rome, where slaves were nailed to crosses, the most agonising and shameful of deaths, and against this background he sets the execution of Jesus. What was unprecedented was the claim that followed: that this crucified man had risen and was the Son of God. Since divinity belonged to victors, the claim struck most people as obscene. Centuries later, medieval Christians began to dwell on Christ's pain, and from that contemplation grew the suspicion that God was closer to the weak than to the mighty.",
+            "In 479 BC, on the Hellespont, the Athenians nailed the Persian governor Artaÿctes to a board and stoned his son before his eyes. Holland uses the scene to explain the Persian vision of empire, in which the Great King fought for truth against the Lie. The Greeks prized a different ideal, drawn from Homer, the man who puts others in the shade. The future, Holland concludes, belonged to the strong."
+          ],
+          "audio": "/audio/holland-dominion/02.mp3",
+          "duration": 63.34,
+          "cues": [
+            {
+              "text": "Snap one: The ancient world measured greatness by power, and crucifixion was its ultimate sign of defeat.",
+              "start": 0,
+              "end": 7.09,
+              "paragraph": -1
+            },
+            {
+              "text": "The preface begins on the Esquiline Hill in Rome, where slaves were nailed to crosses, the most agonising and shameful of deaths, and against this background he sets the execution of Jesus.",
+              "start": 7.09,
+              "end": 18.2,
+              "paragraph": 0
+            },
+            {
+              "text": "What was unprecedented was the claim that followed: that this crucified man had risen and was the Son of God.",
+              "start": 18.2,
+              "end": 24.62,
+              "paragraph": 0
+            },
+            {
+              "text": "Since divinity belonged to victors, the claim struck most people as obscene.",
+              "start": 24.62,
+              "end": 29.41,
+              "paragraph": 0
+            },
+            {
+              "text": "Centuries later, medieval Christians began to dwell on Christ's pain, and from that contemplation grew the suspicion that God was closer to the weak than to the mighty.",
+              "start": 29.41,
+              "end": 38.68,
+              "paragraph": 0
+            },
+            {
+              "text": "In 479 BC, on the Hellespont, the Athenians nailed the Persian governor Artaÿctes to a board and stoned his son before his eyes.",
+              "start": 38.68,
+              "end": 47.26,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland uses the scene to explain the Persian vision of empire, in which the Great King fought for truth against the Lie.",
+              "start": 47.26,
+              "end": 54.13,
+              "paragraph": 1
+            },
+            {
+              "text": "The Greeks prized a different ideal, drawn from Homer, the man who puts others in the shade.",
+              "start": 54.13,
+              "end": 59.64,
+              "paragraph": 1
+            },
+            {
+              "text": "The future, Holland concludes, belonged to the strong.",
+              "start": 59.64,
+              "end": 63.34,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 3,
+          "title": "Snap two: Israel's God overturned the order of the strong and bound a people to himself by a covenant.",
+          "paragraphs": [
+            "In 63 BC Pompey entered the Holy of Holies in Jerusalem, expecting an image of the Jewish God, but found a bare block of stone. For the Jews this was a desecration. In Babylonian exile they had refused a bleak vision, in which humanity was created to labour for the gods, and told instead how man and woman alone were shaped in God's image, the story that opens Genesis. Their God was the one Creator, all-powerful yet intimate. In the Book of Job, Holland finds the question of why the innocent suffer.",
+            "Most distinctive was the covenant: at Sinai God gave Israel laws written by his own hand, binding king and peasant alike, and this God had chosen slaves in Egypt and set them free. Many Jews looked for a Messiah of David's line, while Greek-speaking admirers of Moses were drawn to a God of all humanity, which sets the stage for Paul."
+          ],
+          "audio": "/audio/holland-dominion/03.mp3",
+          "duration": 59.18,
+          "cues": [
+            {
+              "text": "Snap two: Israel's God overturned the order of the strong and bound a people to himself by a covenant.",
+              "start": 0,
+              "end": 6.67,
+              "paragraph": -1
+            },
+            {
+              "text": "In 63 BC Pompey entered the Holy of Holies in Jerusalem, expecting an image of the Jewish God, but found a bare block of stone.",
+              "start": 6.67,
+              "end": 15.28,
+              "paragraph": 0
+            },
+            {
+              "text": "For the Jews this was a desecration.",
+              "start": 15.28,
+              "end": 17.52,
+              "paragraph": 0
+            },
+            {
+              "text": "In Babylonian exile they had refused a bleak vision, in which humanity was created to labour for the gods, and told instead how man and woman alone were shaped in God's image, the story that opens Genesis.",
+              "start": 17.52,
+              "end": 30.21,
+              "paragraph": 0
+            },
+            {
+              "text": "Their God was the one Creator, all-powerful yet intimate.",
+              "start": 30.21,
+              "end": 33.83,
+              "paragraph": 0
+            },
+            {
+              "text": "In the Book of Job, Holland finds the question of why the innocent suffer.",
+              "start": 33.83,
+              "end": 38.08,
+              "paragraph": 0
+            },
+            {
+              "text": "Most distinctive was the covenant: at Sinai God gave Israel laws written by his own hand, binding king and peasant alike, and this God had chosen slaves in Egypt and set them free.",
+              "start": 38.08,
+              "end": 49.84,
+              "paragraph": 1
+            },
+            {
+              "text": "Many Jews looked for a Messiah of David's line, while Greek-speaking admirers of Moses were drawn to a God of all humanity, which sets the stage for Paul.",
+              "start": 49.84,
+              "end": 59.18,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "title": "Snap three: Paul proclaimed a crucified Messiah and a law written by the Spirit on the human heart.",
+          "paragraphs": [
+            "In Galatia, where cities honoured Augustus as divine, Paul preached that the crucified Jesus was Lord. His message defied the cult of the Caesars and those who insisted that Gentile converts must keep the law of Moses. Paul taught that in Christ there was neither Jew nor Greek, slave nor free, male nor female, and that the low and despised ranked first. Holland also notes that Paul still upheld distinctions between men and women, and accepted that a slave might remain a slave.",
+            "The decisive idea, for Holland, was that God's law could be read on the human heart, written there by his Spirit. Paul drew on the prophets and the Stoic notion of conscience, yet the fusion was new, and Holland calls his letters the most revolutionary ever written. After the destruction of Jerusalem in 70 AD, the gospels portrayed a teacher unlike any earlier figure in literature, and the new faith would soon face persecution."
+          ],
+          "audio": "/audio/holland-dominion/04.mp3",
+          "duration": 62.69,
+          "cues": [
+            {
+              "text": "Snap three: Paul proclaimed a crucified Messiah and a law written by the Spirit on the human heart.",
+              "start": 0,
+              "end": 6.48,
+              "paragraph": -1
+            },
+            {
+              "text": "In Galatia, where cities honoured Augustus as divine, Paul preached that the crucified Jesus was Lord.",
+              "start": 6.48,
+              "end": 12.75,
+              "paragraph": 0
+            },
+            {
+              "text": "His message defied the cult of the Caesars and those who insisted that Gentile converts must keep the law of Moses.",
+              "start": 12.75,
+              "end": 19.52,
+              "paragraph": 0
+            },
+            {
+              "text": "Paul taught that in Christ there was neither Jew nor Greek, slave nor free, male nor female, and that the low and despised ranked first.",
+              "start": 19.52,
+              "end": 28.47,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland also notes that Paul still upheld distinctions between men and women, and accepted that a slave might remain a slave.",
+              "start": 28.47,
+              "end": 36.11,
+              "paragraph": 0
+            },
+            {
+              "text": "The decisive idea, for Holland, was that God's law could be read on the human heart, written there by his Spirit.",
+              "start": 36.11,
+              "end": 43.27,
+              "paragraph": 1
+            },
+            {
+              "text": "Paul drew on the prophets and the Stoic notion of conscience, yet the fusion was new, and Holland calls his letters the most revolutionary ever written.",
+              "start": 43.27,
+              "end": 52.14,
+              "paragraph": 1
+            },
+            {
+              "text": "After the destruction of Jerusalem in 70 AD, the gospels portrayed a teacher unlike any earlier figure in literature, and the new faith would soon face persecution.",
+              "start": 52.14,
+              "end": 62.69,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 5,
+          "title": "Snap four: Christianity created a community defined by belief, and belief could unite and divide an empire.",
+          "paragraphs": [
+            "In 177 AD Christians arrested in Lyon were led into the amphitheatre, among them Blandina, a slave girl whose endurance made her a champion in Christian eyes, a despised slave set among the elite of heaven. The bishop Irenaeus helped to define a canon of scripture against rival teachers. Holland stresses the novelty of the result: a community whose membership rested not on birth or legal status, but on belief alone.",
+            "In Alexandria, Origen built a Christian theology out of Greek philosophy and later died after torture. Once Christianity became lawful under Constantine, he faced the Donatist schism and came to see that true religion was a matter of correct belief rather than ritual, and in 325 he summoned the bishops to Nicaea to issue a declaration of belief claiming to be universal. But belief divided as well as united. Constantine, Holland concludes, had brought into his empire a new and unpredictable source of power."
+          ],
+          "audio": "/audio/holland-dominion/05.mp3",
+          "duration": 66.84,
+          "cues": [
+            {
+              "text": "Snap four: Christianity created a community defined by belief, and belief could unite and divide an empire.",
+              "start": 0,
+              "end": 7.92,
+              "paragraph": -1
+            },
+            {
+              "text": "In 177 AD Christians arrested in Lyon were led into the amphitheatre, among them Blandina, a slave girl whose endurance made her a champion in Christian eyes, a despised slave set among the elite of heaven.",
+              "start": 7.92,
+              "end": 21.17,
+              "paragraph": 0
+            },
+            {
+              "text": "The bishop Irenaeus helped to define a canon of scripture against rival teachers.",
+              "start": 21.17,
+              "end": 26.05,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland stresses the novelty of the result: a community whose membership rested not on birth or legal status, but on belief alone.",
+              "start": 26.05,
+              "end": 34.21,
+              "paragraph": 0
+            },
+            {
+              "text": "In Alexandria, Origen built a Christian theology out of Greek philosophy and later died after torture.",
+              "start": 34.21,
+              "end": 40.93,
+              "paragraph": 1
+            },
+            {
+              "text": "Once Christianity became lawful under Constantine, he faced the Donatist schism and came to see that true religion was a matter of correct belief rather than ritual, and in 325 he summoned the bishops to Nicaea to issue a declaration of belief claiming to be universal.",
+              "start": 40.93,
+              "end": 57.76,
+              "paragraph": 1
+            },
+            {
+              "text": "But belief divided as well as united.",
+              "start": 57.76,
+              "end": 60.2,
+              "paragraph": 1
+            },
+            {
+              "text": "Constantine, Holland concludes, had brought into his empire a new and unpredictable source of power.",
+              "start": 60.2,
+              "end": 66.84,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 6,
+          "title": "Snap five: Christianity made care for the weak a mark of true religion, and gave the West a new kind of hero.",
+          "paragraphs": [
+            "In 362 the emperor Julian, later called the Apostate, found the temples of the old gods neglected. He despised the Christians, yet was troubled that they cared for the poor, including pagan poor, while the priests of the old gods did not. In urging his priests to imitate it, he ironically adopted a Christian assumption. Basil of Caesarea built a vast complex for the poor and sick, and his brother Gregory of Nyssa condemned slavery itself as an offence against God. Their sister Macrina took in abandoned infants, and Holland sees in this family a logic drawn from the belief that every human being bears the image of God.",
+            "In Gaul, Martin of Tours became a new kind of hero, made bishop because he did not seek the office. The most famous story tells how he cut his cloak for a beggar and later saw Christ wearing it. Wealthy Christians such as Paulinus of Nola wrestled with Christ's warning about riches."
+          ],
+          "audio": "/audio/holland-dominion/06.mp3",
+          "duration": 61.46,
+          "cues": [
+            {
+              "text": "Snap five: Christianity made care for the weak a mark of true religion, and gave the West a new kind of hero.",
+              "start": 0,
+              "end": 7.28,
+              "paragraph": -1
+            },
+            {
+              "text": "In 362 the emperor Julian, later called the Apostate, found the temples of the old gods neglected.",
+              "start": 7.28,
+              "end": 14.03,
+              "paragraph": 0
+            },
+            {
+              "text": "He despised the Christians, yet was troubled that they cared for the poor, including pagan poor, while the priests of the old gods did not.",
+              "start": 14.03,
+              "end": 21.93,
+              "paragraph": 0
+            },
+            {
+              "text": "In urging his priests to imitate it, he ironically adopted a Christian assumption.",
+              "start": 21.93,
+              "end": 26.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Basil of Caesarea built a vast complex for the poor and sick, and his brother Gregory of Nyssa condemned slavery itself as an offence against God.",
+              "start": 26.75,
+              "end": 35.78,
+              "paragraph": 0
+            },
+            {
+              "text": "Their sister Macrina took in abandoned infants, and Holland sees in this family a logic drawn from the belief that every human being bears the image of God.",
+              "start": 35.78,
+              "end": 44.77,
+              "paragraph": 0
+            },
+            {
+              "text": "In Gaul, Martin of Tours became a new kind of hero, made bishop because he did not seek the office.",
+              "start": 44.77,
+              "end": 51.01,
+              "paragraph": 1
+            },
+            {
+              "text": "The most famous story tells how he cut his cloak for a beggar and later saw Christ wearing it.",
+              "start": 51.01,
+              "end": 56.26,
+              "paragraph": 1
+            },
+            {
+              "text": "Wealthy Christians such as Paulinus of Nola wrestled with Christ's warning about riches.",
+              "start": 56.26,
+              "end": 61.46,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 7,
+          "title": "Snap six: Christians reshaped time itself, and Latin Christendom took root at the edge of the world.",
+          "paragraphs": [
+            "Paganism, like Judaism, Holland notes, was a Christian category that let the Church see itself in a mirror. Holland contrasts the Christian view of time, moving from creation towards judgement, with the older sense of time as a cycle. Augustine called the passing things of mortal life secular.",
+            "In 632, in Carthage, the emperor Heraclius ordered the forced baptism of Jews, and soon afterwards Arab armies carried Islam out of Arabia. Islam denied that Jesus had been crucified, and presented God's law as a revealed text rather than as something written on the heart. Christianity also took root in Britain, where Bede dated history from the Incarnation, a rendering of time itself as Christian. In 732 Charles Martel halted an Arab army near Poitiers, and Holland argues that the legacy of Paul's teaching about the law within was at stake. The second part of the book, Christendom, begins with missionaries to the pagans of the north."
+          ],
+          "audio": "/audio/holland-dominion/07.mp3",
+          "duration": 64.99,
+          "cues": [
+            {
+              "text": "Snap six: Christians reshaped time itself, and Latin Christendom took root at the edge of the world.",
+              "start": 0,
+              "end": 6.6,
+              "paragraph": -1
+            },
+            {
+              "text": "Paganism, like Judaism, Holland notes, was a Christian category that let the Church see itself in a mirror.",
+              "start": 6.6,
+              "end": 13.53,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland contrasts the Christian view of time, moving from creation towards judgement, with the older sense of time as a cycle.",
+              "start": 13.53,
+              "end": 20.91,
+              "paragraph": 0
+            },
+            {
+              "text": "Augustine called the passing things of mortal life secular.",
+              "start": 20.91,
+              "end": 24.53,
+              "paragraph": 0
+            },
+            {
+              "text": "In 632, in Carthage, the emperor Heraclius ordered the forced baptism of Jews, and soon afterwards Arab armies carried Islam out of Arabia.",
+              "start": 24.53,
+              "end": 34.42,
+              "paragraph": 1
+            },
+            {
+              "text": "Islam denied that Jesus had been crucified, and presented God's law as a revealed text rather than as something written on the heart.",
+              "start": 34.42,
+              "end": 42.26,
+              "paragraph": 1
+            },
+            {
+              "text": "Christianity also took root in Britain, where Bede dated history from the Incarnation, a rendering of time itself as Christian.",
+              "start": 42.26,
+              "end": 49.96,
+              "paragraph": 1
+            },
+            {
+              "text": "In 732 Charles Martel halted an Arab army near Poitiers, and Holland argues that the legacy of Paul's teaching about the law within was at stake.",
+              "start": 49.96,
+              "end": 59.45,
+              "paragraph": 1
+            },
+            {
+              "text": "The second part of the book, Christendom, begins with missionaries to the pagans of the north.",
+              "start": 59.45,
+              "end": 64.99,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 8,
+          "title": "Snap seven: Missionaries and kings built Latin Christendom, and its converts turned conquest into a Christian calling.",
+          "paragraphs": [
+            "In 754 Boniface, an Anglo-Saxon missionary, was killed by pagans in Frisia. Monks from Ireland and England saw the pagans beyond the old empire as creatures of God living in darkness. Charlemagne went further. Against the Saxons he cut down their sacred pillar, the Irminsul, and imposed baptism by force. His scholar Alcuin protested that faith arises from the will, not compulsion, and Charlemagne responded by schooling his subjects in the knowledge of God. New threats then came from the Hungarians and the Vikings.",
+            "Later, in 955, Otto defeated the Hungarians near Augsburg and was soon crowned emperor in Rome, though he descended from the Saxons whom Charlemagne had forced into baptism. In Hungary, Stephen, grandson of a pagan chieftain, became a Christian king and later a saint. Yet as kings bowed to Christ, Christians grew more absorbed by his suffering, and Holland senses that the Latin West stood on the edge of upheaval."
+          ],
+          "audio": "/audio/holland-dominion/08.mp3",
+          "duration": 66.14,
+          "cues": [
+            {
+              "text": "Snap seven: Missionaries and kings built Latin Christendom, and its converts turned conquest into a Christian calling.",
+              "start": 0,
+              "end": 7.44,
+              "paragraph": -1
+            },
+            {
+              "text": "In 754 Boniface, an Anglo-Saxon missionary, was killed by pagans in Frisia.",
+              "start": 7.44,
+              "end": 13.57,
+              "paragraph": 0
+            },
+            {
+              "text": "Monks from Ireland and England saw the pagans beyond the old empire as creatures of God living in darkness.",
+              "start": 13.57,
+              "end": 19.98,
+              "paragraph": 0
+            },
+            {
+              "text": "Charlemagne went further.",
+              "start": 19.98,
+              "end": 21.66,
+              "paragraph": 0
+            },
+            {
+              "text": "Against the Saxons he cut down their sacred pillar, the Irminsul, and imposed baptism by force.",
+              "start": 21.66,
+              "end": 28.24,
+              "paragraph": 0
+            },
+            {
+              "text": "His scholar Alcuin protested that faith arises from the will, not compulsion, and Charlemagne responded by schooling his subjects in the knowledge of God.",
+              "start": 28.24,
+              "end": 37.01,
+              "paragraph": 0
+            },
+            {
+              "text": "New threats then came from the Hungarians and the Vikings.",
+              "start": 37.01,
+              "end": 40.57,
+              "paragraph": 0
+            },
+            {
+              "text": "Later, in 955, Otto defeated the Hungarians near Augsburg and was soon crowned emperor in Rome, though he descended from the Saxons whom Charlemagne had forced into baptism.",
+              "start": 40.57,
+              "end": 51.71,
+              "paragraph": 1
+            },
+            {
+              "text": "In Hungary, Stephen, grandson of a pagan chieftain, became a Christian king and later a saint.",
+              "start": 51.71,
+              "end": 58.17,
+              "paragraph": 1
+            },
+            {
+              "text": "Yet as kings bowed to Christ, Christians grew more absorbed by his suffering, and Holland senses that the Latin West stood on the edge of upheaval.",
+              "start": 58.17,
+              "end": 66.14,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 9,
+          "title": "Snap eight: The papal revolution separated church from state and gave the Latin West its taste for revolution.",
+          "paragraphs": [
+            "In 1076, in Cambrai, the preacher Ramihrd was burned alive, a killing the pope condemned. That pope was Gregory the Seventh, who sought to free the Church from the control of kings. He excommunicated the German king Henry the Fourth and declared him deposed, and in 1077 Henry came to Canossa to seek absolution. Holland argues that from this struggle emerged the distinction between the religious and the secular, and that the Latin West received its first taste of revolution.",
+            "The reformers' slogan was freedom, and in 1099 crusaders took Jerusalem. The papacy became a state governed above all through law. At Bologna, Gratian compiled the Decretum, and canon lawyers argued that the poor had a claim to the necessities of life, which they described as a right. The universities took shape. Yet the drive to reform would soon turn against those who seemed to threaten the purity of Christendom."
+          ],
+          "audio": "/audio/holland-dominion/09.mp3",
+          "duration": 61.03,
+          "cues": [
+            {
+              "text": "Snap eight: The papal revolution separated church from state and gave the Latin West its taste for revolution.",
+              "start": 0,
+              "end": 6.83,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1076, in Cambrai, the preacher Ramihrd was burned alive, a killing the pope condemned.",
+              "start": 6.83,
+              "end": 13.08,
+              "paragraph": 0
+            },
+            {
+              "text": "That pope was Gregory the Seventh, who sought to free the Church from the control of kings.",
+              "start": 13.08,
+              "end": 18.09,
+              "paragraph": 0
+            },
+            {
+              "text": "He excommunicated the German king Henry the Fourth and declared him deposed, and in 1077 Henry came to Canossa to seek absolution.",
+              "start": 18.09,
+              "end": 26.75,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland argues that from this struggle emerged the distinction between the religious and the secular, and that the Latin West received its first taste of revolution.",
+              "start": 26.75,
+              "end": 35.82,
+              "paragraph": 0
+            },
+            {
+              "text": "The reformers' slogan was freedom, and in 1099 crusaders took Jerusalem.",
+              "start": 35.82,
+              "end": 40.97,
+              "paragraph": 1
+            },
+            {
+              "text": "The papacy became a state governed above all through law.",
+              "start": 40.97,
+              "end": 44.23,
+              "paragraph": 1
+            },
+            {
+              "text": "At Bologna, Gratian compiled the Decretum, and canon lawyers argued that the poor had a claim to the necessities of life, which they described as a right.",
+              "start": 44.23,
+              "end": 53.72,
+              "paragraph": 1
+            },
+            {
+              "text": "The universities took shape.",
+              "start": 53.72,
+              "end": 55.66,
+              "paragraph": 1
+            },
+            {
+              "text": "Yet the drive to reform would soon turn against those who seemed to threaten the purity of Christendom.",
+              "start": 55.66,
+              "end": 61.03,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 10,
+          "title": "Snap nine: The zeal for reform produced both saints and persecution, and reshaped Christian ideas of the body.",
+          "paragraphs": [
+            "In 1229, in Marburg, the widowed princess Elizabeth of Hungary worked in a hospital for the poor and was soon canonised. Her confessor, Conrad of Marburg, later became an inquisitor using methods Holland describes as murderous, while Francis of Assisi renounced his wealth to live in poverty. After the Fourth Lateran Council of 1215, crusaders attacked the communities of southern France later remembered as Cathars, and at Béziers in 1209 the slaughter was indiscriminate. The chapter ends with the growing persecution of the Jews.",
+            "Around 1300 in Milan, inquisitors destroyed the cult of Guglielma, whose followers believed a woman would become pope. In the ancient world a powerful man could use his inferiors as he pleased. Christianity demanded chastity of men as well as women and made marriage a sacrament based on the couple's consent. Holland also argues that the idea of men and women who desire their own sex as sharing one sin was a Christian creation."
+          ],
+          "audio": "/audio/holland-dominion/10.mp3",
+          "duration": 67.97,
+          "cues": [
+            {
+              "text": "Snap nine: The zeal for reform produced both saints and persecution, and reshaped Christian ideas of the body.",
+              "start": 0,
+              "end": 7.63,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1229, in Marburg, the widowed princess Elizabeth of Hungary worked in a hospital for the poor and was soon canonised.",
+              "start": 7.63,
+              "end": 15.53,
+              "paragraph": 0
+            },
+            {
+              "text": "Her confessor, Conrad of Marburg, later became an inquisitor using methods Holland describes as murderous, while Francis of Assisi renounced his wealth to live in poverty.",
+              "start": 15.53,
+              "end": 26.29,
+              "paragraph": 0
+            },
+            {
+              "text": "After the Fourth Lateran Council of 1215, crusaders attacked the communities of southern France later remembered as Cathars, and at Béziers in 1209 the slaughter was indiscriminate.",
+              "start": 26.29,
+              "end": 37.86,
+              "paragraph": 0
+            },
+            {
+              "text": "The chapter ends with the growing persecution of the Jews.",
+              "start": 37.86,
+              "end": 41.27,
+              "paragraph": 0
+            },
+            {
+              "text": "Around 1300 in Milan, inquisitors destroyed the cult of Guglielma, whose followers believed a woman would become pope.",
+              "start": 41.27,
+              "end": 49.13,
+              "paragraph": 1
+            },
+            {
+              "text": "In the ancient world a powerful man could use his inferiors as he pleased.",
+              "start": 49.13,
+              "end": 53.59,
+              "paragraph": 1
+            },
+            {
+              "text": "Christianity demanded chastity of men as well as women and made marriage a sacrament based on the couple's consent.",
+              "start": 53.59,
+              "end": 60.58,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland also argues that the idea of men and women who desire their own sex as sharing one sin was a Christian creation.",
+              "start": 60.58,
+              "end": 67.97,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 11,
+          "title": "Snap ten: Apocalyptic hopes, the New World and Luther's appeal to conscience carried reform in new directions.",
+          "paragraphs": [
+            "Around 1420, radical followers of Jan Hus, who was burned at Constance in 1415, gathered at Tabor. Expecting the end of the world, they defeated the armies sent against them under the one-eyed general Jan Zizka. Columbus understood his voyages in apocalyptic terms, and the conquest of Mexico brought terrible cruelty; unlike the conquerors of antiquity, Holland argues, Christians could not be innocent in their cruelty. Bartolomé de las Casas denounced the atrocities, and the theologian Cajetan argued that Christianity should be spread only by persuasion.",
+            "In 1518 Cajetan met Martin Luther in Augsburg. Luther believed that salvation was a gift received through faith, and he appealed to his conscience. At Worms in 1521 Luther refused to recant, and later translated the New Testament into German, while princes built states free of Rome's sovereignty. Holland adds that the rejection of tradition by Calvin and the Puritans was itself a Christian tradition."
+          ],
+          "audio": "/audio/holland-dominion/11.mp3",
+          "duration": 68.06,
+          "cues": [
+            {
+              "text": "Snap ten: Apocalyptic hopes, the New World and Luther's appeal to conscience carried reform in new directions.",
+              "start": 0,
+              "end": 7.4,
+              "paragraph": -1
+            },
+            {
+              "text": "Around 1420, radical followers of Jan Hus, who was burned at Constance in 1415, gathered at Tabor.",
+              "start": 7.4,
+              "end": 15.28,
+              "paragraph": 0
+            },
+            {
+              "text": "Expecting the end of the world, they defeated the armies sent against them under the one-eyed general Jan Zizka.",
+              "start": 15.28,
+              "end": 21.26,
+              "paragraph": 0
+            },
+            {
+              "text": "Columbus understood his voyages in apocalyptic terms, and the conquest of Mexico brought terrible cruelty; unlike the conquerors of antiquity, Holland argues, Christians could not be innocent in their cruelty.",
+              "start": 21.26,
+              "end": 34.21,
+              "paragraph": 0
+            },
+            {
+              "text": "Bartolomé de las Casas denounced the atrocities, and the theologian Cajetan argued that Christianity should be spread only by persuasion.",
+              "start": 34.21,
+              "end": 42.98,
+              "paragraph": 0
+            },
+            {
+              "text": "In 1518 Cajetan met Martin Luther in Augsburg.",
+              "start": 42.98,
+              "end": 46.94,
+              "paragraph": 1
+            },
+            {
+              "text": "Luther believed that salvation was a gift received through faith, and he appealed to his conscience.",
+              "start": 46.94,
+              "end": 52.56,
+              "paragraph": 1
+            },
+            {
+              "text": "At Worms in 1521 Luther refused to recant, and later translated the New Testament into German, while princes built states free of Rome's sovereignty.",
+              "start": 52.56,
+              "end": 62.12,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland adds that the rejection of tradition by Calvin and the Puritans was itself a Christian tradition.",
+              "start": 62.12,
+              "end": 68.06,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 12,
+          "title": "Snap eleven: Science grew within Christendom, and Protestant radicals carried reform into new causes.",
+          "paragraphs": [
+            "In 1620 the Mayflower arrived off New England, carrying English Pilgrims who hoped to consecrate themselves as a new Israel on virgin soil. In Beijing, Jesuit missionaries impressed Chinese officials by predicting eclipses, a skill Holland links to Christian assumptions about a universe created by a lawgiver. Galileo's conflict, in his account, was less a war between religion and science than a struggle over Aristotle and scripture.",
+            "The third part, Modernitas, begins in 1649 on St George's Hill in Surrey, where Gerrard Winstanley and the Diggers planted crops on common land, hoping for a world without poverty. Religion came to mean both a public order of worship and an inward conviction, and Cromwell allowed Jews to return to England. Spinoza argued for freedom of thought in terms Holland sees as saturated in Protestant assumptions. The chapter ends with the Quaker Benjamin Lay, who campaigned against slavery among his fellow Quakers."
+          ],
+          "audio": "/audio/holland-dominion/12.mp3",
+          "duration": 65.88,
+          "cues": [
+            {
+              "text": "Snap eleven: Science grew within Christendom, and Protestant radicals carried reform into new causes.",
+              "start": 0,
+              "end": 6.71,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1620 the Mayflower arrived off New England, carrying English Pilgrims who hoped to consecrate themselves as a new Israel on virgin soil.",
+              "start": 6.71,
+              "end": 15.73,
+              "paragraph": 0
+            },
+            {
+              "text": "In Beijing, Jesuit missionaries impressed Chinese officials by predicting eclipses, a skill Holland links to Christian assumptions about a universe created by a lawgiver.",
+              "start": 15.73,
+              "end": 25.85,
+              "paragraph": 0
+            },
+            {
+              "text": "Galileo's conflict, in his account, was less a war between religion and science than a struggle over Aristotle and scripture.",
+              "start": 25.85,
+              "end": 33.63,
+              "paragraph": 0
+            },
+            {
+              "text": "The third part, Modernitas, begins in 1649 on St George's Hill in Surrey, where Gerrard Winstanley and the Diggers planted crops on common land, hoping for a world without poverty.",
+              "start": 33.63,
+              "end": 46.34,
+              "paragraph": 1
+            },
+            {
+              "text": "Religion came to mean both a public order of worship and an inward conviction, and Cromwell allowed Jews to return to England.",
+              "start": 46.34,
+              "end": 53.83,
+              "paragraph": 1
+            },
+            {
+              "text": "Spinoza argued for freedom of thought in terms Holland sees as saturated in Protestant assumptions.",
+              "start": 53.83,
+              "end": 59.84,
+              "paragraph": 1
+            },
+            {
+              "text": "The chapter ends with the Quaker Benjamin Lay, who campaigned against slavery among his fellow Quakers.",
+              "start": 59.84,
+              "end": 65.88,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 13,
+          "title": "Snap twelve: The Enlightenment and abolitionism spread Christian ideals under new names.",
+          "paragraphs": [
+            "In 1762, in Toulouse, the Protestant Jean Calas was broken on the wheel, accused of murdering his son, and Voltaire won him a posthumous pardon. Holland acknowledges that the Enlightenment displaced Christian intellectuals for the first time since Constantine, yet argues that the summons to lead humanity from darkness into light was itself deeply Christian. The revolutionaries proclaimed the rights of man, but Holland traces the language of rights back to medieval canon lawyers, not to Greece or Rome. The Marquis de Sade argued that rights were no more provable than God, and that nature knew only masters and slaves.",
+            "In 1825, near Baroda in India, a British surgeon watched a young widow burn herself on her husband's funeral pyre. Holland argues that the British read Hindu traditions through the Christian category of religion. After it was banned in 1829, Holland concludes that a country need not become Christian to see itself through Christian eyes. Holland closes with an irony: it was not the slavers who would end up ruling much of Africa, but the emancipators."
+          ],
+          "audio": "/audio/holland-dominion/13.mp3",
+          "duration": 70.46,
+          "cues": [
+            {
+              "text": "Snap twelve: The Enlightenment and abolitionism spread Christian ideals under new names.",
+              "start": 0,
+              "end": 5.87,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1762, in Toulouse, the Protestant Jean Calas was broken on the wheel, accused of murdering his son, and Voltaire won him a posthumous pardon.",
+              "start": 5.87,
+              "end": 15.59,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland acknowledges that the Enlightenment displaced Christian intellectuals for the first time since Constantine, yet argues that the summons to lead humanity from darkness into light was itself deeply Christian.",
+              "start": 15.59,
+              "end": 27.1,
+              "paragraph": 0
+            },
+            {
+              "text": "The revolutionaries proclaimed the rights of man, but Holland traces the language of rights back to medieval canon lawyers, not to Greece or Rome.",
+              "start": 27.1,
+              "end": 36.02,
+              "paragraph": 0
+            },
+            {
+              "text": "The Marquis de Sade argued that rights were no more provable than God, and that nature knew only masters and slaves.",
+              "start": 36.02,
+              "end": 43.34,
+              "paragraph": 0
+            },
+            {
+              "text": "In 1825, near Baroda in India, a British surgeon watched a young widow burn herself on her husband's funeral pyre.",
+              "start": 43.34,
+              "end": 51.02,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland argues that the British read Hindu traditions through the Christian category of religion.",
+              "start": 51.02,
+              "end": 56.11,
+              "paragraph": 1
+            },
+            {
+              "text": "After it was banned in 1829, Holland concludes that a country need not become Christian to see itself through Christian eyes.",
+              "start": 56.11,
+              "end": 63.79,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland closes with an irony: it was not the slavers who would end up ruling much of Africa, but the emancipators.",
+              "start": 63.79,
+              "end": 70.46,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 14,
+          "title": "Snap thirteen: Darwin and Nietzsche exposed how fragile Christian morality could be without its foundation.",
+          "paragraphs": [
+            "In 1876 the palaeontologist Edward Drinker Cope searched for dinosaur fossils in the Montana badlands. Darwin saw in nature's cruelty a challenge to belief in a beneficent creator. The deeper threat concerned humanity, since the sacredness of every human life had rested on the belief that men and women were made in God's image, yet Darwin's theory suggested a hierarchy of races and that protecting the weak might harm the human stock. Karl Marx offered a vision of history that Holland compares to a recalibrated Christian hope.",
+            "At the Somme in 1916, the painter Otto Dix carried the writings of Nietzsche, who had proclaimed the death of God and warned that abandoning Christian faith meant pulling the ground from under Christian morality, an insight Holland thinks few theologians matched. After the war, Holland describes Soviet atheism as a parody of the Church, while fascism drew on the violence of antiquity. He then turns to Tolkien, for whom true strength meant the willingness to give up power. Holland acknowledges that some Christians served the Nazi cause."
+          ],
+          "audio": "/audio/holland-dominion/14.mp3",
+          "duration": 70.87,
+          "cues": [
+            {
+              "text": "Snap thirteen: Darwin and Nietzsche exposed how fragile Christian morality could be without its foundation.",
+              "start": 0,
+              "end": 6.99,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1876 the palaeontologist Edward Drinker Cope searched for dinosaur fossils in the Montana badlands.",
+              "start": 6.99,
+              "end": 14.59,
+              "paragraph": 0
+            },
+            {
+              "text": "Darwin saw in nature's cruelty a challenge to belief in a beneficent creator.",
+              "start": 14.59,
+              "end": 19.27,
+              "paragraph": 0
+            },
+            {
+              "text": "The deeper threat concerned humanity, since the sacredness of every human life had rested on the belief that men and women were made in God's image, yet Darwin's theory suggested a hierarchy of races and that protecting the weak might harm the human stock.",
+              "start": 19.27,
+              "end": 34.08,
+              "paragraph": 0
+            },
+            {
+              "text": "Karl Marx offered a vision of history that Holland compares to a recalibrated Christian hope.",
+              "start": 34.08,
+              "end": 39.66,
+              "paragraph": 0
+            },
+            {
+              "text": "At the Somme in 1916, the painter Otto Dix carried the writings of Nietzsche, who had proclaimed the death of God and warned that abandoning Christian faith meant pulling the ground from under Christian morality, an insight Holland thinks few theologians matched.",
+              "start": 39.66,
+              "end": 54.55,
+              "paragraph": 1
+            },
+            {
+              "text": "After the war, Holland describes Soviet atheism as a parody of the Church, while fascism drew on the violence of antiquity.",
+              "start": 54.55,
+              "end": 62.46,
+              "paragraph": 1
+            },
+            {
+              "text": "He then turns to Tolkien, for whom true strength meant the willingness to give up power.",
+              "start": 62.46,
+              "end": 67.24,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland acknowledges that some Christians served the Nazi cause.",
+              "start": 67.24,
+              "end": 70.87,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 15,
+          "title": "Snap fourteen: Modern secular movements still breathe Christian assumptions, even when they reject Christianity.",
+          "paragraphs": [
+            "In 1967 the Beatles performed All You Need Is Love before a worldwide television audience, a message that Augustine or Paul would have endorsed. Martin Luther King stirred white Christians' consciences, while the Beatles took their idea of love for granted, typical of a West forgetful of its Christian roots.",
+            "In 2015, during the refugee crisis, Angela Merkel defended Germany's welcome of asylum seekers, while Hungary's prime minister Viktor Orbán presented himself as a defender of Christian Europe. Holland argues that both positions were Christian in origin, one drawing on the duty to welcome the stranger, the other on the memory of a Christendom defended against invaders, and that secularism itself is not neutral. He makes a similar point about the Me Too movement, arguing that the demand that powerful men restrain their appetites rests on a Christian transformation of sexual morality.",
+            "Holland reflects that the Christian revolution was passed on above all in homes and families. He argues that humanism derives from biblical claims, such as the belief that humans are made in God's image. Visiting Sinjar in Iraq, where Islamic State fighters had crucified men, he saw crucifixion again as an instrument of domination. Christians themselves often became agents of terror, he acknowledges, yet Christian standards condemn them. He ends by quoting Paul: God chose the weak things of the world to shame the strong."
+          ],
+          "audio": "/audio/holland-dominion/15.mp3",
+          "duration": 92.66,
+          "cues": [
+            {
+              "text": "Snap fourteen: Modern secular movements still breathe Christian assumptions, even when they reject Christianity.",
+              "start": 0,
+              "end": 7.12,
+              "paragraph": -1
+            },
+            {
+              "text": "In 1967 the Beatles performed All You Need Is Love before a worldwide television audience, a message that Augustine or Paul would have endorsed.",
+              "start": 7.12,
+              "end": 16.63,
+              "paragraph": 0
+            },
+            {
+              "text": "Martin Luther King stirred white Christians' consciences, while the Beatles took their idea of love for granted, typical of a West forgetful of its Christian roots.",
+              "start": 16.63,
+              "end": 26.03,
+              "paragraph": 0
+            },
+            {
+              "text": "In 2015, during the refugee crisis, Angela Merkel defended Germany's welcome of asylum seekers, while Hungary's prime minister Viktor Orbán presented himself as a defender of Christian Europe.",
+              "start": 26.03,
+              "end": 38.6,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland argues that both positions were Christian in origin, one drawing on the duty to welcome the stranger, the other on the memory of a Christendom defended against invaders, and that secularism itself is not neutral.",
+              "start": 38.6,
+              "end": 51.37,
+              "paragraph": 1
+            },
+            {
+              "text": "He makes a similar point about the Me Too movement, arguing that the demand that powerful men restrain their appetites rests on a Christian transformation of sexual morality.",
+              "start": 51.37,
+              "end": 61.26,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland reflects that the Christian revolution was passed on above all in homes and families.",
+              "start": 61.26,
+              "end": 66.43,
+              "paragraph": 2
+            },
+            {
+              "text": "He argues that humanism derives from biblical claims, such as the belief that humans are made in God's image.",
+              "start": 66.43,
+              "end": 72.95,
+              "paragraph": 2
+            },
+            {
+              "text": "Visiting Sinjar in Iraq, where Islamic State fighters had crucified men, he saw crucifixion again as an instrument of domination.",
+              "start": 72.95,
+              "end": 81.42,
+              "paragraph": 2
+            },
+            {
+              "text": "Christians themselves often became agents of terror, he acknowledges, yet Christian standards condemn them.",
+              "start": 81.42,
+              "end": 87.66,
+              "paragraph": 2
+            },
+            {
+              "text": "He ends by quoting Paul: God chose the weak things of the world to shame the strong.",
+              "start": 87.66,
+              "end": 92.66,
+              "paragraph": 2
+            }
+          ]
+        },
+        {
+          "index": 16,
+          "title": "Final summary.",
+          "paragraphs": [
+            "Holland's central claim is that the moral imagination of the modern West is the product of a Christian revolution, begun with the belief that God had been crucified, that still shapes people who no longer believe. He begins where power defined greatness, and sets against it Israel's God, who chose slaves and gave laws binding kings as well as peasants, and Paul, who proclaimed a crucified Messiah and a law written on the heart. Under Christian emperors, charity became a public duty.",
+            "The medieval papal revolution separated church from state and gave Latin Christendom its enduring drive to reform society, which later inspired the Reformation, while science grew within this Christian culture. Later, Enlightenment philosophers and abolitionists attacked Christianity while carrying its assumptions into new forms, and Darwinism and Nietzsche exposed how fragile they might be without their foundation. Holland concludes that human rights and the dignity of the weak are not timeless truths of reason, but the legacy of the cross, and that Christendom, in this sense, remains Christendom still."
+          ],
+          "audio": "/audio/holland-dominion/16.mp3",
+          "duration": 67.27,
+          "cues": [
+            {
+              "text": "Final summary.",
+              "start": 0,
+              "end": 1.52,
+              "paragraph": -1
+            },
+            {
+              "text": "Holland's central claim is that the moral imagination of the modern West is the product of a Christian revolution, begun with the belief that God had been crucified, that still shapes people who no longer believe.",
+              "start": 1.52,
+              "end": 13.93,
+              "paragraph": 0
+            },
+            {
+              "text": "He begins where power defined greatness, and sets against it Israel's God, who chose slaves and gave laws binding kings as well as peasants, and Paul, who proclaimed a crucified Messiah and a law written on the heart.",
+              "start": 13.93,
+              "end": 27.64,
+              "paragraph": 0
+            },
+            {
+              "text": "Under Christian emperors, charity became a public duty.",
+              "start": 27.64,
+              "end": 31.31,
+              "paragraph": 0
+            },
+            {
+              "text": "The medieval papal revolution separated church from state and gave Latin Christendom its enduring drive to reform society, which later inspired the Reformation, while science grew within this Christian culture.",
+              "start": 31.31,
+              "end": 44.04,
+              "paragraph": 1
+            },
+            {
+              "text": "Later, Enlightenment philosophers and abolitionists attacked Christianity while carrying its assumptions into new forms, and Darwinism and Nietzsche exposed how fragile they might be without their foundation.",
+              "start": 44.04,
+              "end": 56.21,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland concludes that human rights and the dignity of the weak are not timeless truths of reason, but the legacy of the cross, and that Christendom, in this sense, remains Christendom still.",
+              "start": 56.21,
+              "end": 67.27,
+              "paragraph": 1
+            }
+          ]
+        },
+        {
+          "index": 17,
+          "title": "Key takeaways.",
+          "paragraphs": [
+            "First, look for hidden inheritances. When a value is described as natural or universal, ask where it came from historically. Holland's account of human rights, traced to medieval canon lawyers, shows how easily a tradition can forget its origins.",
+            "Second, distinguish between an idea's origin and its truth. Showing that modern values grew from Christian beliefs does not by itself settle whether those values are true, so keep the two questions separate when you judge debates about secularism.",
+            "Third, take seriously the critics who understood Christianity best. Nietzsche and de Sade both argued that Christian morality could not be justified on purely natural grounds, which shows what is at stake when a society abandons its religious foundations.",
+            "Finally, remember that revolutions often repeat older patterns. Holland shows reformers and progressives drawing on the same Christian impulse to remake the world, so when a movement promises a new beginning, ask which older tradition it continues."
+          ],
+          "audio": "/audio/holland-dominion/17.mp3",
+          "duration": 61.56,
+          "cues": [
+            {
+              "text": "Key takeaways.",
+              "start": 0,
+              "end": 1.46,
+              "paragraph": -1
+            },
+            {
+              "text": "First, look for hidden inheritances.",
+              "start": 1.46,
+              "end": 4.17,
+              "paragraph": 0
+            },
+            {
+              "text": "When a value is described as natural or universal, ask where it came from historically.",
+              "start": 4.17,
+              "end": 9.54,
+              "paragraph": 0
+            },
+            {
+              "text": "Holland's account of human rights, traced to medieval canon lawyers, shows how easily a tradition can forget its origins.",
+              "start": 9.54,
+              "end": 16.61,
+              "paragraph": 0
+            },
+            {
+              "text": "Second, distinguish between an idea's origin and its truth.",
+              "start": 16.61,
+              "end": 20.74,
+              "paragraph": 1
+            },
+            {
+              "text": "Showing that modern values grew from Christian beliefs does not by itself settle whether those values are true, so keep the two questions separate when you judge debates about secularism.",
+              "start": 20.74,
+              "end": 31.41,
+              "paragraph": 1
+            },
+            {
+              "text": "Third, take seriously the critics who understood Christianity best.",
+              "start": 31.41,
+              "end": 35.74,
+              "paragraph": 2
+            },
+            {
+              "text": "Nietzsche and de Sade both argued that Christian morality could not be justified on purely natural grounds, which shows what is at stake when a society abandons its religious foundations.",
+              "start": 35.74,
+              "end": 46.84,
+              "paragraph": 2
+            },
+            {
+              "text": "Finally, remember that revolutions often repeat older patterns.",
+              "start": 46.84,
+              "end": 50.97,
+              "paragraph": 3
+            },
+            {
+              "text": "Holland shows reformers and progressives drawing on the same Christian impulse to remake the world, so when a movement promises a new beginning, ask which older tradition it continues.",
+              "start": 50.97,
+              "end": 61.56,
+              "paragraph": 3
+            }
+          ]
+        },
+        {
+          "index": 18,
+          "title": "A view from the tradition.",
+          "paragraphs": [
+            "From a conservative Christian European standpoint, Dominion restores Christianity to the centre of Europe's self-understanding. The dignity of the person, the restraint of the powerful and the care owed to the weak are not inventions of 1945 or of Brussels, but fruits of a faith that built the cathedrals and legal traditions of Latin Christendom. His account of the Holy Roman Empire recalls a Christian order held together by throne and altar rather than by technocratic treaties.",
+            "The book also enriches this tradition by refusing nostalgia. Holland does not hide forced conversions, crusades, or persecution of Jews. His strongest point against any idealised Christian past is that the standards by which Christians condemn their own history are themselves Christian, so the tradition must accept judgement as well as honour.",
+            "Yet there is also something to resist. Holland presents modern progressive movements, including feminism, as heirs of Christian impulses, and the post-1945 moral order largely as continued Christian universalism. From this standpoint, that universalism often becomes detached from the nations, families and churches that carried it, and turns into an abstract global creed. Holland hints at this when he describes secular elites repackaging Christian concepts.",
+            "Money is not Holland's theme, yet his account of medieval canon law and natural law suggests that a just order limits power rather than concentrating it, which resonates with the case for sound money beyond states and central banks. The deeper lesson is one of humility. If the West owes its conscience to the cross, it cannot treat its values as a neutral export, and it cannot safely discard the faith that gave them birth."
+          ],
+          "audio": "/audio/holland-dominion/18.mp3",
+          "duration": 103.78,
+          "cues": [
+            {
+              "text": "A view from the tradition.",
+              "start": 0,
+              "end": 1.76,
+              "paragraph": -1
+            },
+            {
+              "text": "From a conservative Christian European standpoint, Dominion restores Christianity to the centre of Europe's self-understanding.",
+              "start": 1.76,
+              "end": 9.05,
+              "paragraph": 0
+            },
+            {
+              "text": "The dignity of the person, the restraint of the powerful and the care owed to the weak are not inventions of 1945 or of Brussels, but fruits of a faith that built the cathedrals and legal traditions of Latin Christendom.",
+              "start": 9.05,
+              "end": 22.07,
+              "paragraph": 0
+            },
+            {
+              "text": "His account of the Holy Roman Empire recalls a Christian order held together by throne and altar rather than by technocratic treaties.",
+              "start": 22.07,
+              "end": 29.9,
+              "paragraph": 0
+            },
+            {
+              "text": "The book also enriches this tradition by refusing nostalgia.",
+              "start": 29.9,
+              "end": 33.67,
+              "paragraph": 1
+            },
+            {
+              "text": "Holland does not hide forced conversions, crusades, or persecution of Jews.",
+              "start": 33.67,
+              "end": 38.87,
+              "paragraph": 1
+            },
+            {
+              "text": "His strongest point against any idealised Christian past is that the standards by which Christians condemn their own history are themselves Christian, so the tradition must accept judgement as well as honour.",
+              "start": 38.87,
+              "end": 50.48,
+              "paragraph": 1
+            },
+            {
+              "text": "Yet there is also something to resist.",
+              "start": 50.48,
+              "end": 52.75,
+              "paragraph": 2
+            },
+            {
+              "text": "Holland presents modern progressive movements, including feminism, as heirs of Christian impulses, and the post-1945 moral order largely as continued Christian universalism.",
+              "start": 52.75,
+              "end": 64.34,
+              "paragraph": 2
+            },
+            {
+              "text": "From this standpoint, that universalism often becomes detached from the nations, families and churches that carried it, and turns into an abstract global creed.",
+              "start": 64.34,
+              "end": 74.04,
+              "paragraph": 2
+            },
+            {
+              "text": "Holland hints at this when he describes secular elites repackaging Christian concepts.",
+              "start": 74.04,
+              "end": 79.16,
+              "paragraph": 2
+            },
+            {
+              "text": "Money is not Holland's theme, yet his account of medieval canon law and natural law suggests that a just order limits power rather than concentrating it, which resonates with the case for sound money beyond states and central banks.",
+              "start": 79.16,
+              "end": 92.56,
+              "paragraph": 3
+            },
+            {
+              "text": "The deeper lesson is one of humility.",
+              "start": 92.56,
+              "end": 94.82,
+              "paragraph": 3
+            },
+            {
+              "text": "If the West owes its conscience to the cross, it cannot treat its values as a neutral export, and it cannot safely discard the faith that gave them birth.",
+              "start": 94.82,
+              "end": 103.78,
+              "paragraph": 3
             }
           ]
         }
