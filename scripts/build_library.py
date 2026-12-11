@@ -4,7 +4,7 @@
 Each German file has a Quellenprüfung block, then a line "Summary begins here.",
 then the spoken text. The English file may be the spoken text only.
 Chapters start at a paragraph that is only a heading, for example
-"Blink eins: …", "Was bringt mir das?", "Fazit.",
+"Snap eins: …", "Was bringt mir das?", "Fazit.",
 "Die wichtigsten Erkenntnisse.", "Ein Blick aus der Tradition.",
 "What's in it for me?", "Final summary.", "Key takeaways." or
 "A view from the tradition."
@@ -79,7 +79,7 @@ INTRO_DE = re.compile(r"^Dies ist eine Zusammenfassung von (.+) von ([^.]+)\.$")
 INTRO_EN = re.compile(r"^This is a summary of (.+) by ([^.]+)\.$")
 HEADING = re.compile(
     r"^(?:"
-    r"Blink\s+\S.+"
+    r"(?:Snap|Blink)\s+\S.+"
     r"|Fazit\.?"
     r"|Die wichtigsten Erkenntnisse\.?"
     r"|Ein Blick aus der Tradition\.?"

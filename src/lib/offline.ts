@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import type { Book } from '@/lib/types'
 
-export const AUDIO_CACHE = 'book-audio-v2'
+export const AUDIO_CACHE = 'book-audio-v3'
 
 /** Prefix a root-absolute asset path with the Vite base (`/hoerzimmer/`). */
 export function withBase(path: string): string {

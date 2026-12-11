@@ -39,11 +39,11 @@ npm run preview
 
    Dies ist eine Zusammenfassung von Der Titel von Die Autorin.
 
-   Blink eins: Erstes Kapitel.
+   Snap eins: Erstes Kapitel.
 
    Absatz, der gesprochen wird.
 
-   Blink zwei: Zweites Kapitel.
+   Snap zwei: Zweites Kapitel.
 
    Weiterer Absatz.
 
@@ -71,12 +71,12 @@ npm run preview
 
    Kapitel entstehen aus kurzen Absätzen, die für sich stehen:
 
-   - `Blink …` (ein eigener Absatz, zum Beispiel `Blink eins: …`)
+   - `Snap …` (ein eigener Absatz, zum Beispiel `Snap eins: …`; ältere Dateien mit `Blink …` werden ebenfalls erkannt)
    - `Was bringt mir das?`
    - `Fazit.`
    - `Die wichtigsten Erkenntnisse.`
    - `Ein Blick aus der Tradition.`
-   - auf Englisch: `What's in it for me?`, `Blink one: …`, `Final summary.`, `Key takeaways.`, `A view from the tradition.`
+   - auf Englisch: `What's in it for me?`, `Snap one: …`, `Final summary.`, `Key takeaways.`, `A view from the tradition.`
 
    Absätze trennt eine Leerzeile.
 

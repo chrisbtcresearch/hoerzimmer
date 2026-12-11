@@ -1,10 +1,10 @@
 /* Hörzimmer service worker.
    The app shell is precached. Audio is stored only when the reader downloads a book,
-   in the cache named "book-audio-v2". Safari sends Range requests for MP3s; those are
+   in the cache named "book-audio-v3". Safari sends Range requests for MP3s; those are
    sliced from the stored file so lock-screen seeking still works offline.
    The build replaces the empty PRECACHE list with the real dist files. */
-const SHELL = 'hoerzimmer-shell-v5'
-const AUDIO = 'book-audio-v2'
+const SHELL = 'hoerzimmer-shell-v6'
+const AUDIO = 'book-audio-v3'
 const BASE = '/hoerzimmer'
 const PRECACHE = []
 
@@ -45,7 +45,7 @@ self.addEventListener('activate', (event) => {
           .filter((name) => {
             if (name.startsWith('hoerzimmer-shell-') && name !== SHELL) return true
             // Drop earlier book downloads. The files kept the same names, so the
-            // previous cache would keep serving Conrad at the old rate.
+            // previous cache would keep serving the old Blink recordings.
             if (name === 'book-audio') return true
             return name.startsWith('book-audio-') && name !== AUDIO
           })

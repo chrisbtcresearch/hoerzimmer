@@ -3,8 +3,8 @@ import { cueIndexAt } from '@/lib/cues'
 import { formatClock } from '@/lib/time'
 import type { Book, Chapter } from '@/lib/types'
 
-/** Bookmarks saved against Killian at +0% (or later) carry this revision. */
-export const AUDIO_REV = 2
+/** Bookmarks aligned to the Snap chapter wording carry this revision. */
+export const AUDIO_REV = 3
 
 const BOOKMARKS_PREFIX = 'hoerzimmer:v1:bookmarks:'
 
@@ -183,6 +183,10 @@ export function useBookmarks(bookId: string) {
   return { bookmarks: visible, storageError, add, updateNote, remove, replace }
 }
 
+function asSnap(text: string): string {
+  return text.replace(/\bBlinks\b/g, 'Snaps').replace(/\bBlink\b/g, 'Snap').replace(/\bblinks\b/g, 'snaps').replace(/\bblink\b/g, 'snap')
+}
+
 function sentenceFromLabel(label: string): string | null {
   const stampAt = label.lastIndexOf(' · ')
   if (stampAt < 0) return null
@@ -194,9 +198,8 @@ function sentenceFromLabel(label: string): string | null {
   return rest.slice(0, titleAt)
 }
 
-/** Move a German bookmark from the old Conrad timing onto the same sentence. */
+/** Move a bookmark onto the same sentence after a re-narration, including Blink → Snap. */
 export function migrateBookmarksToCues(book: Book, bookmarks: Bookmark[]): Bookmark[] | null {
-  if (book.language !== 'de') return null
   let changed = false
   const next = bookmarks.map((bookmark) => {
     if (bookmark.audioRev === AUDIO_REV) return bookmark
@@ -204,7 +207,10 @@ export function migrateBookmarksToCues(book: Book, bookmarks: Bookmark[]): Bookm
     const chapter = book.chapters[bookmark.chapterIndex]
     const cues = chapter?.cues ?? []
     const sentence = sentenceFromLabel(bookmark.label)
-    const matches = sentence ? cues.map((cue, cueIndex) => ({ cue, cueIndex })).filter((item) => item.cue.text === sentence) : []
+    const wanted = sentence ? asSnap(sentence) : ''
+    const matches = wanted
+      ? cues.map((cue, cueIndex) => ({ cue, cueIndex })).filter((item) => asSnap(item.cue.text) === wanted)
+      : []
     if (!chapter || matches.length === 0) return { ...bookmark, audioRev: AUDIO_REV }
     const chosen = matches[0]
     const time = chosen.cue.start
