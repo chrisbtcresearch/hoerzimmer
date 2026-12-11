@@ -70,6 +70,7 @@ ORDER = [
     "spengler-untergang-des-abendlandes",
     "1913-emmerson-v2",
     "holland-dominion",
+    "ibrahim-sword-and-scimitar",
 ]
 
 VOICES = {
